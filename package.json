@@ -3,22 +3,21 @@
   "version": "1.0.0",
   "description": "Project repository for Verbale.",
   "main": "index.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "concurrently -n \"SERVER,CLIENT\" -c \"cyan,magenta\" \"npm run server\" \"npm run client\"",
+    "client": "vite",
+    "server": "node server/server.js",
+    "build": "vite build",
+    "validate": "node scripts/validate_content.js",
+    "test": "node scripts/validate_content.js"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/sandwitchhx/verbale.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
   "bugs": {
     "url": "https://github.com/sandwitchhx/verbale/issues"
   },
   "homepage": "https://github.com/sandwitchhx/verbale#readme",
   "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
     "canvas-confetti": "^1.9.4",
     "concurrently": "^10.0.6",
     "cors": "^2.8.6",
