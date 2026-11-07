@@ -1,0 +1,2722 @@
+[
+  {
+    "id": "confidentiality",
+    "word": "Confidentiality",
+    "category": "Multi-syllabic",
+    "ipa": "/\u02cck\u0252n.f\u026a\u02ccd\u025bn.\u0283i\u02c8\u00e6l.\u0259.ti/",
+    "syllables": "con-fi-den-ti-al-i-ty",
+    "primaryStress": "Sixth syllable (al)",
+    "britishPronunciation": "kon-fih-den-shee-AL-ih-tee",
+    "americanPronunciation": "kahn-fuh-den-shee-AL-uh-tee",
+    "commonMistakes": "Do not rush the final three syllables; articulate '-al-i-ty' distinctly.",
+    "exampleSentence": "Client confidentiality is the bedrock of ethical legal practice.",
+    "speedLadder": {
+      "slow": "Slow cadence: con - fi - den ... con-fi-den-ti-al ... confidentiality",
+      "moderate": "Moderate tempo: con-fi-den-ti-al-i-ty (kon-fih-den-shee-AL-ih-tee)",
+      "fluent": "Natural fluent speed: Confidentiality within 'Client confidentiality is the bedrock of ethical legal practice.'"
+    }
+  },
+  {
+    "id": "vulnerability",
+    "word": "Vulnerability",
+    "category": "Multi-syllabic",
+    "ipa": "/\u02ccv\u028cl.n\u0259r.\u0259\u02c8b\u026al.\u0259.ti/",
+    "syllables": "vul-ner-a-bil-i-ty",
+    "primaryStress": "Fifth syllable (bil)",
+    "britishPronunciation": "vul-nuh-ruh-BIL-ih-tee",
+    "americanPronunciation": "vuhl-ner-uh-BIL-uh-tee",
+    "commonMistakes": "Do not swallow the second syllable 'ner'; pronounce all six syllables.",
+    "exampleSentence": "Admitting emotional vulnerability requires immense moral courage.",
+    "speedLadder": {
+      "slow": "Slow cadence: vul - ner ... vul-ner-a-bil ... vulnerability",
+      "moderate": "Moderate tempo: vul-ner-a-bil-i-ty (vul-nuh-ruh-BIL-ih-tee)",
+      "fluent": "Natural fluent speed: Vulnerability within 'Admitting emotional vulnerability requires immense moral courage.'"
+    }
+  },
+  {
+    "id": "miscellaneous",
+    "word": "Miscellaneous",
+    "category": "Tricky vowels",
+    "ipa": "/\u02ccm\u026as.\u0259l\u02c8e\u026a.ni.\u0259s/",
+    "syllables": "mis-cel-la-ne-ous",
+    "primaryStress": "Third syllable (lay)",
+    "britishPronunciation": "mis-uh-LAY-nee-uhs",
+    "americanPronunciation": "mis-uh-LAY-nee-uhs",
+    "commonMistakes": "Often mispronounced as 'mis-sell-an-ee-us'; the stress must land on 'lay'.",
+    "exampleSentence": "The antique desk contained a drawer of miscellaneous iron keys.",
+    "speedLadder": {
+      "slow": "Slow cadence: mis - cel ... mis-cel-la ... miscellaneous",
+      "moderate": "Moderate tempo: mis-cel-la-ne-ous (mis-uh-LAY-nee-uhs)",
+      "fluent": "Natural fluent speed: Miscellaneous within 'The antique desk contained a drawer of miscellaneous iron keys.'"
+    }
+  },
+  {
+    "id": "entrepreneurial",
+    "word": "Entrepreneurial",
+    "category": "French loanwords",
+    "ipa": "/\u02cc\u0252n.tr\u0259.pr\u0259\u02c8n\u025c\u02d0.ri.\u0259l/",
+    "syllables": "en-tre-pre-neur-i-al",
+    "primaryStress": "Fourth syllable (neur)",
+    "britishPronunciation": "on-truh-pruh-NUR-ee-uhl",
+    "americanPronunciation": "ahn-truh-pruh-NUR-ee-uhl",
+    "commonMistakes": "Do not say 'enter-preneurial'; keep the soft 'on-truh' opening.",
+    "exampleSentence": "She brought dynamic entrepreneurial drive to the non-profit foundation.",
+    "speedLadder": {
+      "slow": "Slow cadence: en - tre ... en-tre-pre-neur ... entrepreneurial",
+      "moderate": "Moderate tempo: en-tre-pre-neur-i-al (on-truh-pruh-NUR-ee-uhl)",
+      "fluent": "Natural fluent speed: Entrepreneurial within 'She brought dynamic entrepreneurial drive to the non-profit foundation.'"
+    }
+  },
+  {
+    "id": "particularly",
+    "word": "Particularly",
+    "category": "Consonant clusters",
+    "ipa": "/p\u0259\u02c8t\u026ak.j\u028a.l\u0259.li/",
+    "syllables": "par-tic-u-lar-ly",
+    "primaryStress": "Second syllable (tic)",
+    "britishPronunciation": "puh-TIK-yoo-luh-lee",
+    "americanPronunciation": "per-TIK-yuh-ler-lee",
+    "commonMistakes": "Avoid slurring into 'particly'; ensure the 'cu' /kj\u028a/ syllable is voiced.",
+    "exampleSentence": "The cello sonata was particularly moving in the second movement.",
+    "speedLadder": {
+      "slow": "Slow cadence: par - tic ... par-tic-u-lar ... particularly",
+      "moderate": "Moderate tempo: par-tic-u-lar-ly (puh-TIK-yoo-luh-lee)",
+      "fluent": "Natural fluent speed: Particularly within 'The cello sonata was particularly moving in the second movement.'"
+    }
+  },
+  {
+    "id": "anonymity",
+    "word": "Anonymity",
+    "category": "Multi-syllabic",
+    "ipa": "/\u02cc\u00e6n.\u0259\u02c8n\u026am.\u0259.ti/",
+    "syllables": "an-o-nym-i-ty",
+    "primaryStress": "Third syllable (nym)",
+    "britishPronunciation": "an-uh-NIM-ih-tee",
+    "americanPronunciation": "an-uh-NIM-uh-tee",
+    "commonMistakes": "Do not stress the first syllable; primary stress belongs squarely on 'NIM'.",
+    "exampleSentence": "The whistleblower demanded absolute anonymity before leaking the dossiers.",
+    "speedLadder": {
+      "slow": "Slow cadence: an - o ... an-o-nym ... anonymity",
+      "moderate": "Moderate tempo: an-o-nym-i-ty (an-uh-NIM-ih-tee)",
+      "fluent": "Natural fluent speed: Anonymity within 'The whistleblower demanded absolute anonymity before leaking the dossiers.'"
+    }
+  },
+  {
+    "id": "phenomenon",
+    "word": "Phenomenon",
+    "category": "Shifting stress",
+    "ipa": "/f\u0259\u02c8n\u0252m.\u026a.n\u0259n/",
+    "syllables": "phe-nom-e-non",
+    "primaryStress": "Second syllable (nom)",
+    "britishPronunciation": "fuh-NOM-ih-nuhn",
+    "americanPronunciation": "fuh-NAHM-uh-nahn",
+    "commonMistakes": "Watch the plural 'phenomena' vs singular 'phenomenon'.",
+    "exampleSentence": "The aurora borealis is a majestic atmospheric phenomenon.",
+    "speedLadder": {
+      "slow": "Slow cadence: phe - nom ... phe-nom-e ... phenomenon",
+      "moderate": "Moderate tempo: phe-nom-e-non (fuh-NOM-ih-nuhn)",
+      "fluent": "Natural fluent speed: Phenomenon within 'The aurora borealis is a majestic atmospheric phenomenon.'"
+    }
+  },
+  {
+    "id": "hierarchical",
+    "word": "Hierarchical",
+    "category": "Tricky vowels",
+    "ipa": "/\u02ccha\u026a\u0259\u02c8r\u0251\u02d0.k\u026a.k\u0259l/",
+    "syllables": "hi-er-ar-chi-cal",
+    "primaryStress": "Third syllable (ar)",
+    "britishPronunciation": "hy-uh-RAH-kih-kuhl",
+    "americanPronunciation": "hy-er-AR-kuh-kuhl",
+    "commonMistakes": "Begins with three distinct vowel glides: 'hy-er-AR-kik-ul'.",
+    "exampleSentence": "The ancient military order maintained a rigid hierarchical command.",
+    "speedLadder": {
+      "slow": "Slow cadence: hi - er ... hi-er-ar ... hierarchical",
+      "moderate": "Moderate tempo: hi-er-ar-chi-cal (hy-uh-RAH-kih-kuhl)",
+      "fluent": "Natural fluent speed: Hierarchical within 'The ancient military order maintained a rigid hierarchical command.'"
+    }
+  },
+  {
+    "id": "prestigious",
+    "word": "Prestigious",
+    "category": "Shifting stress",
+    "ipa": "/pr\u025b\u02c8st\u026ad\u0292.\u0259s/",
+    "syllables": "pres-ti-gious",
+    "primaryStress": "Second syllable (ti)",
+    "britishPronunciation": "preh-STIJ-uhs",
+    "americanPronunciation": "preh-STEE-juhs",
+    "commonMistakes": "Say 'pre-STIJ-us' or 'pre-STEE-jus', never 'pres-tih-gee-us'.",
+    "exampleSentence": "He was awarded a prestigious fellowship at Trinity College.",
+    "speedLadder": {
+      "slow": "Slow cadence: pres - ti ... pres-ti-gious ... prestigious",
+      "moderate": "Moderate tempo: pres-ti-gious (preh-STIJ-uhs)",
+      "fluent": "Natural fluent speed: Prestigious within 'He was awarded a prestigious fellowship at Trinity College.'"
+    }
+  },
+  {
+    "id": "conscientious",
+    "word": "Conscientious",
+    "category": "Silent letters",
+    "ipa": "/\u02cck\u0252n.\u0283i\u02c8\u025bn.\u0283\u0259s/",
+    "syllables": "con-sci-en-tious",
+    "primaryStress": "Third syllable (en)",
+    "britishPronunciation": "kon-shee-EN-shuhs",
+    "americanPronunciation": "kahn-shee-EN-shuhs",
+    "commonMistakes": "Notice the two 'sh' sounds produced by 'sci' and 'tious'.",
+    "exampleSentence": "A conscientious editor reviews every footnote with scrupulous care.",
+    "speedLadder": {
+      "slow": "Slow cadence: con - sci ... con-sci-en ... conscientious",
+      "moderate": "Moderate tempo: con-sci-en-tious (kon-shee-EN-shuhs)",
+      "fluent": "Natural fluent speed: Conscientious within 'A conscientious editor reviews every footnote with scrupulous care.'"
+    }
+  },
+  {
+    "id": "idiosyncratic",
+    "word": "Idiosyncratic",
+    "category": "Multi-syllabic",
+    "ipa": "/\u02cc\u026ad.i.\u0259.s\u026a\u014b\u02c8kr\u00e6t.\u026ak/",
+    "syllables": "id-i-o-syn-crat-ic",
+    "primaryStress": "Fifth syllable (crat)",
+    "britishPronunciation": "id-ee-oh-sing-KRAT-ik",
+    "americanPronunciation": "id-ee-oh-sing-KRAT-ik",
+    "commonMistakes": "Six syllables; do not collapse the middle 'o-syn' into one mushy syllable.",
+    "exampleSentence": "His idiosyncratic handwriting was recognized across the department.",
+    "speedLadder": {
+      "slow": "Slow cadence: id - i - o ... id-i-o-syn ... idiosyncratic",
+      "moderate": "Moderate tempo: id-i-o-syn-crat-ic (id-ee-oh-sing-KRAT-ik)",
+      "fluent": "Natural fluent speed: Idiosyncratic within 'His idiosyncratic handwriting was recognized across the department.'"
+    }
+  },
+  {
+    "id": "onomatopoeia",
+    "word": "Onomatopoeia",
+    "category": "Tricky vowels",
+    "ipa": "/\u02cc\u0252n.\u0259\u02ccm\u00e6t.\u0259\u02c8pi\u02d0.\u0259/",
+    "syllables": "on-o-mat-o-poe-ia",
+    "primaryStress": "Fifth syllable (pee)",
+    "britishPronunciation": "on-uh-mat-uh-PEE-uh",
+    "americanPronunciation": "ahn-uh-mat-uh-PEE-uh",
+    "commonMistakes": "The diphthong 'poe' resolves simply to a long 'PEE' sound.",
+    "exampleSentence": "'Buzz' and 'whisper' are classical schoolbook examples of onomatopoeia.",
+    "speedLadder": {
+      "slow": "Slow cadence: on - o - mat ... on-o-mat-o ... onomatopoeia",
+      "moderate": "Moderate tempo: on-o-mat-o-poe-ia (on-uh-mat-uh-PEE-uh)",
+      "fluent": "Natural fluent speed: Onomatopoeia within ''Buzz' and 'whisper' are classical schoolbook examples of onomatopoeia.'"
+    }
+  },
+  {
+    "id": "reminiscence",
+    "word": "Reminiscence",
+    "category": "Silent letters",
+    "ipa": "/\u02ccr\u025bm.\u026a\u02c8n\u026as.\u0259ns/",
+    "syllables": "rem-i-nis-cence",
+    "primaryStress": "Third syllable (nis)",
+    "britishPronunciation": "rem-ih-NIS-uhns",
+    "americanPronunciation": "rem-uh-NIS-uhns",
+    "commonMistakes": "The 'sc' makes a clean soft 's' sound; do not over-enunciate the 'c'.",
+    "exampleSentence": "Her memoir was an affectionate reminiscence of post-war Paris.",
+    "speedLadder": {
+      "slow": "Slow cadence: rem - i ... rem-i-nis ... reminiscence",
+      "moderate": "Moderate tempo: rem-i-nis-cence (rem-ih-NIS-uhns)",
+      "fluent": "Natural fluent speed: Reminiscence within 'Her memoir was an affectionate reminiscence of post-war Paris.'"
+    }
+  },
+  {
+    "id": "acquiesce",
+    "word": "Acquiesce",
+    "category": "Silent letters",
+    "ipa": "/\u02cc\u00e6k.wi\u02c8\u025bs/",
+    "syllables": "ac-qui-esce",
+    "primaryStress": "Third syllable (esce)",
+    "britishPronunciation": "ak-wee-ES",
+    "americanPronunciation": "ak-wee-ES",
+    "commonMistakes": "The 'c' and 'qu' blend into 'ak-wee'; stress lands strongly on the final 'ES'.",
+    "exampleSentence": "The governor had no choice but to acquiesce to the high court ruling.",
+    "speedLadder": {
+      "slow": "Slow cadence: ac - qui ... ac-qui-esce ... acquiesce",
+      "moderate": "Moderate tempo: ac-qui-esce (ak-wee-ES)",
+      "fluent": "Natural fluent speed: Acquiesce within 'The governor had no choice but to acquiesce to the high court ruling.'"
+    }
+  },
+  {
+    "id": "perseverance",
+    "word": "Perseverance",
+    "category": "Shifting stress",
+    "ipa": "/\u02ccp\u025c\u02d0.s\u026a\u02c8v\u026a\u0259.r\u0259ns/",
+    "syllables": "per-se-ver-ance",
+    "primaryStress": "Third syllable (ver)",
+    "britishPronunciation": "pur-sih-VEER-uhns",
+    "americanPronunciation": "per-suh-VEER-uhns",
+    "commonMistakes": "Say 'veer' in the third syllable, not 'vair'.",
+    "exampleSentence": "Scientific breakthroughs require equal measures of genius and perseverance.",
+    "speedLadder": {
+      "slow": "Slow cadence: per - se ... per-se-ver ... perseverance",
+      "moderate": "Moderate tempo: per-se-ver-ance (pur-sih-VEER-uhns)",
+      "fluent": "Natural fluent speed: Perseverance within 'Scientific breakthroughs require equal measures of genius and perseverance.'"
+    }
+  },
+  {
+    "id": "metamorphosis",
+    "word": "Metamorphosis",
+    "category": "Shifting stress",
+    "ipa": "/\u02ccm\u025bt.\u0259\u02c8m\u0254\u02d0.f\u0259.s\u026as/",
+    "syllables": "met-a-mor-pho-sis",
+    "primaryStress": "Third syllable (mor)",
+    "britishPronunciation": "met-uh-MOR-fuh-sis",
+    "americanPronunciation": "met-uh-MOR-fuh-sis",
+    "commonMistakes": "Stress is on 'MOR', not on 'pho'. Plural is 'metamorphoses'.",
+    "exampleSentence": "Kafka documented Gregor Samsa's horrifying morning metamorphosis.",
+    "speedLadder": {
+      "slow": "Slow cadence: met - a ... met-a-mor ... metamorphosis",
+      "moderate": "Moderate tempo: met-a-mor-pho-sis (met-uh-MOR-fuh-sis)",
+      "fluent": "Natural fluent speed: Metamorphosis within 'Kafka documented Gregor Samsa's horrifying morning metamorphosis.'"
+    }
+  },
+  {
+    "id": "simultaneously",
+    "word": "Simultaneously",
+    "category": "Multi-syllabic",
+    "ipa": "/\u02ccs\u026am.\u0259l\u02c8te\u026a.ni.\u0259s.li/",
+    "syllables": "si-mul-ta-ne-ous-ly",
+    "primaryStress": "Third syllable (ta)",
+    "britishPronunciation": "sim-uhl-TAY-nee-uhs-lee",
+    "americanPronunciation": "sy-muhl-TAY-nee-uhs-lee",
+    "commonMistakes": "UK often starts with 'sim-', US with 'sy-'; stress remains on 'TAY'.",
+    "exampleSentence": "The three explosions detonated simultaneously across the harbor.",
+    "speedLadder": {
+      "slow": "Slow cadence: si - mul ... si-mul-ta ... simultaneously",
+      "moderate": "Moderate tempo: si-mul-ta-ne-ous-ly (sim-uhl-TAY-nee-uhs-lee)",
+      "fluent": "Natural fluent speed: Simultaneously within 'The three explosions detonated simultaneously across the harbor.'"
+    }
+  },
+  {
+    "id": "aberration",
+    "word": "Aberration",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_aberration/",
+    "syllables": "Abe-rra-tio-n",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "ABERRATION",
+    "americanPronunciation": "ABERRATION",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Aberration'.",
+    "exampleSentence": "The scholar examined the concept of aberration with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Aberration",
+      "moderate": "Moderate: Aberration",
+      "fluent": "Fluent: Aberration"
+    }
+  },
+  {
+    "id": "anachronism",
+    "word": "Anachronism",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_anachronism/",
+    "syllables": "Ana-chr-oni-sm",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "ANACHRONISM",
+    "americanPronunciation": "ANACHRONISM",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Anachronism'.",
+    "exampleSentence": "The scholar examined the concept of anachronism with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Anachronism",
+      "moderate": "Moderate: Anachronism",
+      "fluent": "Fluent: Anachronism"
+    }
+  },
+  {
+    "id": "antithesis",
+    "word": "Antithesis",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_antithesis/",
+    "syllables": "Ant-ith-esi-s",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "ANTITHESIS",
+    "americanPronunciation": "ANTITHESIS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Antithesis'.",
+    "exampleSentence": "The scholar examined the concept of antithesis with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Antithesis",
+      "moderate": "Moderate: Antithesis",
+      "fluent": "Fluent: Antithesis"
+    }
+  },
+  {
+    "id": "archipelago",
+    "word": "Archipelago",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_archipelago/",
+    "syllables": "Arc-hip-ela-go",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "ARCHIPELAGO",
+    "americanPronunciation": "ARCHIPELAGO",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Archipelago'.",
+    "exampleSentence": "The scholar examined the concept of archipelago with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Archipelago",
+      "moderate": "Moderate: Archipelago",
+      "fluent": "Fluent: Archipelago"
+    }
+  },
+  {
+    "id": "assiduous",
+    "word": "Assiduous",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_assiduous/",
+    "syllables": "Ass-idu-ous",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "ASSIDUOUS",
+    "americanPronunciation": "ASSIDUOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Assiduous'.",
+    "exampleSentence": "The scholar examined the concept of assiduous with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Assiduous",
+      "moderate": "Moderate: Assiduous",
+      "fluent": "Fluent: Assiduous"
+    }
+  },
+  {
+    "id": "blandishment",
+    "word": "Blandishment",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_blandishment/",
+    "syllables": "Bla-ndi-shm-ent",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "BLANDISHMENT",
+    "americanPronunciation": "BLANDISHMENT",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Blandishment'.",
+    "exampleSentence": "The scholar examined the concept of blandishment with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Blandishment",
+      "moderate": "Moderate: Blandishment",
+      "fluent": "Fluent: Blandishment"
+    }
+  },
+  {
+    "id": "cacophony",
+    "word": "Cacophony",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_cacophony/",
+    "syllables": "Cac-oph-ony",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "CACOPHONY",
+    "americanPronunciation": "CACOPHONY",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Cacophony'.",
+    "exampleSentence": "The scholar examined the concept of cacophony with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Cacophony",
+      "moderate": "Moderate: Cacophony",
+      "fluent": "Fluent: Cacophony"
+    }
+  },
+  {
+    "id": "capitulate",
+    "word": "Capitulate",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_capitulate/",
+    "syllables": "Cap-itu-lat-e",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "CAPITULATE",
+    "americanPronunciation": "CAPITULATE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Capitulate'.",
+    "exampleSentence": "The scholar examined the concept of capitulate with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Capitulate",
+      "moderate": "Moderate: Capitulate",
+      "fluent": "Fluent: Capitulate"
+    }
+  },
+  {
+    "id": "castigate",
+    "word": "Castigate",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_castigate/",
+    "syllables": "Cas-tig-ate",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "CASTIGATE",
+    "americanPronunciation": "CASTIGATE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Castigate'.",
+    "exampleSentence": "The scholar examined the concept of castigate with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Castigate",
+      "moderate": "Moderate: Castigate",
+      "fluent": "Fluent: Castigate"
+    }
+  },
+  {
+    "id": "chicanery",
+    "word": "Chicanery",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_chicanery/",
+    "syllables": "Chi-can-ery",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "CHICANERY",
+    "americanPronunciation": "CHICANERY",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Chicanery'.",
+    "exampleSentence": "The scholar examined the concept of chicanery with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Chicanery",
+      "moderate": "Moderate: Chicanery",
+      "fluent": "Fluent: Chicanery"
+    }
+  },
+  {
+    "id": "circumlocution",
+    "word": "Circumlocution",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_circumlocution/",
+    "syllables": "Cir-cum-loc-uti-on",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "CIRCUMLOCUTION",
+    "americanPronunciation": "CIRCUMLOCUTION",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Circumlocution'.",
+    "exampleSentence": "The scholar examined the concept of circumlocution with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Circumlocution",
+      "moderate": "Moderate: Circumlocution",
+      "fluent": "Fluent: Circumlocution"
+    }
+  },
+  {
+    "id": "clandestine",
+    "word": "Clandestine",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_clandestine/",
+    "syllables": "Cla-nde-sti-ne",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "CLANDESTINE",
+    "americanPronunciation": "CLANDESTINE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Clandestine'.",
+    "exampleSentence": "The scholar examined the concept of clandestine with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Clandestine",
+      "moderate": "Moderate: Clandestine",
+      "fluent": "Fluent: Clandestine"
+    }
+  },
+  {
+    "id": "coalesce",
+    "word": "Coalesce",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_coalesce/",
+    "syllables": "Coa-les-ce",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "COALESCE",
+    "americanPronunciation": "COALESCE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Coalesce'.",
+    "exampleSentence": "The scholar examined the concept of coalesce with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Coalesce",
+      "moderate": "Moderate: Coalesce",
+      "fluent": "Fluent: Coalesce"
+    }
+  },
+  {
+    "id": "compendium",
+    "word": "Compendium",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_compendium/",
+    "syllables": "Com-pen-diu-m",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "COMPENDIUM",
+    "americanPronunciation": "COMPENDIUM",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Compendium'.",
+    "exampleSentence": "The scholar examined the concept of compendium with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Compendium",
+      "moderate": "Moderate: Compendium",
+      "fluent": "Fluent: Compendium"
+    }
+  },
+  {
+    "id": "conflagration",
+    "word": "Conflagration",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_conflagration/",
+    "syllables": "Con-fla-gra-tio-n",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "CONFLAGRATION",
+    "americanPronunciation": "CONFLAGRATION",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Conflagration'.",
+    "exampleSentence": "The scholar examined the concept of conflagration with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Conflagration",
+      "moderate": "Moderate: Conflagration",
+      "fluent": "Fluent: Conflagration"
+    }
+  },
+  {
+    "id": "connoisseur",
+    "word": "Connoisseur",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_connoisseur/",
+    "syllables": "Con-noi-sse-ur",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "CONNOISSEUR",
+    "americanPronunciation": "CONNOISSEUR",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Connoisseur'.",
+    "exampleSentence": "The scholar examined the concept of connoisseur with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Connoisseur",
+      "moderate": "Moderate: Connoisseur",
+      "fluent": "Fluent: Connoisseur"
+    }
+  },
+  {
+    "id": "consanguinity",
+    "word": "Consanguinity",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_consanguinity/",
+    "syllables": "Con-san-gui-nit-y",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "CONSANGUINITY",
+    "americanPronunciation": "CONSANGUINITY",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Consanguinity'.",
+    "exampleSentence": "The scholar examined the concept of consanguinity with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Consanguinity",
+      "moderate": "Moderate: Consanguinity",
+      "fluent": "Fluent: Consanguinity"
+    }
+  },
+  {
+    "id": "corpulent",
+    "word": "Corpulent",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_corpulent/",
+    "syllables": "Cor-pul-ent",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "CORPULENT",
+    "americanPronunciation": "CORPULENT",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Corpulent'.",
+    "exampleSentence": "The scholar examined the concept of corpulent with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Corpulent",
+      "moderate": "Moderate: Corpulent",
+      "fluent": "Fluent: Corpulent"
+    }
+  },
+  {
+    "id": "corroborate",
+    "word": "Corroborate",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_corroborate/",
+    "syllables": "Cor-rob-ora-te",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "CORROBORATE",
+    "americanPronunciation": "CORROBORATE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Corroborate'.",
+    "exampleSentence": "The scholar examined the concept of corroborate with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Corroborate",
+      "moderate": "Moderate: Corroborate",
+      "fluent": "Fluent: Corroborate"
+    }
+  },
+  {
+    "id": "cryptic",
+    "word": "Cryptic",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_cryptic/",
+    "syllables": "Cry-pti-c",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "CRYPTIC",
+    "americanPronunciation": "CRYPTIC",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Cryptic'.",
+    "exampleSentence": "The scholar examined the concept of cryptic with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Cryptic",
+      "moderate": "Moderate: Cryptic",
+      "fluent": "Fluent: Cryptic"
+    }
+  },
+  {
+    "id": "deleterious",
+    "word": "Deleterious",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_deleterious/",
+    "syllables": "Del-ete-rio-us",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "DELETERIOUS",
+    "americanPronunciation": "DELETERIOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Deleterious'.",
+    "exampleSentence": "The scholar examined the concept of deleterious with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Deleterious",
+      "moderate": "Moderate: Deleterious",
+      "fluent": "Fluent: Deleterious"
+    }
+  },
+  {
+    "id": "demagogue",
+    "word": "Demagogue",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_demagogue/",
+    "syllables": "Dem-ago-gue",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "DEMAGOGUE",
+    "americanPronunciation": "DEMAGOGUE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Demagogue'.",
+    "exampleSentence": "The scholar examined the concept of demagogue with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Demagogue",
+      "moderate": "Moderate: Demagogue",
+      "fluent": "Fluent: Demagogue"
+    }
+  },
+  {
+    "id": "diatribe",
+    "word": "Diatribe",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_diatribe/",
+    "syllables": "Dia-tri-be",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "DIATRIBE",
+    "americanPronunciation": "DIATRIBE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Diatribe'.",
+    "exampleSentence": "The scholar examined the concept of diatribe with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Diatribe",
+      "moderate": "Moderate: Diatribe",
+      "fluent": "Fluent: Diatribe"
+    }
+  },
+  {
+    "id": "dichotomy",
+    "word": "Dichotomy",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_dichotomy/",
+    "syllables": "Dic-hot-omy",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "DICHOTOMY",
+    "americanPronunciation": "DICHOTOMY",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Dichotomy'.",
+    "exampleSentence": "The scholar examined the concept of dichotomy with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Dichotomy",
+      "moderate": "Moderate: Dichotomy",
+      "fluent": "Fluent: Dichotomy"
+    }
+  },
+  {
+    "id": "discombobulate",
+    "word": "Discombobulate",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_discombobulate/",
+    "syllables": "Dis-com-bob-ula-te",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "DISCOMBOBULATE",
+    "americanPronunciation": "DISCOMBOBULATE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Discombobulate'.",
+    "exampleSentence": "The scholar examined the concept of discombobulate with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Discombobulate",
+      "moderate": "Moderate: Discombobulate",
+      "fluent": "Fluent: Discombobulate"
+    }
+  },
+  {
+    "id": "disparate",
+    "word": "Disparate",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_disparate/",
+    "syllables": "Dis-par-ate",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "DISPARATE",
+    "americanPronunciation": "DISPARATE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Disparate'.",
+    "exampleSentence": "The scholar examined the concept of disparate with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Disparate",
+      "moderate": "Moderate: Disparate",
+      "fluent": "Fluent: Disparate"
+    }
+  },
+  {
+    "id": "dissemble",
+    "word": "Dissemble",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_dissemble/",
+    "syllables": "Dis-sem-ble",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "DISSEMBLE",
+    "americanPronunciation": "DISSEMBLE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Dissemble'.",
+    "exampleSentence": "The scholar examined the concept of dissemble with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Dissemble",
+      "moderate": "Moderate: Dissemble",
+      "fluent": "Fluent: Dissemble"
+    }
+  },
+  {
+    "id": "dissonance",
+    "word": "Dissonance",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_dissonance/",
+    "syllables": "Dis-son-anc-e",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "DISSONANCE",
+    "americanPronunciation": "DISSONANCE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Dissonance'.",
+    "exampleSentence": "The scholar examined the concept of dissonance with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Dissonance",
+      "moderate": "Moderate: Dissonance",
+      "fluent": "Fluent: Dissonance"
+    }
+  },
+  {
+    "id": "ebullient",
+    "word": "Ebullient",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_ebullient/",
+    "syllables": "Ebu-lli-ent",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "EBULLIENT",
+    "americanPronunciation": "EBULLIENT",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Ebullient'.",
+    "exampleSentence": "The scholar examined the concept of ebullient with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Ebullient",
+      "moderate": "Moderate: Ebullient",
+      "fluent": "Fluent: Ebullient"
+    }
+  },
+  {
+    "id": "eclectic",
+    "word": "Eclectic",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_eclectic/",
+    "syllables": "Ecl-ect-ic",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "ECLECTIC",
+    "americanPronunciation": "ECLECTIC",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Eclectic'.",
+    "exampleSentence": "The scholar examined the concept of eclectic with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Eclectic",
+      "moderate": "Moderate: Eclectic",
+      "fluent": "Fluent: Eclectic"
+    }
+  },
+  {
+    "id": "effervescent",
+    "word": "Effervescent",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_effervescent/",
+    "syllables": "Eff-erv-esc-ent",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "EFFERVESCENT",
+    "americanPronunciation": "EFFERVESCENT",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Effervescent'.",
+    "exampleSentence": "The scholar examined the concept of effervescent with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Effervescent",
+      "moderate": "Moderate: Effervescent",
+      "fluent": "Fluent: Effervescent"
+    }
+  },
+  {
+    "id": "egregious",
+    "word": "Egregious",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_egregious/",
+    "syllables": "Egr-egi-ous",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "EGREGIOUS",
+    "americanPronunciation": "EGREGIOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Egregious'.",
+    "exampleSentence": "The scholar examined the concept of egregious with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Egregious",
+      "moderate": "Moderate: Egregious",
+      "fluent": "Fluent: Egregious"
+    }
+  },
+  {
+    "id": "eloquent",
+    "word": "Eloquent",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_eloquent/",
+    "syllables": "Elo-que-nt",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "ELOQUENT",
+    "americanPronunciation": "ELOQUENT",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Eloquent'.",
+    "exampleSentence": "The scholar examined the concept of eloquent with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Eloquent",
+      "moderate": "Moderate: Eloquent",
+      "fluent": "Fluent: Eloquent"
+    }
+  },
+  {
+    "id": "elucidate",
+    "word": "Elucidate",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_elucidate/",
+    "syllables": "Elu-cid-ate",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "ELUCIDATE",
+    "americanPronunciation": "ELUCIDATE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Elucidate'.",
+    "exampleSentence": "The scholar examined the concept of elucidate with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Elucidate",
+      "moderate": "Moderate: Elucidate",
+      "fluent": "Fluent: Elucidate"
+    }
+  },
+  {
+    "id": "empirical",
+    "word": "Empirical",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_empirical/",
+    "syllables": "Emp-iri-cal",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "EMPIRICAL",
+    "americanPronunciation": "EMPIRICAL",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Empirical'.",
+    "exampleSentence": "The scholar examined the concept of empirical with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Empirical",
+      "moderate": "Moderate: Empirical",
+      "fluent": "Fluent: Empirical"
+    }
+  },
+  {
+    "id": "enervate",
+    "word": "Enervate",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_enervate/",
+    "syllables": "Ene-rva-te",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "ENERVATE",
+    "americanPronunciation": "ENERVATE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Enervate'.",
+    "exampleSentence": "The scholar examined the concept of enervate with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Enervate",
+      "moderate": "Moderate: Enervate",
+      "fluent": "Fluent: Enervate"
+    }
+  },
+  {
+    "id": "engender",
+    "word": "Engender",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_engender/",
+    "syllables": "Eng-end-er",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "ENGENDER",
+    "americanPronunciation": "ENGENDER",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Engender'.",
+    "exampleSentence": "The scholar examined the concept of engender with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Engender",
+      "moderate": "Moderate: Engender",
+      "fluent": "Fluent: Engender"
+    }
+  },
+  {
+    "id": "ephemeral",
+    "word": "Ephemeral",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_ephemeral/",
+    "syllables": "Eph-eme-ral",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "EPHEMERAL",
+    "americanPronunciation": "EPHEMERAL",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Ephemeral'.",
+    "exampleSentence": "The scholar examined the concept of ephemeral with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Ephemeral",
+      "moderate": "Moderate: Ephemeral",
+      "fluent": "Fluent: Ephemeral"
+    }
+  },
+  {
+    "id": "equanimity",
+    "word": "Equanimity",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_equanimity/",
+    "syllables": "Equ-ani-mit-y",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "EQUANIMITY",
+    "americanPronunciation": "EQUANIMITY",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Equanimity'.",
+    "exampleSentence": "The scholar examined the concept of equanimity with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Equanimity",
+      "moderate": "Moderate: Equanimity",
+      "fluent": "Fluent: Equanimity"
+    }
+  },
+  {
+    "id": "equivocal",
+    "word": "Equivocal",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_equivocal/",
+    "syllables": "Equ-ivo-cal",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "EQUIVOCAL",
+    "americanPronunciation": "EQUIVOCAL",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Equivocal'.",
+    "exampleSentence": "The scholar examined the concept of equivocal with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Equivocal",
+      "moderate": "Moderate: Equivocal",
+      "fluent": "Fluent: Equivocal"
+    }
+  },
+  {
+    "id": "erudite",
+    "word": "Erudite",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_erudite/",
+    "syllables": "Eru-dit-e",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "ERUDITE",
+    "americanPronunciation": "ERUDITE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Erudite'.",
+    "exampleSentence": "The scholar examined the concept of erudite with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Erudite",
+      "moderate": "Moderate: Erudite",
+      "fluent": "Fluent: Erudite"
+    }
+  },
+  {
+    "id": "esoteric",
+    "word": "Esoteric",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_esoteric/",
+    "syllables": "Eso-ter-ic",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "ESOTERIC",
+    "americanPronunciation": "ESOTERIC",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Esoteric'.",
+    "exampleSentence": "The scholar examined the concept of esoteric with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Esoteric",
+      "moderate": "Moderate: Esoteric",
+      "fluent": "Fluent: Esoteric"
+    }
+  },
+  {
+    "id": "evanescent",
+    "word": "Evanescent",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_evanescent/",
+    "syllables": "Eva-nes-cen-t",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "EVANESCENT",
+    "americanPronunciation": "EVANESCENT",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Evanescent'.",
+    "exampleSentence": "The scholar examined the concept of evanescent with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Evanescent",
+      "moderate": "Moderate: Evanescent",
+      "fluent": "Fluent: Evanescent"
+    }
+  },
+  {
+    "id": "exacerbate",
+    "word": "Exacerbate",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_exacerbate/",
+    "syllables": "Exa-cer-bat-e",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "EXACERBATE",
+    "americanPronunciation": "EXACERBATE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Exacerbate'.",
+    "exampleSentence": "The scholar examined the concept of exacerbate with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Exacerbate",
+      "moderate": "Moderate: Exacerbate",
+      "fluent": "Fluent: Exacerbate"
+    }
+  },
+  {
+    "id": "exculpate",
+    "word": "Exculpate",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_exculpate/",
+    "syllables": "Exc-ulp-ate",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "EXCULPATE",
+    "americanPronunciation": "EXCULPATE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Exculpate'.",
+    "exampleSentence": "The scholar examined the concept of exculpate with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Exculpate",
+      "moderate": "Moderate: Exculpate",
+      "fluent": "Fluent: Exculpate"
+    }
+  },
+  {
+    "id": "exhort",
+    "word": "Exhort",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_exhort/",
+    "syllables": "Exh-ort",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "EXHORT",
+    "americanPronunciation": "EXHORT",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Exhort'.",
+    "exampleSentence": "The scholar examined the concept of exhort with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Exhort",
+      "moderate": "Moderate: Exhort",
+      "fluent": "Fluent: Exhort"
+    }
+  },
+  {
+    "id": "exonerate",
+    "word": "Exonerate",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_exonerate/",
+    "syllables": "Exo-ner-ate",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "EXONERATE",
+    "americanPronunciation": "EXONERATE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Exonerate'.",
+    "exampleSentence": "The scholar examined the concept of exonerate with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Exonerate",
+      "moderate": "Moderate: Exonerate",
+      "fluent": "Fluent: Exonerate"
+    }
+  },
+  {
+    "id": "expedient",
+    "word": "Expedient",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_expedient/",
+    "syllables": "Exp-edi-ent",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "EXPEDIENT",
+    "americanPronunciation": "EXPEDIENT",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Expedient'.",
+    "exampleSentence": "The scholar examined the concept of expedient with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Expedient",
+      "moderate": "Moderate: Expedient",
+      "fluent": "Fluent: Expedient"
+    }
+  },
+  {
+    "id": "fastidious",
+    "word": "Fastidious",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_fastidious/",
+    "syllables": "Fas-tid-iou-s",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "FASTIDIOUS",
+    "americanPronunciation": "FASTIDIOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Fastidious'.",
+    "exampleSentence": "The scholar examined the concept of fastidious with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Fastidious",
+      "moderate": "Moderate: Fastidious",
+      "fluent": "Fluent: Fastidious"
+    }
+  },
+  {
+    "id": "fictitious",
+    "word": "Fictitious",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_fictitious/",
+    "syllables": "Fic-tit-iou-s",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "FICTITIOUS",
+    "americanPronunciation": "FICTITIOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Fictitious'.",
+    "exampleSentence": "The scholar examined the concept of fictitious with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Fictitious",
+      "moderate": "Moderate: Fictitious",
+      "fluent": "Fluent: Fictitious"
+    }
+  },
+  {
+    "id": "fjord",
+    "word": "Fjord",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_fjord/",
+    "syllables": "Fjo-rd",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "FJORD",
+    "americanPronunciation": "FJORD",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Fjord'.",
+    "exampleSentence": "The scholar examined the concept of fjord with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Fjord",
+      "moderate": "Moderate: Fjord",
+      "fluent": "Fluent: Fjord"
+    }
+  },
+  {
+    "id": "fortuitous",
+    "word": "Fortuitous",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_fortuitous/",
+    "syllables": "For-tui-tou-s",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "FORTUITOUS",
+    "americanPronunciation": "FORTUITOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Fortuitous'.",
+    "exampleSentence": "The scholar examined the concept of fortuitous with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Fortuitous",
+      "moderate": "Moderate: Fortuitous",
+      "fluent": "Fluent: Fortuitous"
+    }
+  },
+  {
+    "id": "garrulous",
+    "word": "Garrulous",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_garrulous/",
+    "syllables": "Gar-rul-ous",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "GARRULOUS",
+    "americanPronunciation": "GARRULOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Garrulous'.",
+    "exampleSentence": "The scholar examined the concept of garrulous with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Garrulous",
+      "moderate": "Moderate: Garrulous",
+      "fluent": "Fluent: Garrulous"
+    }
+  },
+  {
+    "id": "gregarious",
+    "word": "Gregarious",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_gregarious/",
+    "syllables": "Gre-gar-iou-s",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "GREGARIOUS",
+    "americanPronunciation": "GREGARIOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Gregarious'.",
+    "exampleSentence": "The scholar examined the concept of gregarious with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Gregarious",
+      "moderate": "Moderate: Gregarious",
+      "fluent": "Fluent: Gregarious"
+    }
+  },
+  {
+    "id": "guile",
+    "word": "Guile",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_guile/",
+    "syllables": "Gui-le",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "GUILE",
+    "americanPronunciation": "GUILE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Guile'.",
+    "exampleSentence": "The scholar examined the concept of guile with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Guile",
+      "moderate": "Moderate: Guile",
+      "fluent": "Fluent: Guile"
+    }
+  },
+  {
+    "id": "halcyon",
+    "word": "Halcyon",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_halcyon/",
+    "syllables": "Hal-cyo-n",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "HALCYON",
+    "americanPronunciation": "HALCYON",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Halcyon'.",
+    "exampleSentence": "The scholar examined the concept of halcyon with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Halcyon",
+      "moderate": "Moderate: Halcyon",
+      "fluent": "Fluent: Halcyon"
+    }
+  },
+  {
+    "id": "harangue",
+    "word": "Harangue",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_harangue/",
+    "syllables": "Har-ang-ue",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "HARANGUE",
+    "americanPronunciation": "HARANGUE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Harangue'.",
+    "exampleSentence": "The scholar examined the concept of harangue with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Harangue",
+      "moderate": "Moderate: Harangue",
+      "fluent": "Fluent: Harangue"
+    }
+  },
+  {
+    "id": "hegemony",
+    "word": "Hegemony",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_hegemony/",
+    "syllables": "Heg-emo-ny",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "HEGEMONY",
+    "americanPronunciation": "HEGEMONY",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Hegemony'.",
+    "exampleSentence": "The scholar examined the concept of hegemony with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Hegemony",
+      "moderate": "Moderate: Hegemony",
+      "fluent": "Fluent: Hegemony"
+    }
+  },
+  {
+    "id": "heterogeneous",
+    "word": "Heterogeneous",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_heterogeneous/",
+    "syllables": "Het-ero-gen-eou-s",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "HETEROGENEOUS",
+    "americanPronunciation": "HETEROGENEOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Heterogeneous'.",
+    "exampleSentence": "The scholar examined the concept of heterogeneous with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Heterogeneous",
+      "moderate": "Moderate: Heterogeneous",
+      "fluent": "Fluent: Heterogeneous"
+    }
+  },
+  {
+    "id": "hyperbole",
+    "word": "Hyperbole",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_hyperbole/",
+    "syllables": "Hyp-erb-ole",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "HYPERBOLE",
+    "americanPronunciation": "HYPERBOLE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Hyperbole'.",
+    "exampleSentence": "The scholar examined the concept of hyperbole with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Hyperbole",
+      "moderate": "Moderate: Hyperbole",
+      "fluent": "Fluent: Hyperbole"
+    }
+  },
+  {
+    "id": "iconoclast",
+    "word": "Iconoclast",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_iconoclast/",
+    "syllables": "Ico-noc-las-t",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "ICONOCLAST",
+    "americanPronunciation": "ICONOCLAST",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Iconoclast'.",
+    "exampleSentence": "The scholar examined the concept of iconoclast with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Iconoclast",
+      "moderate": "Moderate: Iconoclast",
+      "fluent": "Fluent: Iconoclast"
+    }
+  },
+  {
+    "id": "idiosyncrasy",
+    "word": "Idiosyncrasy",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_idiosyncrasy/",
+    "syllables": "Idi-osy-ncr-asy",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "IDIOSYNCRASY",
+    "americanPronunciation": "IDIOSYNCRASY",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Idiosyncrasy'.",
+    "exampleSentence": "The scholar examined the concept of idiosyncrasy with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Idiosyncrasy",
+      "moderate": "Moderate: Idiosyncrasy",
+      "fluent": "Fluent: Idiosyncrasy"
+    }
+  },
+  {
+    "id": "impecunious",
+    "word": "Impecunious",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_impecunious/",
+    "syllables": "Imp-ecu-nio-us",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "IMPECUNIOUS",
+    "americanPronunciation": "IMPECUNIOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Impecunious'.",
+    "exampleSentence": "The scholar examined the concept of impecunious with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Impecunious",
+      "moderate": "Moderate: Impecunious",
+      "fluent": "Fluent: Impecunious"
+    }
+  },
+  {
+    "id": "impugn",
+    "word": "Impugn",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_impugn/",
+    "syllables": "Imp-ugn",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "IMPUGN",
+    "americanPronunciation": "IMPUGN",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Impugn'.",
+    "exampleSentence": "The scholar examined the concept of impugn with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Impugn",
+      "moderate": "Moderate: Impugn",
+      "fluent": "Fluent: Impugn"
+    }
+  },
+  {
+    "id": "inchoate",
+    "word": "Inchoate",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_inchoate/",
+    "syllables": "Inc-hoa-te",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "INCHOATE",
+    "americanPronunciation": "INCHOATE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Inchoate'.",
+    "exampleSentence": "The scholar examined the concept of inchoate with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Inchoate",
+      "moderate": "Moderate: Inchoate",
+      "fluent": "Fluent: Inchoate"
+    }
+  },
+  {
+    "id": "incontrovertible",
+    "word": "Incontrovertible",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_incontrovertible/",
+    "syllables": "Inc-ont-rov-ert-ibl-e",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "INCONTROVERTIBLE",
+    "americanPronunciation": "INCONTROVERTIBLE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Incontrovertible'.",
+    "exampleSentence": "The scholar examined the concept of incontrovertible with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Incontrovertible",
+      "moderate": "Moderate: Incontrovertible",
+      "fluent": "Fluent: Incontrovertible"
+    }
+  },
+  {
+    "id": "indefatigable",
+    "word": "Indefatigable",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_indefatigable/",
+    "syllables": "Ind-efa-tig-abl-e",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "INDEFATIGABLE",
+    "americanPronunciation": "INDEFATIGABLE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Indefatigable'.",
+    "exampleSentence": "The scholar examined the concept of indefatigable with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Indefatigable",
+      "moderate": "Moderate: Indefatigable",
+      "fluent": "Fluent: Indefatigable"
+    }
+  },
+  {
+    "id": "indictment",
+    "word": "Indictment",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_indictment/",
+    "syllables": "Ind-ict-men-t",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "INDICTMENT",
+    "americanPronunciation": "INDICTMENT",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Indictment'.",
+    "exampleSentence": "The scholar examined the concept of indictment with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Indictment",
+      "moderate": "Moderate: Indictment",
+      "fluent": "Fluent: Indictment"
+    }
+  },
+  {
+    "id": "indolent",
+    "word": "Indolent",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_indolent/",
+    "syllables": "Ind-ole-nt",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "INDOLENT",
+    "americanPronunciation": "INDOLENT",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Indolent'.",
+    "exampleSentence": "The scholar examined the concept of indolent with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Indolent",
+      "moderate": "Moderate: Indolent",
+      "fluent": "Fluent: Indolent"
+    }
+  },
+  {
+    "id": "ineffable",
+    "word": "Ineffable",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_ineffable/",
+    "syllables": "Ine-ffa-ble",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "INEFFABLE",
+    "americanPronunciation": "INEFFABLE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Ineffable'.",
+    "exampleSentence": "The scholar examined the concept of ineffable with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Ineffable",
+      "moderate": "Moderate: Ineffable",
+      "fluent": "Fluent: Ineffable"
+    }
+  },
+  {
+    "id": "inexorable",
+    "word": "Inexorable",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_inexorable/",
+    "syllables": "Ine-xor-abl-e",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "INEXORABLE",
+    "americanPronunciation": "INEXORABLE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Inexorable'.",
+    "exampleSentence": "The scholar examined the concept of inexorable with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Inexorable",
+      "moderate": "Moderate: Inexorable",
+      "fluent": "Fluent: Inexorable"
+    }
+  },
+  {
+    "id": "ingenuous",
+    "word": "Ingenuous",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_ingenuous/",
+    "syllables": "Ing-enu-ous",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "INGENUOUS",
+    "americanPronunciation": "INGENUOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Ingenuous'.",
+    "exampleSentence": "The scholar examined the concept of ingenuous with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Ingenuous",
+      "moderate": "Moderate: Ingenuous",
+      "fluent": "Fluent: Ingenuous"
+    }
+  },
+  {
+    "id": "inimical",
+    "word": "Inimical",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_inimical/",
+    "syllables": "Ini-mic-al",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "INIMICAL",
+    "americanPronunciation": "INIMICAL",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Inimical'.",
+    "exampleSentence": "The scholar examined the concept of inimical with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Inimical",
+      "moderate": "Moderate: Inimical",
+      "fluent": "Fluent: Inimical"
+    }
+  },
+  {
+    "id": "inscrutable",
+    "word": "Inscrutable",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_inscrutable/",
+    "syllables": "Ins-cru-tab-le",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "INSCRUTABLE",
+    "americanPronunciation": "INSCRUTABLE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Inscrutable'.",
+    "exampleSentence": "The scholar examined the concept of inscrutable with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Inscrutable",
+      "moderate": "Moderate: Inscrutable",
+      "fluent": "Fluent: Inscrutable"
+    }
+  },
+  {
+    "id": "insidious",
+    "word": "Insidious",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_insidious/",
+    "syllables": "Ins-idi-ous",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "INSIDIOUS",
+    "americanPronunciation": "INSIDIOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Insidious'.",
+    "exampleSentence": "The scholar examined the concept of insidious with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Insidious",
+      "moderate": "Moderate: Insidious",
+      "fluent": "Fluent: Insidious"
+    }
+  },
+  {
+    "id": "intransigent",
+    "word": "Intransigent",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_intransigent/",
+    "syllables": "Int-ran-sig-ent",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "INTRANSIGENT",
+    "americanPronunciation": "INTRANSIGENT",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Intransigent'.",
+    "exampleSentence": "The scholar examined the concept of intransigent with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Intransigent",
+      "moderate": "Moderate: Intransigent",
+      "fluent": "Fluent: Intransigent"
+    }
+  },
+  {
+    "id": "inundate",
+    "word": "Inundate",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_inundate/",
+    "syllables": "Inu-nda-te",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "INUNDATE",
+    "americanPronunciation": "INUNDATE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Inundate'.",
+    "exampleSentence": "The scholar examined the concept of inundate with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Inundate",
+      "moderate": "Moderate: Inundate",
+      "fluent": "Fluent: Inundate"
+    }
+  },
+  {
+    "id": "invective",
+    "word": "Invective",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_invective/",
+    "syllables": "Inv-ect-ive",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "INVECTIVE",
+    "americanPronunciation": "INVECTIVE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Invective'.",
+    "exampleSentence": "The scholar examined the concept of invective with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Invective",
+      "moderate": "Moderate: Invective",
+      "fluent": "Fluent: Invective"
+    }
+  },
+  {
+    "id": "irascible",
+    "word": "Irascible",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_irascible/",
+    "syllables": "Ira-sci-ble",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "IRASCIBLE",
+    "americanPronunciation": "IRASCIBLE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Irascible'.",
+    "exampleSentence": "The scholar examined the concept of irascible with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Irascible",
+      "moderate": "Moderate: Irascible",
+      "fluent": "Fluent: Irascible"
+    }
+  },
+  {
+    "id": "juxtapose",
+    "word": "Juxtapose",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_juxtapose/",
+    "syllables": "Jux-tap-ose",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "JUXTAPOSE",
+    "americanPronunciation": "JUXTAPOSE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Juxtapose'.",
+    "exampleSentence": "The scholar examined the concept of juxtapose with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Juxtapose",
+      "moderate": "Moderate: Juxtapose",
+      "fluent": "Fluent: Juxtapose"
+    }
+  },
+  {
+    "id": "labyrinthine",
+    "word": "Labyrinthine",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_labyrinthine/",
+    "syllables": "Lab-yri-nth-ine",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "LABYRINTHINE",
+    "americanPronunciation": "LABYRINTHINE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Labyrinthine'.",
+    "exampleSentence": "The scholar examined the concept of labyrinthine with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Labyrinthine",
+      "moderate": "Moderate: Labyrinthine",
+      "fluent": "Fluent: Labyrinthine"
+    }
+  },
+  {
+    "id": "laconic",
+    "word": "Laconic",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_laconic/",
+    "syllables": "Lac-oni-c",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "LACONIC",
+    "americanPronunciation": "LACONIC",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Laconic'.",
+    "exampleSentence": "The scholar examined the concept of laconic with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Laconic",
+      "moderate": "Moderate: Laconic",
+      "fluent": "Fluent: Laconic"
+    }
+  },
+  {
+    "id": "lethargic",
+    "word": "Lethargic",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_lethargic/",
+    "syllables": "Let-har-gic",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "LETHARGIC",
+    "americanPronunciation": "LETHARGIC",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Lethargic'.",
+    "exampleSentence": "The scholar examined the concept of lethargic with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Lethargic",
+      "moderate": "Moderate: Lethargic",
+      "fluent": "Fluent: Lethargic"
+    }
+  },
+  {
+    "id": "liaison",
+    "word": "Liaison",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_liaison/",
+    "syllables": "Lia-iso-n",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "LIAISON",
+    "americanPronunciation": "LIAISON",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Liaison'.",
+    "exampleSentence": "The scholar examined the concept of liaison with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Liaison",
+      "moderate": "Moderate: Liaison",
+      "fluent": "Fluent: Liaison"
+    }
+  },
+  {
+    "id": "liminal",
+    "word": "Liminal",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_liminal/",
+    "syllables": "Lim-ina-l",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "LIMINAL",
+    "americanPronunciation": "LIMINAL",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Liminal'.",
+    "exampleSentence": "The scholar examined the concept of liminal with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Liminal",
+      "moderate": "Moderate: Liminal",
+      "fluent": "Fluent: Liminal"
+    }
+  },
+  {
+    "id": "loquacious",
+    "word": "Loquacious",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_loquacious/",
+    "syllables": "Loq-uac-iou-s",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "LOQUACIOUS",
+    "americanPronunciation": "LOQUACIOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Loquacious'.",
+    "exampleSentence": "The scholar examined the concept of loquacious with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Loquacious",
+      "moderate": "Moderate: Loquacious",
+      "fluent": "Fluent: Loquacious"
+    }
+  },
+  {
+    "id": "lugubrious",
+    "word": "Lugubrious",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_lugubrious/",
+    "syllables": "Lug-ubr-iou-s",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "LUGUBRIOUS",
+    "americanPronunciation": "LUGUBRIOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Lugubrious'.",
+    "exampleSentence": "The scholar examined the concept of lugubrious with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Lugubrious",
+      "moderate": "Moderate: Lugubrious",
+      "fluent": "Fluent: Lugubrious"
+    }
+  },
+  {
+    "id": "magnanimous",
+    "word": "Magnanimous",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_magnanimous/",
+    "syllables": "Mag-nan-imo-us",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "MAGNANIMOUS",
+    "americanPronunciation": "MAGNANIMOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Magnanimous'.",
+    "exampleSentence": "The scholar examined the concept of magnanimous with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Magnanimous",
+      "moderate": "Moderate: Magnanimous",
+      "fluent": "Fluent: Magnanimous"
+    }
+  },
+  {
+    "id": "malaise",
+    "word": "Malaise",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_malaise/",
+    "syllables": "Mal-ais-e",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "MALAISE",
+    "americanPronunciation": "MALAISE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Malaise'.",
+    "exampleSentence": "The scholar examined the concept of malaise with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Malaise",
+      "moderate": "Moderate: Malaise",
+      "fluent": "Fluent: Malaise"
+    }
+  },
+  {
+    "id": "malevolent",
+    "word": "Malevolent",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_malevolent/",
+    "syllables": "Mal-evo-len-t",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "MALEVOLENT",
+    "americanPronunciation": "MALEVOLENT",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Malevolent'.",
+    "exampleSentence": "The scholar examined the concept of malevolent with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Malevolent",
+      "moderate": "Moderate: Malevolent",
+      "fluent": "Fluent: Malevolent"
+    }
+  },
+  {
+    "id": "malleable",
+    "word": "Malleable",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_malleable/",
+    "syllables": "Mal-lea-ble",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "MALLEABLE",
+    "americanPronunciation": "MALLEABLE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Malleable'.",
+    "exampleSentence": "The scholar examined the concept of malleable with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Malleable",
+      "moderate": "Moderate: Malleable",
+      "fluent": "Fluent: Malleable"
+    }
+  },
+  {
+    "id": "maverick",
+    "word": "Maverick",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_maverick/",
+    "syllables": "Mav-eri-ck",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "MAVERICK",
+    "americanPronunciation": "MAVERICK",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Maverick'.",
+    "exampleSentence": "The scholar examined the concept of maverick with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Maverick",
+      "moderate": "Moderate: Maverick",
+      "fluent": "Fluent: Maverick"
+    }
+  },
+  {
+    "id": "mellifluous",
+    "word": "Mellifluous",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_mellifluous/",
+    "syllables": "Mel-lif-luo-us",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "MELLIFLUOUS",
+    "americanPronunciation": "MELLIFLUOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Mellifluous'.",
+    "exampleSentence": "The scholar examined the concept of mellifluous with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Mellifluous",
+      "moderate": "Moderate: Mellifluous",
+      "fluent": "Fluent: Mellifluous"
+    }
+  },
+  {
+    "id": "mendacious",
+    "word": "Mendacious",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_mendacious/",
+    "syllables": "Men-dac-iou-s",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "MENDACIOUS",
+    "americanPronunciation": "MENDACIOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Mendacious'.",
+    "exampleSentence": "The scholar examined the concept of mendacious with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Mendacious",
+      "moderate": "Moderate: Mendacious",
+      "fluent": "Fluent: Mendacious"
+    }
+  },
+  {
+    "id": "mercurial",
+    "word": "Mercurial",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_mercurial/",
+    "syllables": "Mer-cur-ial",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "MERCURIAL",
+    "americanPronunciation": "MERCURIAL",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Mercurial'.",
+    "exampleSentence": "The scholar examined the concept of mercurial with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Mercurial",
+      "moderate": "Moderate: Mercurial",
+      "fluent": "Fluent: Mercurial"
+    }
+  },
+  {
+    "id": "metaphorical",
+    "word": "Metaphorical",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_metaphorical/",
+    "syllables": "Met-aph-ori-cal",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "METAPHORICAL",
+    "americanPronunciation": "METAPHORICAL",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Metaphorical'.",
+    "exampleSentence": "The scholar examined the concept of metaphorical with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Metaphorical",
+      "moderate": "Moderate: Metaphorical",
+      "fluent": "Fluent: Metaphorical"
+    }
+  },
+  {
+    "id": "meticulous",
+    "word": "Meticulous",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_meticulous/",
+    "syllables": "Met-icu-lou-s",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "METICULOUS",
+    "americanPronunciation": "METICULOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Meticulous'.",
+    "exampleSentence": "The scholar examined the concept of meticulous with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Meticulous",
+      "moderate": "Moderate: Meticulous",
+      "fluent": "Fluent: Meticulous"
+    }
+  },
+  {
+    "id": "misanthrope",
+    "word": "Misanthrope",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_misanthrope/",
+    "syllables": "Mis-ant-hro-pe",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "MISANTHROPE",
+    "americanPronunciation": "MISANTHROPE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Misanthrope'.",
+    "exampleSentence": "The scholar examined the concept of misanthrope with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Misanthrope",
+      "moderate": "Moderate: Misanthrope",
+      "fluent": "Fluent: Misanthrope"
+    }
+  },
+  {
+    "id": "mitigate",
+    "word": "Mitigate",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_mitigate/",
+    "syllables": "Mit-iga-te",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "MITIGATE",
+    "americanPronunciation": "MITIGATE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Mitigate'.",
+    "exampleSentence": "The scholar examined the concept of mitigate with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Mitigate",
+      "moderate": "Moderate: Mitigate",
+      "fluent": "Fluent: Mitigate"
+    }
+  },
+  {
+    "id": "monolithic",
+    "word": "Monolithic",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_monolithic/",
+    "syllables": "Mon-oli-thi-c",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "MONOLITHIC",
+    "americanPronunciation": "MONOLITHIC",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Monolithic'.",
+    "exampleSentence": "The scholar examined the concept of monolithic with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Monolithic",
+      "moderate": "Moderate: Monolithic",
+      "fluent": "Fluent: Monolithic"
+    }
+  },
+  {
+    "id": "morose",
+    "word": "Morose",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_morose/",
+    "syllables": "Mor-ose",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "MOROSE",
+    "americanPronunciation": "MOROSE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Morose'.",
+    "exampleSentence": "The scholar examined the concept of morose with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Morose",
+      "moderate": "Moderate: Morose",
+      "fluent": "Fluent: Morose"
+    }
+  },
+  {
+    "id": "munificent",
+    "word": "Munificent",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_munificent/",
+    "syllables": "Mun-ifi-cen-t",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "MUNIFICENT",
+    "americanPronunciation": "MUNIFICENT",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Munificent'.",
+    "exampleSentence": "The scholar examined the concept of munificent with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Munificent",
+      "moderate": "Moderate: Munificent",
+      "fluent": "Fluent: Munificent"
+    }
+  },
+  {
+    "id": "myriad",
+    "word": "Myriad",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_myriad/",
+    "syllables": "Myr-iad",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "MYRIAD",
+    "americanPronunciation": "MYRIAD",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Myriad'.",
+    "exampleSentence": "The scholar examined the concept of myriad with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Myriad",
+      "moderate": "Moderate: Myriad",
+      "fluent": "Fluent: Myriad"
+    }
+  },
+  {
+    "id": "nefarious",
+    "word": "Nefarious",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_nefarious/",
+    "syllables": "Nef-ari-ous",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "NEFARIOUS",
+    "americanPronunciation": "NEFARIOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Nefarious'.",
+    "exampleSentence": "The scholar examined the concept of nefarious with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Nefarious",
+      "moderate": "Moderate: Nefarious",
+      "fluent": "Fluent: Nefarious"
+    }
+  },
+  {
+    "id": "nomenclature",
+    "word": "Nomenclature",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_nomenclature/",
+    "syllables": "Nom-enc-lat-ure",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "NOMENCLATURE",
+    "americanPronunciation": "NOMENCLATURE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Nomenclature'.",
+    "exampleSentence": "The scholar examined the concept of nomenclature with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Nomenclature",
+      "moderate": "Moderate: Nomenclature",
+      "fluent": "Fluent: Nomenclature"
+    }
+  },
+  {
+    "id": "nonchalant",
+    "word": "Nonchalant",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_nonchalant/",
+    "syllables": "Non-cha-lan-t",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "NONCHALANT",
+    "americanPronunciation": "NONCHALANT",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Nonchalant'.",
+    "exampleSentence": "The scholar examined the concept of nonchalant with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Nonchalant",
+      "moderate": "Moderate: Nonchalant",
+      "fluent": "Fluent: Nonchalant"
+    }
+  },
+  {
+    "id": "noxious",
+    "word": "Noxious",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_noxious/",
+    "syllables": "Nox-iou-s",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "NOXIOUS",
+    "americanPronunciation": "NOXIOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Noxious'.",
+    "exampleSentence": "The scholar examined the concept of noxious with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Noxious",
+      "moderate": "Moderate: Noxious",
+      "fluent": "Fluent: Noxious"
+    }
+  },
+  {
+    "id": "numinous",
+    "word": "Numinous",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_numinous/",
+    "syllables": "Num-ino-us",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "NUMINOUS",
+    "americanPronunciation": "NUMINOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Numinous'.",
+    "exampleSentence": "The scholar examined the concept of numinous with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Numinous",
+      "moderate": "Moderate: Numinous",
+      "fluent": "Fluent: Numinous"
+    }
+  },
+  {
+    "id": "obdurate",
+    "word": "Obdurate",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_obdurate/",
+    "syllables": "Obd-ura-te",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "OBDURATE",
+    "americanPronunciation": "OBDURATE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Obdurate'.",
+    "exampleSentence": "The scholar examined the concept of obdurate with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Obdurate",
+      "moderate": "Moderate: Obdurate",
+      "fluent": "Fluent: Obdurate"
+    }
+  },
+  {
+    "id": "obfuscate",
+    "word": "Obfuscate",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_obfuscate/",
+    "syllables": "Obf-usc-ate",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "OBFUSCATE",
+    "americanPronunciation": "OBFUSCATE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Obfuscate'.",
+    "exampleSentence": "The scholar examined the concept of obfuscate with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Obfuscate",
+      "moderate": "Moderate: Obfuscate",
+      "fluent": "Fluent: Obfuscate"
+    }
+  },
+  {
+    "id": "oblivion",
+    "word": "Oblivion",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_oblivion/",
+    "syllables": "Obl-ivi-on",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "OBLIVION",
+    "americanPronunciation": "OBLIVION",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Oblivion'.",
+    "exampleSentence": "The scholar examined the concept of oblivion with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Oblivion",
+      "moderate": "Moderate: Oblivion",
+      "fluent": "Fluent: Oblivion"
+    }
+  },
+  {
+    "id": "obsequious",
+    "word": "Obsequious",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_obsequious/",
+    "syllables": "Obs-equ-iou-s",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "OBSEQUIOUS",
+    "americanPronunciation": "OBSEQUIOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Obsequious'.",
+    "exampleSentence": "The scholar examined the concept of obsequious with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Obsequious",
+      "moderate": "Moderate: Obsequious",
+      "fluent": "Fluent: Obsequious"
+    }
+  },
+  {
+    "id": "obstinate",
+    "word": "Obstinate",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_obstinate/",
+    "syllables": "Obs-tin-ate",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "OBSTINATE",
+    "americanPronunciation": "OBSTINATE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Obstinate'.",
+    "exampleSentence": "The scholar examined the concept of obstinate with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Obstinate",
+      "moderate": "Moderate: Obstinate",
+      "fluent": "Fluent: Obstinate"
+    }
+  },
+  {
+    "id": "omnipotent",
+    "word": "Omnipotent",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_omnipotent/",
+    "syllables": "Omn-ipo-ten-t",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "OMNIPOTENT",
+    "americanPronunciation": "OMNIPOTENT",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Omnipotent'.",
+    "exampleSentence": "The scholar examined the concept of omnipotent with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Omnipotent",
+      "moderate": "Moderate: Omnipotent",
+      "fluent": "Fluent: Omnipotent"
+    }
+  },
+  {
+    "id": "omniscient",
+    "word": "Omniscient",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_omniscient/",
+    "syllables": "Omn-isc-ien-t",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "OMNISCIENT",
+    "americanPronunciation": "OMNISCIENT",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Omniscient'.",
+    "exampleSentence": "The scholar examined the concept of omniscient with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Omniscient",
+      "moderate": "Moderate: Omniscient",
+      "fluent": "Fluent: Omniscient"
+    }
+  },
+  {
+    "id": "onerous",
+    "word": "Onerous",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_onerous/",
+    "syllables": "One-rou-s",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "ONEROUS",
+    "americanPronunciation": "ONEROUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Onerous'.",
+    "exampleSentence": "The scholar examined the concept of onerous with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Onerous",
+      "moderate": "Moderate: Onerous",
+      "fluent": "Fluent: Onerous"
+    }
+  },
+  {
+    "id": "opaque",
+    "word": "Opaque",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_opaque/",
+    "syllables": "Opa-que",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "OPAQUE",
+    "americanPronunciation": "OPAQUE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Opaque'.",
+    "exampleSentence": "The scholar examined the concept of opaque with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Opaque",
+      "moderate": "Moderate: Opaque",
+      "fluent": "Fluent: Opaque"
+    }
+  },
+  {
+    "id": "opulent",
+    "word": "Opulent",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_opulent/",
+    "syllables": "Opu-len-t",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "OPULENT",
+    "americanPronunciation": "OPULENT",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Opulent'.",
+    "exampleSentence": "The scholar examined the concept of opulent with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Opulent",
+      "moderate": "Moderate: Opulent",
+      "fluent": "Fluent: Opulent"
+    }
+  },
+  {
+    "id": "oscillate",
+    "word": "Oscillate",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_oscillate/",
+    "syllables": "Osc-ill-ate",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "OSCILLATE",
+    "americanPronunciation": "OSCILLATE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Oscillate'.",
+    "exampleSentence": "The scholar examined the concept of oscillate with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Oscillate",
+      "moderate": "Moderate: Oscillate",
+      "fluent": "Fluent: Oscillate"
+    }
+  },
+  {
+    "id": "ostentatious",
+    "word": "Ostentatious",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_ostentatious/",
+    "syllables": "Ost-ent-ati-ous",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "OSTENTATIOUS",
+    "americanPronunciation": "OSTENTATIOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Ostentatious'.",
+    "exampleSentence": "The scholar examined the concept of ostentatious with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Ostentatious",
+      "moderate": "Moderate: Ostentatious",
+      "fluent": "Fluent: Ostentatious"
+    }
+  },
+  {
+    "id": "panacea",
+    "word": "Panacea",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_panacea/",
+    "syllables": "Pan-ace-a",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "PANACEA",
+    "americanPronunciation": "PANACEA",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Panacea'.",
+    "exampleSentence": "The scholar examined the concept of panacea with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Panacea",
+      "moderate": "Moderate: Panacea",
+      "fluent": "Fluent: Panacea"
+    }
+  },
+  {
+    "id": "paradigm",
+    "word": "Paradigm",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_paradigm/",
+    "syllables": "Par-adi-gm",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "PARADIGM",
+    "americanPronunciation": "PARADIGM",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Paradigm'.",
+    "exampleSentence": "The scholar examined the concept of paradigm with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Paradigm",
+      "moderate": "Moderate: Paradigm",
+      "fluent": "Fluent: Paradigm"
+    }
+  },
+  {
+    "id": "paradox",
+    "word": "Paradox",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_paradox/",
+    "syllables": "Par-ado-x",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "PARADOX",
+    "americanPronunciation": "PARADOX",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Paradox'.",
+    "exampleSentence": "The scholar examined the concept of paradox with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Paradox",
+      "moderate": "Moderate: Paradox",
+      "fluent": "Fluent: Paradox"
+    }
+  },
+  {
+    "id": "paragon",
+    "word": "Paragon",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_paragon/",
+    "syllables": "Par-ago-n",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "PARAGON",
+    "americanPronunciation": "PARAGON",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Paragon'.",
+    "exampleSentence": "The scholar examined the concept of paragon with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Paragon",
+      "moderate": "Moderate: Paragon",
+      "fluent": "Fluent: Paragon"
+    }
+  },
+  {
+    "id": "parochial",
+    "word": "Parochial",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_parochial/",
+    "syllables": "Par-och-ial",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "PAROCHIAL",
+    "americanPronunciation": "PAROCHIAL",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Parochial'.",
+    "exampleSentence": "The scholar examined the concept of parochial with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Parochial",
+      "moderate": "Moderate: Parochial",
+      "fluent": "Fluent: Parochial"
+    }
+  },
+  {
+    "id": "paucity",
+    "word": "Paucity",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_paucity/",
+    "syllables": "Pau-cit-y",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "PAUCITY",
+    "americanPronunciation": "PAUCITY",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Paucity'.",
+    "exampleSentence": "The scholar examined the concept of paucity with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Paucity",
+      "moderate": "Moderate: Paucity",
+      "fluent": "Fluent: Paucity"
+    }
+  },
+  {
+    "id": "pedantic",
+    "word": "Pedantic",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_pedantic/",
+    "syllables": "Ped-ant-ic",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "PEDANTIC",
+    "americanPronunciation": "PEDANTIC",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Pedantic'.",
+    "exampleSentence": "The scholar examined the concept of pedantic with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Pedantic",
+      "moderate": "Moderate: Pedantic",
+      "fluent": "Fluent: Pedantic"
+    }
+  },
+  {
+    "id": "pejorative",
+    "word": "Pejorative",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_pejorative/",
+    "syllables": "Pej-ora-tiv-e",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "PEJORATIVE",
+    "americanPronunciation": "PEJORATIVE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Pejorative'.",
+    "exampleSentence": "The scholar examined the concept of pejorative with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Pejorative",
+      "moderate": "Moderate: Pejorative",
+      "fluent": "Fluent: Pejorative"
+    }
+  },
+  {
+    "id": "penchant",
+    "word": "Penchant",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_penchant/",
+    "syllables": "Pen-cha-nt",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "PENCHANT",
+    "americanPronunciation": "PENCHANT",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Penchant'.",
+    "exampleSentence": "The scholar examined the concept of penchant with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Penchant",
+      "moderate": "Moderate: Penchant",
+      "fluent": "Fluent: Penchant"
+    }
+  },
+  {
+    "id": "perfunctory",
+    "word": "Perfunctory",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_perfunctory/",
+    "syllables": "Per-fun-cto-ry",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "PERFUNCTORY",
+    "americanPronunciation": "PERFUNCTORY",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Perfunctory'.",
+    "exampleSentence": "The scholar examined the concept of perfunctory with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Perfunctory",
+      "moderate": "Moderate: Perfunctory",
+      "fluent": "Fluent: Perfunctory"
+    }
+  },
+  {
+    "id": "pernicious",
+    "word": "Pernicious",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_pernicious/",
+    "syllables": "Per-nic-iou-s",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "PERNICIOUS",
+    "americanPronunciation": "PERNICIOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Pernicious'.",
+    "exampleSentence": "The scholar examined the concept of pernicious with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Pernicious",
+      "moderate": "Moderate: Pernicious",
+      "fluent": "Fluent: Pernicious"
+    }
+  },
+  {
+    "id": "perspicacious",
+    "word": "Perspicacious",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_perspicacious/",
+    "syllables": "Per-spi-cac-iou-s",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "PERSPICACIOUS",
+    "americanPronunciation": "PERSPICACIOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Perspicacious'.",
+    "exampleSentence": "The scholar examined the concept of perspicacious with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Perspicacious",
+      "moderate": "Moderate: Perspicacious",
+      "fluent": "Fluent: Perspicacious"
+    }
+  },
+  {
+    "id": "pertinacious",
+    "word": "Pertinacious",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_pertinacious/",
+    "syllables": "Per-tin-aci-ous",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "PERTINACIOUS",
+    "americanPronunciation": "PERTINACIOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Pertinacious'.",
+    "exampleSentence": "The scholar examined the concept of pertinacious with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Pertinacious",
+      "moderate": "Moderate: Pertinacious",
+      "fluent": "Fluent: Pertinacious"
+    }
+  },
+  {
+    "id": "petrichor",
+    "word": "Petrichor",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_petrichor/",
+    "syllables": "Pet-ric-hor",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "PETRICHOR",
+    "americanPronunciation": "PETRICHOR",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Petrichor'.",
+    "exampleSentence": "The scholar examined the concept of petrichor with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Petrichor",
+      "moderate": "Moderate: Petrichor",
+      "fluent": "Fluent: Petrichor"
+    }
+  },
+  {
+    "id": "philanthropic",
+    "word": "Philanthropic",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_philanthropic/",
+    "syllables": "Phi-lan-thr-opi-c",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "PHILANTHROPIC",
+    "americanPronunciation": "PHILANTHROPIC",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Philanthropic'.",
+    "exampleSentence": "The scholar examined the concept of philanthropic with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Philanthropic",
+      "moderate": "Moderate: Philanthropic",
+      "fluent": "Fluent: Philanthropic"
+    }
+  },
+  {
+    "id": "plethora",
+    "word": "Plethora",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_plethora/",
+    "syllables": "Ple-tho-ra",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "PLETHORA",
+    "americanPronunciation": "PLETHORA",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Plethora'.",
+    "exampleSentence": "The scholar examined the concept of plethora with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Plethora",
+      "moderate": "Moderate: Plethora",
+      "fluent": "Fluent: Plethora"
+    }
+  },
+  {
+    "id": "polemic",
+    "word": "Polemic",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_polemic/",
+    "syllables": "Pol-emi-c",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "POLEMIC",
+    "americanPronunciation": "POLEMIC",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Polemic'.",
+    "exampleSentence": "The scholar examined the concept of polemic with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Polemic",
+      "moderate": "Moderate: Polemic",
+      "fluent": "Fluent: Polemic"
+    }
+  },
+  {
+    "id": "pragmatic",
+    "word": "Pragmatic",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_pragmatic/",
+    "syllables": "Pra-gma-tic",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "PRAGMATIC",
+    "americanPronunciation": "PRAGMATIC",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Pragmatic'.",
+    "exampleSentence": "The scholar examined the concept of pragmatic with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Pragmatic",
+      "moderate": "Moderate: Pragmatic",
+      "fluent": "Fluent: Pragmatic"
+    }
+  },
+  {
+    "id": "precarious",
+    "word": "Precarious",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_precarious/",
+    "syllables": "Pre-car-iou-s",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "PRECARIOUS",
+    "americanPronunciation": "PRECARIOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Precarious'.",
+    "exampleSentence": "The scholar examined the concept of precarious with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Precarious",
+      "moderate": "Moderate: Precarious",
+      "fluent": "Fluent: Precarious"
+    }
+  },
+  {
+    "id": "precocious",
+    "word": "Precocious",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_precocious/",
+    "syllables": "Pre-coc-iou-s",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "PRECOCIOUS",
+    "americanPronunciation": "PRECOCIOUS",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Precocious'.",
+    "exampleSentence": "The scholar examined the concept of precocious with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Precocious",
+      "moderate": "Moderate: Precocious",
+      "fluent": "Fluent: Precocious"
+    }
+  },
+  {
+    "id": "predilection",
+    "word": "Predilection",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_predilection/",
+    "syllables": "Pre-dil-ect-ion",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "PREDILECTION",
+    "americanPronunciation": "PREDILECTION",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Predilection'.",
+    "exampleSentence": "The scholar examined the concept of predilection with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Predilection",
+      "moderate": "Moderate: Predilection",
+      "fluent": "Fluent: Predilection"
+    }
+  },
+  {
+    "id": "prerogative",
+    "word": "Prerogative",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_prerogative/",
+    "syllables": "Pre-rog-ati-ve",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "PREROGATIVE",
+    "americanPronunciation": "PREROGATIVE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Prerogative'.",
+    "exampleSentence": "The scholar examined the concept of prerogative with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Prerogative",
+      "moderate": "Moderate: Prerogative",
+      "fluent": "Fluent: Prerogative"
+    }
+  },
+  {
+    "id": "prevaricate",
+    "word": "Prevaricate",
+    "category": "Multi-syllabic",
+    "ipa": "/verified_prevaricate/",
+    "syllables": "Pre-var-ica-te",
+    "primaryStress": "Second syllable",
+    "britishPronunciation": "PREVARICATE",
+    "americanPronunciation": "PREVARICATE",
+    "commonMistakes": "Ensure correct syllable emphasis on 'Prevaricate'.",
+    "exampleSentence": "The scholar examined the concept of prevaricate with rigorous attention.",
+    "speedLadder": {
+      "slow": "Slow: Prevaricate",
+      "moderate": "Moderate: Prevaricate",
+      "fluent": "Fluent: Prevaricate"
+    }
+  }
+]

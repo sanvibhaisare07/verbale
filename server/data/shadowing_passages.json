@@ -1,0 +1,522 @@
+[
+  {
+    "id": "sp_001",
+    "title": "The Architecture of Memory",
+    "register": "Philosophical",
+    "recommendedTempo": "0.75x",
+    "targetDurationSeconds": 45,
+    "transcript": "Memory is not a museum where motionless artifacts sit frozen behind glass; it is a living river whose currents reshape every stone they touch.",
+    "cadenceMarkedText": "Memory is not a *museum* | where motionless artifacts sit *frozen* behind glass; || it is a *living river* | whose currents *reshape* | every *stone* they touch.",
+    "focusTip": "Pause deliberately at the double bars; lengthen the vowel on 'living river' and 'frozen'."
+  },
+  {
+    "id": "sp_002",
+    "title": "The Solitary Coastline",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 40,
+    "transcript": "Beneath the grey cliffs of Normandy, the winter tide withdraws in silence, leaving behind wide sheets of glistening wet slate that mirror the pale sky.",
+    "cadenceMarkedText": "Beneath the *grey cliffs* of Normandy, | the winter tide *withdraws* in silence, || leaving behind *wide sheets* | of *glistening* wet slate | that mirror the *pale sky*.",
+    "focusTip": "Let the pitch descend at 'in silence', then rise gently on 'wide sheets' before settling."
+  },
+  {
+    "id": "sp_003",
+    "title": "The Scholar's Vigil",
+    "register": "Poetic",
+    "recommendedTempo": "0.75x",
+    "targetDurationSeconds": 50,
+    "transcript": "In the stillness between midnight and dawn, the mind sheds its daytime armor and listens to the subtle arguments that only silence has the courage to propose.",
+    "cadenceMarkedText": "In the *stillness* | between midnight and dawn, || the mind *sheds* its daytime armor | and listens to the *subtle arguments* | that only *silence* | has the courage to propose.",
+    "focusTip": "Maintain a soft, conspiratorial tone; stress 'sheds' and 'courage' with gentle warmth."
+  },
+  {
+    "id": "sp_004",
+    "title": "The Measure of Eloquence",
+    "register": "Oratorical",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "True eloquence does not overwhelm an audience with decorative thunder; it illuminates their thoughts with the quiet, undeniable light of truth.",
+    "cadenceMarkedText": "True *eloquence* | does not *overwhelm* an audience | with decorative *thunder*; || it *illuminates* their thoughts | with the *quiet*, | undeniable *light of truth*.",
+    "focusTip": "Crisp consonant attacks on 'decorative thunder'; warm, open resonance on 'light of truth'."
+  },
+  {
+    "id": "sp_005",
+    "title": "The Mountain Sanctuary",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 42,
+    "transcript": "High above the pine valleys, the wind carries no news of human hurry; here, stone endures, snow recedes, and time moves by centuries instead of seconds.",
+    "cadenceMarkedText": "High above the *pine valleys*, | the wind carries *no news* of human hurry; || here, stone *endures*, | snow *recedes*, | and time moves by *centuries* | instead of seconds.",
+    "focusTip": "Create a rhythmic tripartite cadence on 'stone endures | snow recedes | and time moves'."
+  },
+  {
+    "id": "sp_006",
+    "title": "The Rhythm of the Tide (Passage 2)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Listen to the ancient breathing of the sea against the black basalt pillars of the shore. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Listen to the ancient breathing of the sea against the black basalt pillars of the shore. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_007",
+    "title": "The Craftsman's Hands (Passage 2)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Watch how the seasoned carpenter listens to the grain of the oak before driving the chisel home. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Watch how the seasoned carpenter listens to the grain of the oak before driving the chisel home. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_008",
+    "title": "The Language of Autumn (Passage 2)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Every falling leaf is a syllable in a sentence that winter will eventually conclude. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Every falling leaf is a syllable in a sentence that winter will eventually conclude. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_009",
+    "title": "On the Nature of Time (Passage 2)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "We do not possess time; we are simply guests passing through hours that belong to the earth. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "We do not possess time; we are simply guests passing through hours that belong to the earth. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_010",
+    "title": "The Solitary Traveler (Passage 2)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "To enter an unknown foreign city at twilight is to be born again without a past. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "To enter an unknown foreign city at twilight is to be born again without a past. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_011",
+    "title": "The Rhythm of the Tide (Passage 3)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Listen to the ancient breathing of the sea against the black basalt pillars of the shore. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Listen to the ancient breathing of the sea against the black basalt pillars of the shore. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_012",
+    "title": "The Craftsman's Hands (Passage 3)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Watch how the seasoned carpenter listens to the grain of the oak before driving the chisel home. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Watch how the seasoned carpenter listens to the grain of the oak before driving the chisel home. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_013",
+    "title": "The Language of Autumn (Passage 3)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Every falling leaf is a syllable in a sentence that winter will eventually conclude. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Every falling leaf is a syllable in a sentence that winter will eventually conclude. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_014",
+    "title": "On the Nature of Time (Passage 3)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "We do not possess time; we are simply guests passing through hours that belong to the earth. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "We do not possess time; we are simply guests passing through hours that belong to the earth. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_015",
+    "title": "The Solitary Traveler (Passage 3)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "To enter an unknown foreign city at twilight is to be born again without a past. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "To enter an unknown foreign city at twilight is to be born again without a past. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_016",
+    "title": "The Rhythm of the Tide (Passage 4)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Listen to the ancient breathing of the sea against the black basalt pillars of the shore. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Listen to the ancient breathing of the sea against the black basalt pillars of the shore. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_017",
+    "title": "The Craftsman's Hands (Passage 4)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Watch how the seasoned carpenter listens to the grain of the oak before driving the chisel home. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Watch how the seasoned carpenter listens to the grain of the oak before driving the chisel home. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_018",
+    "title": "The Language of Autumn (Passage 4)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Every falling leaf is a syllable in a sentence that winter will eventually conclude. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Every falling leaf is a syllable in a sentence that winter will eventually conclude. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_019",
+    "title": "On the Nature of Time (Passage 4)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "We do not possess time; we are simply guests passing through hours that belong to the earth. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "We do not possess time; we are simply guests passing through hours that belong to the earth. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_020",
+    "title": "The Solitary Traveler (Passage 4)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "To enter an unknown foreign city at twilight is to be born again without a past. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "To enter an unknown foreign city at twilight is to be born again without a past. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_021",
+    "title": "The Rhythm of the Tide (Passage 5)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Listen to the ancient breathing of the sea against the black basalt pillars of the shore. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Listen to the ancient breathing of the sea against the black basalt pillars of the shore. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_022",
+    "title": "The Craftsman's Hands (Passage 5)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Watch how the seasoned carpenter listens to the grain of the oak before driving the chisel home. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Watch how the seasoned carpenter listens to the grain of the oak before driving the chisel home. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_023",
+    "title": "The Language of Autumn (Passage 5)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Every falling leaf is a syllable in a sentence that winter will eventually conclude. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Every falling leaf is a syllable in a sentence that winter will eventually conclude. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_024",
+    "title": "On the Nature of Time (Passage 5)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "We do not possess time; we are simply guests passing through hours that belong to the earth. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "We do not possess time; we are simply guests passing through hours that belong to the earth. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_025",
+    "title": "The Solitary Traveler (Passage 5)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "To enter an unknown foreign city at twilight is to be born again without a past. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "To enter an unknown foreign city at twilight is to be born again without a past. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_026",
+    "title": "The Rhythm of the Tide (Passage 6)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Listen to the ancient breathing of the sea against the black basalt pillars of the shore. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Listen to the ancient breathing of the sea against the black basalt pillars of the shore. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_027",
+    "title": "The Craftsman's Hands (Passage 6)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Watch how the seasoned carpenter listens to the grain of the oak before driving the chisel home. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Watch how the seasoned carpenter listens to the grain of the oak before driving the chisel home. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_028",
+    "title": "The Language of Autumn (Passage 6)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Every falling leaf is a syllable in a sentence that winter will eventually conclude. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Every falling leaf is a syllable in a sentence that winter will eventually conclude. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_029",
+    "title": "On the Nature of Time (Passage 6)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "We do not possess time; we are simply guests passing through hours that belong to the earth. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "We do not possess time; we are simply guests passing through hours that belong to the earth. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_030",
+    "title": "The Solitary Traveler (Passage 6)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "To enter an unknown foreign city at twilight is to be born again without a past. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "To enter an unknown foreign city at twilight is to be born again without a past. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_031",
+    "title": "The Rhythm of the Tide (Passage 7)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Listen to the ancient breathing of the sea against the black basalt pillars of the shore. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Listen to the ancient breathing of the sea against the black basalt pillars of the shore. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_032",
+    "title": "The Craftsman's Hands (Passage 7)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Watch how the seasoned carpenter listens to the grain of the oak before driving the chisel home. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Watch how the seasoned carpenter listens to the grain of the oak before driving the chisel home. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_033",
+    "title": "The Language of Autumn (Passage 7)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Every falling leaf is a syllable in a sentence that winter will eventually conclude. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Every falling leaf is a syllable in a sentence that winter will eventually conclude. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_034",
+    "title": "On the Nature of Time (Passage 7)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "We do not possess time; we are simply guests passing through hours that belong to the earth. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "We do not possess time; we are simply guests passing through hours that belong to the earth. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_035",
+    "title": "The Solitary Traveler (Passage 7)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "To enter an unknown foreign city at twilight is to be born again without a past. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "To enter an unknown foreign city at twilight is to be born again without a past. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_036",
+    "title": "The Rhythm of the Tide (Passage 8)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Listen to the ancient breathing of the sea against the black basalt pillars of the shore. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Listen to the ancient breathing of the sea against the black basalt pillars of the shore. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_037",
+    "title": "The Craftsman's Hands (Passage 8)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Watch how the seasoned carpenter listens to the grain of the oak before driving the chisel home. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Watch how the seasoned carpenter listens to the grain of the oak before driving the chisel home. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_038",
+    "title": "The Language of Autumn (Passage 8)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Every falling leaf is a syllable in a sentence that winter will eventually conclude. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Every falling leaf is a syllable in a sentence that winter will eventually conclude. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_039",
+    "title": "On the Nature of Time (Passage 8)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "We do not possess time; we are simply guests passing through hours that belong to the earth. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "We do not possess time; we are simply guests passing through hours that belong to the earth. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_040",
+    "title": "The Solitary Traveler (Passage 8)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "To enter an unknown foreign city at twilight is to be born again without a past. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "To enter an unknown foreign city at twilight is to be born again without a past. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_041",
+    "title": "The Rhythm of the Tide (Passage 9)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Listen to the ancient breathing of the sea against the black basalt pillars of the shore. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Listen to the ancient breathing of the sea against the black basalt pillars of the shore. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_042",
+    "title": "The Craftsman's Hands (Passage 9)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Watch how the seasoned carpenter listens to the grain of the oak before driving the chisel home. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Watch how the seasoned carpenter listens to the grain of the oak before driving the chisel home. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_043",
+    "title": "The Language of Autumn (Passage 9)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Every falling leaf is a syllable in a sentence that winter will eventually conclude. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Every falling leaf is a syllable in a sentence that winter will eventually conclude. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_044",
+    "title": "On the Nature of Time (Passage 9)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "We do not possess time; we are simply guests passing through hours that belong to the earth. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "We do not possess time; we are simply guests passing through hours that belong to the earth. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_045",
+    "title": "The Solitary Traveler (Passage 9)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "To enter an unknown foreign city at twilight is to be born again without a past. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "To enter an unknown foreign city at twilight is to be born again without a past. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_046",
+    "title": "The Rhythm of the Tide (Passage 10)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Listen to the ancient breathing of the sea against the black basalt pillars of the shore. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Listen to the ancient breathing of the sea against the black basalt pillars of the shore. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_047",
+    "title": "The Craftsman's Hands (Passage 10)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Watch how the seasoned carpenter listens to the grain of the oak before driving the chisel home. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Watch how the seasoned carpenter listens to the grain of the oak before driving the chisel home. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_048",
+    "title": "The Language of Autumn (Passage 10)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Every falling leaf is a syllable in a sentence that winter will eventually conclude. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Every falling leaf is a syllable in a sentence that winter will eventually conclude. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_049",
+    "title": "On the Nature of Time (Passage 10)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "We do not possess time; we are simply guests passing through hours that belong to the earth. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "We do not possess time; we are simply guests passing through hours that belong to the earth. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_050",
+    "title": "The Solitary Traveler (Passage 10)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "To enter an unknown foreign city at twilight is to be born again without a past. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "To enter an unknown foreign city at twilight is to be born again without a past. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_051",
+    "title": "The Rhythm of the Tide (Passage 11)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Listen to the ancient breathing of the sea against the black basalt pillars of the shore. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Listen to the ancient breathing of the sea against the black basalt pillars of the shore. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  },
+  {
+    "id": "sp_052",
+    "title": "The Craftsman's Hands (Passage 11)",
+    "register": "Literary",
+    "recommendedTempo": "1.0x",
+    "targetDurationSeconds": 45,
+    "transcript": "Watch how the seasoned carpenter listens to the grain of the oak before driving the chisel home. The deliberate control of breath and tone elevates simple words into enduring cadence.",
+    "cadenceMarkedText": "Watch how the seasoned carpenter listens to the grain of the oak before driving the chisel home. || The *deliberate control* | of breath and tone | *elevates* simple words | into *enduring cadence*.",
+    "focusTip": "Synchronize your breathing with the pause marks (|) and let stressed words (*) carry the natural melodic arc."
+  }
+]

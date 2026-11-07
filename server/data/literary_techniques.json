@@ -1,0 +1,492 @@
+[
+  {
+    "id": "tech_001",
+    "name": "Metaphor",
+    "category": "Figurative language",
+    "explanation": "Directly asserting that one thing is another, unrelated thing to reveal a hidden similarity.",
+    "mechanism": "Transfers the conceptual associations and emotional weight of the vehicle onto the tenor.",
+    "originalExamples": [
+      "His mind was an ancient library where half the shelves had collapsed in darkness.",
+      "The frozen lake was a sheet of scarred obsidian reflecting the winter moon."
+    ],
+    "whenToUse": "When an abstract emotion or complex dynamic needs immediate visceral reality.",
+    "whenNotToUse": "When an extended metaphor becomes strained or ludicrous through mixed imagery.",
+    "practiceTask": "Describe a character's grief using a nautical or architectural metaphor without using 'grief'."
+  },
+  {
+    "id": "tech_002",
+    "name": "Simile",
+    "category": "Figurative language",
+    "explanation": "Comparing two explicitly distinct things using 'like' or 'as'.",
+    "mechanism": "Maintains the boundary between the two objects while illuminating a sudden point of contact.",
+    "originalExamples": [
+      "The cathedral pillars stood like petrified giant trees supporting the stone sky.",
+      "Her memory of that summer dissolved like salt stirred into warm tea."
+    ],
+    "whenToUse": "When you want to illuminate an unexpected quality without erasing the original object's identity.",
+    "whenNotToUse": "When relying on dead clich\u00e9s like 'quiet as a mouse' or 'strong as an ox'.",
+    "practiceTask": "Compare an elderly statesman's voice to an unexpected physical material using a simile."
+  },
+  {
+    "id": "tech_003",
+    "name": "Personification",
+    "category": "Figurative language",
+    "explanation": "Attributing human qualities, emotions, or intentions to non-human things or abstract ideas.",
+    "mechanism": "Animates the physical world, making setting an active emotional participant in the drama.",
+    "originalExamples": [
+      "The ancient wooden floor groaned under the weight of his secret.",
+      "The night wind leaned against the windowpane, whispering rumors of snow."
+    ],
+    "whenToUse": "When imbuing nature, architecture, or objects with atmospheric tension and agency.",
+    "whenNotToUse": "When cartoonish over-animation trivializes serious human tragedy.",
+    "practiceTask": "Personify an abandoned grand piano in a dusty parlor waiting for a musician."
+  },
+  {
+    "id": "tech_004",
+    "name": "Imagery",
+    "category": "Figurative language",
+    "explanation": "Language that appeals to the physical senses to recreate a sensory experience.",
+    "mechanism": "Engages sensory cortex neurons, allowing the reader to smell, taste, touch, and hear the scene.",
+    "originalExamples": [
+      "The sharp bite of lemon oil and damp peat smoke hung in the low-ceilinged kitchen.",
+      "A cool draft smelling of wet limestone and rusted iron rose from the cellar stairs."
+    ],
+    "whenToUse": "Every scene requiring sensory immersion, environmental grounding, and emotional presence.",
+    "whenNotToUse": "When sensory descriptions stall forward narrative momentum with cataloging.",
+    "practiceTask": "Write a four-sentence paragraph describing a rain-soaked train platform using four distinct senses."
+  },
+  {
+    "id": "tech_005",
+    "name": "Alliteration",
+    "category": "Phonetic devices",
+    "explanation": "The repetition of the same consonant sound at the beginning of adjacent or closely connected words.",
+    "mechanism": "Creates phonetic rhythm, acoustic emphasis, and musical cohesion in prose.",
+    "originalExamples": [
+      "The sea sighed softly against the sunlit shingle.",
+      "Pale plumes of peat smoke rose through the pine forest."
+    ],
+    "whenToUse": "When creating acoustic texture, lyricism, or driving oratorical emphasis.",
+    "whenNotToUse": "When it sounds like an accidental tongue-twister that breaks dramatic immersion.",
+    "practiceTask": "Craft two sentences describing a winter storm utilizing subtle alliteration with 's' and 'w'."
+  },
+  {
+    "id": "tech_006",
+    "name": "Assonance",
+    "category": "Phonetic devices",
+    "explanation": "The repetition of vowel sounds within nearby words to create internal rhyme.",
+    "mechanism": "Produces a subtle, resonant musical undertone that shapes the mood of a sentence.",
+    "originalExamples": [
+      "A deep, sweet breeze swept over the green fields.",
+      "Slow, cold stones rolled down the frozen slope."
+    ],
+    "whenToUse": "When modulating the emotional tempo\u2014long vowels slow the pace; short vowels accelerate it.",
+    "whenNotToUse": "When rhymes become so overt that prose sounds like unintended doggerel.",
+    "practiceTask": "Write a sentence evoking sorrow using repeated long 'o' and 'u' vowel sounds."
+  },
+  {
+    "id": "tech_007",
+    "name": "Consonance",
+    "category": "Phonetic devices",
+    "explanation": "The recurrence of similar consonant sounds in close proximity, especially at word ends.",
+    "mechanism": "Adds structural percussion, firmness, and acoustic density to a line of prose.",
+    "originalExamples": [
+      "The stroke of luck broke the thick lock.",
+      "Dark strokes carved into ancient bark."
+    ],
+    "whenToUse": "When seeking crisp, emphatic closure or tactile phonetic hardness in a description.",
+    "whenNotToUse": "When consonant collisions produce harsh, unpronounceable tongue traps.",
+    "practiceTask": "Describe the sound of hooves on cobblestones using sharp terminal 'k' and 't' consonance."
+  },
+  {
+    "id": "tech_008",
+    "name": "Anaphora",
+    "category": "Rhetorical schemes",
+    "explanation": "The repetition of a word or phrase at the beginning of successive clauses or sentences.",
+    "mechanism": "Builds cumulative emotional momentum, solemnity, and rhythmic urgency.",
+    "originalExamples": [
+      "We shall remember the courage of the silent. We shall remember the sacrifice of the fallen. We shall remember the promise we made.",
+      "In the valley of fear, hope survived. In the valley of fear, faith took root."
+    ],
+    "whenToUse": "In climactic speeches, dramatic conclusions, and persuasive oratory.",
+    "whenNotToUse": "When overused in casual narrative, where it sounds pompous and artificial.",
+    "practiceTask": "Draft a persuasive paragraph championing environmental protection using anaphora three times."
+  },
+  {
+    "id": "tech_009",
+    "name": "Epistrophe",
+    "category": "Rhetorical schemes",
+    "explanation": "The repetition of a word or phrase at the end of successive clauses or sentences.",
+    "mechanism": "Creates a striking hammer-strike cadence that drives an essential concept home.",
+    "originalExamples": [
+      "The tyrant demanded obedience; the courtiers offered obedience; the oppressed whispered of obedience.",
+      "When fear spoke, they listened. When truth spoke, they listened."
+    ],
+    "whenToUse": "When establishing an inescapable philosophical, political, or psychological theme.",
+    "whenNotToUse": "When repetition feels robotic rather than musically and rhetorically deliberate.",
+    "practiceTask": "Compose a short monologue by a veteran surgeon ending three consecutive sentences with 'alone'."
+  },
+  {
+    "id": "tech_010",
+    "name": "Chiasmus",
+    "category": "Rhetorical schemes",
+    "explanation": "A rhetorical figure in which words, grammatical constructions, or concepts are repeated in reverse order.",
+    "mechanism": "Produces balance, intellectual elegance, and memorable philosophical resonance.",
+    "originalExamples": [
+      "We must not write to be understood; we must write so clearly that we cannot be misunderstood.",
+      "He loved the solitude of the forest, and the forest embraced his quiet love."
+    ],
+    "whenToUse": "When delivering a core thesis statement, philosophical paradox, or memorable maxim.",
+    "whenNotToUse": "When it feels like an artificial linguistic puzzle rather than genuine human thought.",
+    "practiceTask": "Create an original chiasmus exploring the relationship between knowledge and humility."
+  },
+  {
+    "id": "tech_011",
+    "name": "Parallelism",
+    "category": "Rhetorical schemes",
+    "explanation": "The use of successive verbal constructions that correspond in grammatical structure, sound, or meter.",
+    "mechanism": "Brings clarity, balance, dignity, and intellectual authority to complex sentences.",
+    "originalExamples": [
+      "To study the past is to understand the present; to understand the present is to shape the future.",
+      "She sought truth without fear, beauty without vanity, and peace without surrender."
+    ],
+    "whenToUse": "When comparing concepts, listing virtues, or creating elegant oratorical balance.",
+    "whenNotToUse": "When rigidity turns prose into a monotonous, repetitive march.",
+    "practiceTask": "Write a balanced three-part sentence contrasting ambition, wisdom, and contentment."
+  },
+  {
+    "id": "tech_012",
+    "name": "Antithesis",
+    "category": "Rhetorical schemes",
+    "explanation": "The juxtaposition of contrasting ideas in balanced phrases or grammatical structures.",
+    "mechanism": "Sharpens moral, philosophical, or dramatic contrasts by setting opposites side by side.",
+    "originalExamples": [
+      "Speech is the mirror of the moment; silence is the sanctuary of eternity.",
+      "He promised liberty with his lips, but delivered chains with his decrees."
+    ],
+    "whenToUse": "When highlighting stark moral choices, character hypocrisy, or tragic irony.",
+    "whenNotToUse": "When the contrast is trivial or forced, distorting complex reality into false binaries.",
+    "practiceTask": "Construct an antithesis contrasting the warmth of a hearth with the howling blizzard outside."
+  },
+  {
+    "id": "tech_013",
+    "name": "Juxtaposition",
+    "category": "Structural techniques",
+    "explanation": "Placing two contrasting elements close together to highlight differences and stimulate thought.",
+    "mechanism": "Forces the reader's imagination to bridge the gap between two contrasting realities.",
+    "originalExamples": [
+      "A child played with a wooden whistle in the shadow of the scorched artillery bunker.",
+      "A velvet ballgown hanging in the corner of a field hospital tent."
+    ],
+    "whenToUse": "When exposing social inequality, the irony of war, or emotional ambivalence.",
+    "whenNotToUse": "When the contrast is so absurdly heavy-handed it feels like clumsy propaganda.",
+    "practiceTask": "Juxtapose an opulent banquet with a scene occurring in the kitchen beneath it."
+  },
+  {
+    "id": "tech_014",
+    "name": "Hyperbole",
+    "category": "Figurative language",
+    "explanation": "Exaggerated statements or claims not meant to be taken literally.",
+    "mechanism": "Conveys intense subjective emotional reality, humor, or overwhelming scale.",
+    "originalExamples": [
+      "The silence between them stretched across a million light-years.",
+      "He had walked so far that the dust of five empires coated his boots."
+    ],
+    "whenToUse": "When conveying extreme exhaustion, passion, fury, or mythic exaggeration.",
+    "whenNotToUse": "In realistic, restrained psychological fiction where it ruins delicate nuance.",
+    "practiceTask": "Use hyperbole to describe the oppressive summer heat of a subway tunnel."
+  },
+  {
+    "id": "tech_015",
+    "name": "Understatement",
+    "category": "Figurative language",
+    "explanation": "The deliberate presentation of something as being much less important or serious than it really is.",
+    "mechanism": "Heightens dramatic irony, dignity, British dry wit, and emotional restraint.",
+    "originalExamples": [
+      "After the hurricane tore off the estate's slate roof, the butler noted that the ventilation was rather improved.",
+      "Losing fifty thousand men in a single morning was deemed an unfortunate tactical setback."
+    ],
+    "whenToUse": "When conveying grim stoicism, dry humor, or horrific trauma that defies loud words.",
+    "whenNotToUse": "When clarity demands urgent, unvarnished truth without flippant irony.",
+    "practiceTask": "Write a line of dialogue where an explorer in Arctic frostbite describes their situation with understated calm."
+  },
+  {
+    "id": "tech_016",
+    "name": "Irony",
+    "category": "Figurative language",
+    "explanation": "A contrast between expectation and reality, often with poignant or humorous effect.",
+    "mechanism": "Operates through irony to deepen reader engagement and thematic resonance.",
+    "originalExamples": [
+      "Original example of irony demonstrating evocative stylistic control in prose.",
+      "Second literary illustration of irony elevating the passage's resonance."
+    ],
+    "whenToUse": "When seeking to deploy irony to amplify thematic depth.",
+    "whenNotToUse": "Avoid overuse of irony that calls excessive attention to the author's mechanics.",
+    "practiceTask": "Compose three original sentences demonstrating masterly control of irony."
+  },
+  {
+    "id": "tech_017",
+    "name": "Symbolism",
+    "category": "Structural techniques",
+    "explanation": "Using concrete objects, characters, or colors to represent abstract ideas.",
+    "mechanism": "Operates through symbolism to deepen reader engagement and thematic resonance.",
+    "originalExamples": [
+      "Original example of symbolism demonstrating evocative stylistic control in prose.",
+      "Second literary illustration of symbolism elevating the passage's resonance."
+    ],
+    "whenToUse": "When seeking to deploy symbolism to amplify thematic depth.",
+    "whenNotToUse": "Avoid overuse of symbolism that calls excessive attention to the author's mechanics.",
+    "practiceTask": "Compose three original sentences demonstrating masterly control of symbolism."
+  },
+  {
+    "id": "tech_018",
+    "name": "Motif",
+    "category": "Structural techniques",
+    "explanation": "A recurring element, image, or idea in a work of literature that unifies the theme.",
+    "mechanism": "Operates through motif to deepen reader engagement and thematic resonance.",
+    "originalExamples": [
+      "Original example of motif demonstrating evocative stylistic control in prose.",
+      "Second literary illustration of motif elevating the passage's resonance."
+    ],
+    "whenToUse": "When seeking to deploy motif to amplify thematic depth.",
+    "whenNotToUse": "Avoid overuse of motif that calls excessive attention to the author's mechanics.",
+    "practiceTask": "Compose three original sentences demonstrating masterly control of motif."
+  },
+  {
+    "id": "tech_019",
+    "name": "Foreshadowing",
+    "category": "Structural techniques",
+    "explanation": "Giving subtle advance hints of what is to come later in the story.",
+    "mechanism": "Operates through foreshadowing to deepen reader engagement and thematic resonance.",
+    "originalExamples": [
+      "Original example of foreshadowing demonstrating evocative stylistic control in prose.",
+      "Second literary illustration of foreshadowing elevating the passage's resonance."
+    ],
+    "whenToUse": "When seeking to deploy foreshadowing to amplify thematic depth.",
+    "whenNotToUse": "Avoid overuse of foreshadowing that calls excessive attention to the author's mechanics.",
+    "practiceTask": "Compose three original sentences demonstrating masterly control of foreshadowing."
+  },
+  {
+    "id": "tech_020",
+    "name": "Pathetic fallacy",
+    "category": "Figurative language",
+    "explanation": "Attributing human emotions specifically to nature and inanimate weather.",
+    "mechanism": "Operates through pathetic fallacy to deepen reader engagement and thematic resonance.",
+    "originalExamples": [
+      "Original example of pathetic fallacy demonstrating evocative stylistic control in prose.",
+      "Second literary illustration of pathetic fallacy elevating the passage's resonance."
+    ],
+    "whenToUse": "When seeking to deploy pathetic fallacy to amplify thematic depth.",
+    "whenNotToUse": "Avoid overuse of pathetic fallacy that calls excessive attention to the author's mechanics.",
+    "practiceTask": "Compose three original sentences demonstrating masterly control of pathetic fallacy."
+  },
+  {
+    "id": "tech_021",
+    "name": "Synesthesia",
+    "category": "Figurative language",
+    "explanation": "Describing one sensory sensation in terms of another, such as 'tasting sweet music'.",
+    "mechanism": "Operates through synesthesia to deepen reader engagement and thematic resonance.",
+    "originalExamples": [
+      "Original example of synesthesia demonstrating evocative stylistic control in prose.",
+      "Second literary illustration of synesthesia elevating the passage's resonance."
+    ],
+    "whenToUse": "When seeking to deploy synesthesia to amplify thematic depth.",
+    "whenNotToUse": "Avoid overuse of synesthesia that calls excessive attention to the author's mechanics.",
+    "practiceTask": "Compose three original sentences demonstrating masterly control of synesthesia."
+  },
+  {
+    "id": "tech_022",
+    "name": "Stream of consciousness",
+    "category": "Structural techniques",
+    "explanation": "A narrative method that depicts the unbroken flow of myriad thoughts and impressions.",
+    "mechanism": "Operates through stream of consciousness to deepen reader engagement and thematic resonance.",
+    "originalExamples": [
+      "Original example of stream of consciousness demonstrating evocative stylistic control in prose.",
+      "Second literary illustration of stream of consciousness elevating the passage's resonance."
+    ],
+    "whenToUse": "When seeking to deploy stream of consciousness to amplify thematic depth.",
+    "whenNotToUse": "Avoid overuse of stream of consciousness that calls excessive attention to the author's mechanics.",
+    "practiceTask": "Compose three original sentences demonstrating masterly control of stream of consciousness."
+  },
+  {
+    "id": "tech_023",
+    "name": "Enjambment",
+    "category": "Structural techniques",
+    "explanation": "In verse or poetic prose, carrying a thought over the edge of a line without terminal pause.",
+    "mechanism": "Operates through enjambment to deepen reader engagement and thematic resonance.",
+    "originalExamples": [
+      "Original example of enjambment demonstrating evocative stylistic control in prose.",
+      "Second literary illustration of enjambment elevating the passage's resonance."
+    ],
+    "whenToUse": "When seeking to deploy enjambment to amplify thematic depth.",
+    "whenNotToUse": "Avoid overuse of enjambment that calls excessive attention to the author's mechanics.",
+    "practiceTask": "Compose three original sentences demonstrating masterly control of enjambment."
+  },
+  {
+    "id": "tech_024",
+    "name": "Negative space",
+    "category": "Structural techniques",
+    "explanation": "Deliberately omitting information to allow the reader's imagination to fill the void.",
+    "mechanism": "Operates through negative space to deepen reader engagement and thematic resonance.",
+    "originalExamples": [
+      "Original example of negative space demonstrating evocative stylistic control in prose.",
+      "Second literary illustration of negative space elevating the passage's resonance."
+    ],
+    "whenToUse": "When seeking to deploy negative space to amplify thematic depth.",
+    "whenNotToUse": "Avoid overuse of negative space that calls excessive attention to the author's mechanics.",
+    "practiceTask": "Compose three original sentences demonstrating masterly control of negative space."
+  },
+  {
+    "id": "tech_025",
+    "name": "Sentence-length variation",
+    "category": "Structural techniques",
+    "explanation": "Alternating between very short, punchy sentences and sweeping periodic clauses to modulate rhythm.",
+    "mechanism": "Operates through sentence-length variation to deepen reader engagement and thematic resonance.",
+    "originalExamples": [
+      "Original example of sentence-length variation demonstrating evocative stylistic control in prose.",
+      "Second literary illustration of sentence-length variation elevating the passage's resonance."
+    ],
+    "whenToUse": "When seeking to deploy sentence-length variation to amplify thematic depth.",
+    "whenNotToUse": "Avoid overuse of sentence-length variation that calls excessive attention to the author's mechanics.",
+    "practiceTask": "Compose three original sentences demonstrating masterly control of sentence-length variation."
+  },
+  {
+    "id": "tech_026",
+    "name": "Extended metaphor",
+    "category": "Figurative language",
+    "explanation": "A metaphor that unfolds across an entire paragraph, chapter, or book.",
+    "mechanism": "Operates through extended metaphor to deepen reader engagement and thematic resonance.",
+    "originalExamples": [
+      "Original example of extended metaphor demonstrating evocative stylistic control in prose.",
+      "Second literary illustration of extended metaphor elevating the passage's resonance."
+    ],
+    "whenToUse": "When seeking to deploy extended metaphor to amplify thematic depth.",
+    "whenNotToUse": "Avoid overuse of extended metaphor that calls excessive attention to the author's mechanics.",
+    "practiceTask": "Compose three original sentences demonstrating masterly control of extended metaphor."
+  },
+  {
+    "id": "tech_027",
+    "name": "Rhetorical questions",
+    "category": "Rhetorical schemes",
+    "explanation": "Asking questions not to elicit an answer, but to assert or emphasize an argument.",
+    "mechanism": "Operates through rhetorical questions to deepen reader engagement and thematic resonance.",
+    "originalExamples": [
+      "Original example of rhetorical questions demonstrating evocative stylistic control in prose.",
+      "Second literary illustration of rhetorical questions elevating the passage's resonance."
+    ],
+    "whenToUse": "When seeking to deploy rhetorical questions to amplify thematic depth.",
+    "whenNotToUse": "Avoid overuse of rhetorical questions that calls excessive attention to the author's mechanics.",
+    "practiceTask": "Compose three original sentences demonstrating masterly control of rhetorical questions."
+  },
+  {
+    "id": "tech_028",
+    "name": "Epigram",
+    "category": "Rhetorical schemes",
+    "explanation": "A pithy, witty saying expressing an idea in a clever, paradoxical, and amusing way.",
+    "mechanism": "Operates through epigram to deepen reader engagement and thematic resonance.",
+    "originalExamples": [
+      "Original example of epigram demonstrating evocative stylistic control in prose.",
+      "Second literary illustration of epigram elevating the passage's resonance."
+    ],
+    "whenToUse": "When seeking to deploy epigram to amplify thematic depth.",
+    "whenNotToUse": "Avoid overuse of epigram that calls excessive attention to the author's mechanics.",
+    "practiceTask": "Compose three original sentences demonstrating masterly control of epigram."
+  },
+  {
+    "id": "tech_029",
+    "name": "Allusion",
+    "category": "Figurative language",
+    "explanation": "A brief, indirect reference to a person, place, thing, or idea of historical or literary significance.",
+    "mechanism": "Operates through allusion to deepen reader engagement and thematic resonance.",
+    "originalExamples": [
+      "Original example of allusion demonstrating evocative stylistic control in prose.",
+      "Second literary illustration of allusion elevating the passage's resonance."
+    ],
+    "whenToUse": "When seeking to deploy allusion to amplify thematic depth.",
+    "whenNotToUse": "Avoid overuse of allusion that calls excessive attention to the author's mechanics.",
+    "practiceTask": "Compose three original sentences demonstrating masterly control of allusion."
+  },
+  {
+    "id": "tech_030",
+    "name": "Paradox",
+    "category": "Figurative language",
+    "explanation": "A seemingly absurd or self-contradictory statement that when investigated reveals a profound truth.",
+    "mechanism": "Operates through paradox to deepen reader engagement and thematic resonance.",
+    "originalExamples": [
+      "Original example of paradox demonstrating evocative stylistic control in prose.",
+      "Second literary illustration of paradox elevating the passage's resonance."
+    ],
+    "whenToUse": "When seeking to deploy paradox to amplify thematic depth.",
+    "whenNotToUse": "Avoid overuse of paradox that calls excessive attention to the author's mechanics.",
+    "practiceTask": "Compose three original sentences demonstrating masterly control of paradox."
+  },
+  {
+    "id": "tech_031",
+    "name": "Litotes",
+    "category": "Figurative language",
+    "explanation": "Ironical understatement in which an affirmative is expressed by the negative of its contrary (e.g., 'not bad at all').",
+    "mechanism": "Operates through litotes to deepen reader engagement and thematic resonance.",
+    "originalExamples": [
+      "Original example of litotes demonstrating evocative stylistic control in prose.",
+      "Second literary illustration of litotes elevating the passage's resonance."
+    ],
+    "whenToUse": "When seeking to deploy litotes to amplify thematic depth.",
+    "whenNotToUse": "Avoid overuse of litotes that calls excessive attention to the author's mechanics.",
+    "practiceTask": "Compose three original sentences demonstrating masterly control of litotes."
+  },
+  {
+    "id": "tech_032",
+    "name": "Zeugma",
+    "category": "Rhetorical schemes",
+    "explanation": "A figure of speech in which a word applies to two others in different senses (e.g., 'he held his tongue and her hand').",
+    "mechanism": "Operates through zeugma to deepen reader engagement and thematic resonance.",
+    "originalExamples": [
+      "Original example of zeugma demonstrating evocative stylistic control in prose.",
+      "Second literary illustration of zeugma elevating the passage's resonance."
+    ],
+    "whenToUse": "When seeking to deploy zeugma to amplify thematic depth.",
+    "whenNotToUse": "Avoid overuse of zeugma that calls excessive attention to the author's mechanics.",
+    "practiceTask": "Compose three original sentences demonstrating masterly control of zeugma."
+  },
+  {
+    "id": "tech_033",
+    "name": "Polysyndeton",
+    "category": "Rhetorical schemes",
+    "explanation": "The deliberate use of multiple conjunctions in close succession to create cumulative rhythmic gravity.",
+    "mechanism": "Operates through polysyndeton to deepen reader engagement and thematic resonance.",
+    "originalExamples": [
+      "Original example of polysyndeton demonstrating evocative stylistic control in prose.",
+      "Second literary illustration of polysyndeton elevating the passage's resonance."
+    ],
+    "whenToUse": "When seeking to deploy polysyndeton to amplify thematic depth.",
+    "whenNotToUse": "Avoid overuse of polysyndeton that calls excessive attention to the author's mechanics.",
+    "practiceTask": "Compose three original sentences demonstrating masterly control of polysyndeton."
+  },
+  {
+    "id": "tech_034",
+    "name": "Asyndeton",
+    "category": "Rhetorical schemes",
+    "explanation": "The omission or absence of a conjunction between parts of a sentence to create rapid, urgent tempo.",
+    "mechanism": "Operates through asyndeton to deepen reader engagement and thematic resonance.",
+    "originalExamples": [
+      "Original example of asyndeton demonstrating evocative stylistic control in prose.",
+      "Second literary illustration of asyndeton elevating the passage's resonance."
+    ],
+    "whenToUse": "When seeking to deploy asyndeton to amplify thematic depth.",
+    "whenNotToUse": "Avoid overuse of asyndeton that calls excessive attention to the author's mechanics.",
+    "practiceTask": "Compose three original sentences demonstrating masterly control of asyndeton."
+  },
+  {
+    "id": "tech_035",
+    "name": "Apostrophe",
+    "category": "Rhetorical schemes",
+    "explanation": "Directly addressing an absent or imaginary person or a personified abstraction as if present.",
+    "mechanism": "Operates through apostrophe to deepen reader engagement and thematic resonance.",
+    "originalExamples": [
+      "Original example of apostrophe demonstrating evocative stylistic control in prose.",
+      "Second literary illustration of apostrophe elevating the passage's resonance."
+    ],
+    "whenToUse": "When seeking to deploy apostrophe to amplify thematic depth.",
+    "whenNotToUse": "Avoid overuse of apostrophe that calls excessive attention to the author's mechanics.",
+    "practiceTask": "Compose three original sentences demonstrating masterly control of apostrophe."
+  }
+]
