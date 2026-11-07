@@ -1,0 +1,2325 @@
+[
+  {
+    "id": "se_001",
+    "title": "Rain Without Water",
+    "domain": "Touch",
+    "scenario": "A sudden summer deluge in a crowded city square.",
+    "constraint": "Describe the rainstorm without using the words 'rain', 'wet', or 'water'.",
+    "forbiddenWords": [
+      "rain",
+      "wet",
+      "water",
+      "drop",
+      "raincoat"
+    ],
+    "suggestedSensoryWords": [
+      "Percussive",
+      "Asphalt",
+      "Petrichor",
+      "Saturation",
+      "Torrents",
+      "Deluge"
+    ],
+    "evaluationFocus": "Focus on the tactile shock on dry skin, the thermal drop, and the auditory crackle on leaves."
+  },
+  {
+    "id": "se_002",
+    "title": "The Silent Citadel",
+    "domain": "Sound",
+    "scenario": "An abandoned mountain monastery after dark.",
+    "constraint": "Describe an empty stone room using ONLY sound and texture.",
+    "forbiddenWords": [
+      "see",
+      "look",
+      "light",
+      "color",
+      "vision",
+      "darkness",
+      "eye"
+    ],
+    "suggestedSensoryWords": [
+      "Reverberation",
+      "Plangent",
+      "Acoustic",
+      "Chilled",
+      "Granite",
+      "Resonance"
+    ],
+    "evaluationFocus": "Focus on the echo of breathing, the scraping of leather soles on cold stone, and the whisper of drafts."
+  },
+  {
+    "id": "se_003",
+    "title": "The Crowded Bazaar",
+    "domain": "Sight",
+    "scenario": "A bustling spice market in North Africa.",
+    "constraint": "Describe the overwhelming crowd without mentioning the words 'people', 'crowd', 'crowded', or 'many'.",
+    "forbiddenWords": [
+      "people",
+      "crowd",
+      "crowded",
+      "many",
+      "shopper",
+      "person",
+      "human"
+    ],
+    "suggestedSensoryWords": [
+      "Kaleidoscopic",
+      "Turbulent",
+      "Currents",
+      "Swarm",
+      "Tapestry",
+      "Shoulders"
+    ],
+    "evaluationFocus": "Focus on shifting colors, billowing textiles, colliding shadows, and the press of moving wool and linen."
+  },
+  {
+    "id": "se_004",
+    "title": "Midwinter Frost",
+    "domain": "Temperature",
+    "scenario": "A pre-dawn orchard in January.",
+    "constraint": "Describe biting cold without using 'cold', 'freeze', 'freezing', 'ice', or 'snow'.",
+    "forbiddenWords": [
+      "cold",
+      "freeze",
+      "freezing",
+      "ice",
+      "snow",
+      "frost"
+    ],
+    "suggestedSensoryWords": [
+      "Brittle",
+      "Rigid",
+      "Numbness",
+      "Biting",
+      "Gelid",
+      "Stiffened"
+    ],
+    "evaluationFocus": "Convey the physical contraction of lung tissue, the stiffening of grass blades, and iron-like soil."
+  },
+  {
+    "id": "se_005",
+    "title": "The Blacksmith's Forge",
+    "domain": "Sound",
+    "scenario": "A traditional working village forge.",
+    "constraint": "Describe the forging of a blade without using 'hit', 'strike', 'hammer', or 'bang'.",
+    "forbiddenWords": [
+      "hit",
+      "strike",
+      "hammer",
+      "bang",
+      "loud",
+      "noise"
+    ],
+    "suggestedSensoryWords": [
+      "Resonant",
+      "Rhythmic",
+      "Anvil",
+      "Sparks",
+      "Cadence",
+      "Stentorian"
+    ],
+    "evaluationFocus": "Focus on the singing bell-like ring of steel, the hiss of quenching oil, and rhythmic percussive breath."
+  },
+  {
+    "id": "se_006",
+    "title": "The Cellar of Forgotten Wines",
+    "domain": "Smell",
+    "scenario": "A subterranean cellar beneath a ruined French chateau.",
+    "constraint": "Describe the smell of the aging wine cellar without using 'smell', 'scent', 'odor', or 'fragrance'.",
+    "forbiddenWords": [
+      "smell",
+      "scent",
+      "odor",
+      "fragrance",
+      "nose",
+      "sniff"
+    ],
+    "suggestedSensoryWords": [
+      "Musty",
+      "Redolent",
+      "Damp",
+      "Oak",
+      "Fermentation",
+      "Vintage"
+    ],
+    "evaluationFocus": "Focus on heavy vapors hanging in the lungs, damp earth, moldering oak barrels, and alcohol tang."
+  },
+  {
+    "id": "se_007",
+    "title": "The Velvet Cloak",
+    "domain": "Texture",
+    "scenario": "An ancient royal mantle",
+    "constraint": "Describe luxurious softness without using 'soft', 'smooth', or 'velvet'.",
+    "forbiddenWords": [
+      "soft",
+      "smooth",
+      "velvet",
+      "fabric"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_008",
+    "title": "The Galloping Steed",
+    "domain": "Movement",
+    "scenario": "A cavalry horse charging",
+    "constraint": "Describe rapid kinetic force without using 'fast', 'run', or 'horse'.",
+    "forbiddenWords": [
+      "fast",
+      "run",
+      "horse",
+      "speed"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_009",
+    "title": "The Steam Room",
+    "domain": "Temperature",
+    "scenario": "A Turkish bathhouse",
+    "constraint": "Describe humid heat without using 'hot', 'warm', or 'steam'.",
+    "forbiddenWords": [
+      "hot",
+      "warm",
+      "steam",
+      "bath"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_010",
+    "title": "The Ocean Depth (Study 2)",
+    "domain": "Spatial atmosphere",
+    "scenario": "Deep sea trench descent",
+    "constraint": "Describe the abyssal pressure without using 'deep', 'ocean', or 'sea'.",
+    "forbiddenWords": [
+      "deep",
+      "ocean",
+      "sea",
+      "water"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_011",
+    "title": "The Baker's Oven (Study 2)",
+    "domain": "Smell",
+    "scenario": "Fresh sourdough at dawn",
+    "constraint": "Describe baking bread without using 'bread', 'bake', or 'crust'.",
+    "forbiddenWords": [
+      "bread",
+      "bake",
+      "crust",
+      "flour"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_012",
+    "title": "The Spider's Thread (Study 2)",
+    "domain": "Touch",
+    "scenario": "Walking into a cobweb at night",
+    "constraint": "Describe the contact without using 'sticky', 'web', or 'spider'.",
+    "forbiddenWords": [
+      "sticky",
+      "web",
+      "spider",
+      "thread"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_013",
+    "title": "The Desert Mirage (Study 2)",
+    "domain": "Sight",
+    "scenario": "Heat haze over salt flats",
+    "constraint": "Describe optical distortion without using 'hot', 'sun', or 'heat'.",
+    "forbiddenWords": [
+      "hot",
+      "sun",
+      "heat",
+      "desert"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_014",
+    "title": "The Mountain Echo (Study 2)",
+    "domain": "Sound",
+    "scenario": "A shout reflected off a glacier",
+    "constraint": "Describe an acoustic reflection without using 'echo', 'sound', or 'hear'.",
+    "forbiddenWords": [
+      "echo",
+      "sound",
+      "hear",
+      "voice"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_015",
+    "title": "The Bitter Medicine (Study 2)",
+    "domain": "Taste",
+    "scenario": "An herbal tincture of wormwood",
+    "constraint": "Describe astringent taste without using 'bitter', 'taste', or 'sour'.",
+    "forbiddenWords": [
+      "bitter",
+      "taste",
+      "sour",
+      "drink"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_016",
+    "title": "The Velvet Cloak (Study 2)",
+    "domain": "Texture",
+    "scenario": "An ancient royal mantle",
+    "constraint": "Describe luxurious softness without using 'soft', 'smooth', or 'velvet'.",
+    "forbiddenWords": [
+      "soft",
+      "smooth",
+      "velvet",
+      "fabric"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_017",
+    "title": "The Galloping Steed (Study 2)",
+    "domain": "Movement",
+    "scenario": "A cavalry horse charging",
+    "constraint": "Describe rapid kinetic force without using 'fast', 'run', or 'horse'.",
+    "forbiddenWords": [
+      "fast",
+      "run",
+      "horse",
+      "speed"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_018",
+    "title": "The Steam Room (Study 2)",
+    "domain": "Temperature",
+    "scenario": "A Turkish bathhouse",
+    "constraint": "Describe humid heat without using 'hot', 'warm', or 'steam'.",
+    "forbiddenWords": [
+      "hot",
+      "warm",
+      "steam",
+      "bath"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_019",
+    "title": "The Ocean Depth (Study 3)",
+    "domain": "Spatial atmosphere",
+    "scenario": "Deep sea trench descent",
+    "constraint": "Describe the abyssal pressure without using 'deep', 'ocean', or 'sea'.",
+    "forbiddenWords": [
+      "deep",
+      "ocean",
+      "sea",
+      "water"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_020",
+    "title": "The Baker's Oven (Study 3)",
+    "domain": "Smell",
+    "scenario": "Fresh sourdough at dawn",
+    "constraint": "Describe baking bread without using 'bread', 'bake', or 'crust'.",
+    "forbiddenWords": [
+      "bread",
+      "bake",
+      "crust",
+      "flour"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_021",
+    "title": "The Spider's Thread (Study 3)",
+    "domain": "Touch",
+    "scenario": "Walking into a cobweb at night",
+    "constraint": "Describe the contact without using 'sticky', 'web', or 'spider'.",
+    "forbiddenWords": [
+      "sticky",
+      "web",
+      "spider",
+      "thread"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_022",
+    "title": "The Desert Mirage (Study 3)",
+    "domain": "Sight",
+    "scenario": "Heat haze over salt flats",
+    "constraint": "Describe optical distortion without using 'hot', 'sun', or 'heat'.",
+    "forbiddenWords": [
+      "hot",
+      "sun",
+      "heat",
+      "desert"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_023",
+    "title": "The Mountain Echo (Study 3)",
+    "domain": "Sound",
+    "scenario": "A shout reflected off a glacier",
+    "constraint": "Describe an acoustic reflection without using 'echo', 'sound', or 'hear'.",
+    "forbiddenWords": [
+      "echo",
+      "sound",
+      "hear",
+      "voice"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_024",
+    "title": "The Bitter Medicine (Study 3)",
+    "domain": "Taste",
+    "scenario": "An herbal tincture of wormwood",
+    "constraint": "Describe astringent taste without using 'bitter', 'taste', or 'sour'.",
+    "forbiddenWords": [
+      "bitter",
+      "taste",
+      "sour",
+      "drink"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_025",
+    "title": "The Velvet Cloak (Study 3)",
+    "domain": "Texture",
+    "scenario": "An ancient royal mantle",
+    "constraint": "Describe luxurious softness without using 'soft', 'smooth', or 'velvet'.",
+    "forbiddenWords": [
+      "soft",
+      "smooth",
+      "velvet",
+      "fabric"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_026",
+    "title": "The Galloping Steed (Study 3)",
+    "domain": "Movement",
+    "scenario": "A cavalry horse charging",
+    "constraint": "Describe rapid kinetic force without using 'fast', 'run', or 'horse'.",
+    "forbiddenWords": [
+      "fast",
+      "run",
+      "horse",
+      "speed"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_027",
+    "title": "The Steam Room (Study 3)",
+    "domain": "Temperature",
+    "scenario": "A Turkish bathhouse",
+    "constraint": "Describe humid heat without using 'hot', 'warm', or 'steam'.",
+    "forbiddenWords": [
+      "hot",
+      "warm",
+      "steam",
+      "bath"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_028",
+    "title": "The Ocean Depth (Study 4)",
+    "domain": "Spatial atmosphere",
+    "scenario": "Deep sea trench descent",
+    "constraint": "Describe the abyssal pressure without using 'deep', 'ocean', or 'sea'.",
+    "forbiddenWords": [
+      "deep",
+      "ocean",
+      "sea",
+      "water"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_029",
+    "title": "The Baker's Oven (Study 4)",
+    "domain": "Smell",
+    "scenario": "Fresh sourdough at dawn",
+    "constraint": "Describe baking bread without using 'bread', 'bake', or 'crust'.",
+    "forbiddenWords": [
+      "bread",
+      "bake",
+      "crust",
+      "flour"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_030",
+    "title": "The Spider's Thread (Study 4)",
+    "domain": "Touch",
+    "scenario": "Walking into a cobweb at night",
+    "constraint": "Describe the contact without using 'sticky', 'web', or 'spider'.",
+    "forbiddenWords": [
+      "sticky",
+      "web",
+      "spider",
+      "thread"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_031",
+    "title": "The Desert Mirage (Study 4)",
+    "domain": "Sight",
+    "scenario": "Heat haze over salt flats",
+    "constraint": "Describe optical distortion without using 'hot', 'sun', or 'heat'.",
+    "forbiddenWords": [
+      "hot",
+      "sun",
+      "heat",
+      "desert"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_032",
+    "title": "The Mountain Echo (Study 4)",
+    "domain": "Sound",
+    "scenario": "A shout reflected off a glacier",
+    "constraint": "Describe an acoustic reflection without using 'echo', 'sound', or 'hear'.",
+    "forbiddenWords": [
+      "echo",
+      "sound",
+      "hear",
+      "voice"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_033",
+    "title": "The Bitter Medicine (Study 4)",
+    "domain": "Taste",
+    "scenario": "An herbal tincture of wormwood",
+    "constraint": "Describe astringent taste without using 'bitter', 'taste', or 'sour'.",
+    "forbiddenWords": [
+      "bitter",
+      "taste",
+      "sour",
+      "drink"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_034",
+    "title": "The Velvet Cloak (Study 4)",
+    "domain": "Texture",
+    "scenario": "An ancient royal mantle",
+    "constraint": "Describe luxurious softness without using 'soft', 'smooth', or 'velvet'.",
+    "forbiddenWords": [
+      "soft",
+      "smooth",
+      "velvet",
+      "fabric"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_035",
+    "title": "The Galloping Steed (Study 4)",
+    "domain": "Movement",
+    "scenario": "A cavalry horse charging",
+    "constraint": "Describe rapid kinetic force without using 'fast', 'run', or 'horse'.",
+    "forbiddenWords": [
+      "fast",
+      "run",
+      "horse",
+      "speed"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_036",
+    "title": "The Steam Room (Study 4)",
+    "domain": "Temperature",
+    "scenario": "A Turkish bathhouse",
+    "constraint": "Describe humid heat without using 'hot', 'warm', or 'steam'.",
+    "forbiddenWords": [
+      "hot",
+      "warm",
+      "steam",
+      "bath"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_037",
+    "title": "The Ocean Depth (Study 5)",
+    "domain": "Spatial atmosphere",
+    "scenario": "Deep sea trench descent",
+    "constraint": "Describe the abyssal pressure without using 'deep', 'ocean', or 'sea'.",
+    "forbiddenWords": [
+      "deep",
+      "ocean",
+      "sea",
+      "water"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_038",
+    "title": "The Baker's Oven (Study 5)",
+    "domain": "Smell",
+    "scenario": "Fresh sourdough at dawn",
+    "constraint": "Describe baking bread without using 'bread', 'bake', or 'crust'.",
+    "forbiddenWords": [
+      "bread",
+      "bake",
+      "crust",
+      "flour"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_039",
+    "title": "The Spider's Thread (Study 5)",
+    "domain": "Touch",
+    "scenario": "Walking into a cobweb at night",
+    "constraint": "Describe the contact without using 'sticky', 'web', or 'spider'.",
+    "forbiddenWords": [
+      "sticky",
+      "web",
+      "spider",
+      "thread"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_040",
+    "title": "The Desert Mirage (Study 5)",
+    "domain": "Sight",
+    "scenario": "Heat haze over salt flats",
+    "constraint": "Describe optical distortion without using 'hot', 'sun', or 'heat'.",
+    "forbiddenWords": [
+      "hot",
+      "sun",
+      "heat",
+      "desert"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_041",
+    "title": "The Mountain Echo (Study 5)",
+    "domain": "Sound",
+    "scenario": "A shout reflected off a glacier",
+    "constraint": "Describe an acoustic reflection without using 'echo', 'sound', or 'hear'.",
+    "forbiddenWords": [
+      "echo",
+      "sound",
+      "hear",
+      "voice"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_042",
+    "title": "The Bitter Medicine (Study 5)",
+    "domain": "Taste",
+    "scenario": "An herbal tincture of wormwood",
+    "constraint": "Describe astringent taste without using 'bitter', 'taste', or 'sour'.",
+    "forbiddenWords": [
+      "bitter",
+      "taste",
+      "sour",
+      "drink"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_043",
+    "title": "The Velvet Cloak (Study 5)",
+    "domain": "Texture",
+    "scenario": "An ancient royal mantle",
+    "constraint": "Describe luxurious softness without using 'soft', 'smooth', or 'velvet'.",
+    "forbiddenWords": [
+      "soft",
+      "smooth",
+      "velvet",
+      "fabric"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_044",
+    "title": "The Galloping Steed (Study 5)",
+    "domain": "Movement",
+    "scenario": "A cavalry horse charging",
+    "constraint": "Describe rapid kinetic force without using 'fast', 'run', or 'horse'.",
+    "forbiddenWords": [
+      "fast",
+      "run",
+      "horse",
+      "speed"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_045",
+    "title": "The Steam Room (Study 5)",
+    "domain": "Temperature",
+    "scenario": "A Turkish bathhouse",
+    "constraint": "Describe humid heat without using 'hot', 'warm', or 'steam'.",
+    "forbiddenWords": [
+      "hot",
+      "warm",
+      "steam",
+      "bath"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_046",
+    "title": "The Ocean Depth (Study 6)",
+    "domain": "Spatial atmosphere",
+    "scenario": "Deep sea trench descent",
+    "constraint": "Describe the abyssal pressure without using 'deep', 'ocean', or 'sea'.",
+    "forbiddenWords": [
+      "deep",
+      "ocean",
+      "sea",
+      "water"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_047",
+    "title": "The Baker's Oven (Study 6)",
+    "domain": "Smell",
+    "scenario": "Fresh sourdough at dawn",
+    "constraint": "Describe baking bread without using 'bread', 'bake', or 'crust'.",
+    "forbiddenWords": [
+      "bread",
+      "bake",
+      "crust",
+      "flour"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_048",
+    "title": "The Spider's Thread (Study 6)",
+    "domain": "Touch",
+    "scenario": "Walking into a cobweb at night",
+    "constraint": "Describe the contact without using 'sticky', 'web', or 'spider'.",
+    "forbiddenWords": [
+      "sticky",
+      "web",
+      "spider",
+      "thread"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_049",
+    "title": "The Desert Mirage (Study 6)",
+    "domain": "Sight",
+    "scenario": "Heat haze over salt flats",
+    "constraint": "Describe optical distortion without using 'hot', 'sun', or 'heat'.",
+    "forbiddenWords": [
+      "hot",
+      "sun",
+      "heat",
+      "desert"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_050",
+    "title": "The Mountain Echo (Study 6)",
+    "domain": "Sound",
+    "scenario": "A shout reflected off a glacier",
+    "constraint": "Describe an acoustic reflection without using 'echo', 'sound', or 'hear'.",
+    "forbiddenWords": [
+      "echo",
+      "sound",
+      "hear",
+      "voice"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_051",
+    "title": "The Bitter Medicine (Study 6)",
+    "domain": "Taste",
+    "scenario": "An herbal tincture of wormwood",
+    "constraint": "Describe astringent taste without using 'bitter', 'taste', or 'sour'.",
+    "forbiddenWords": [
+      "bitter",
+      "taste",
+      "sour",
+      "drink"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_052",
+    "title": "The Velvet Cloak (Study 6)",
+    "domain": "Texture",
+    "scenario": "An ancient royal mantle",
+    "constraint": "Describe luxurious softness without using 'soft', 'smooth', or 'velvet'.",
+    "forbiddenWords": [
+      "soft",
+      "smooth",
+      "velvet",
+      "fabric"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_053",
+    "title": "The Galloping Steed (Study 6)",
+    "domain": "Movement",
+    "scenario": "A cavalry horse charging",
+    "constraint": "Describe rapid kinetic force without using 'fast', 'run', or 'horse'.",
+    "forbiddenWords": [
+      "fast",
+      "run",
+      "horse",
+      "speed"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_054",
+    "title": "The Steam Room (Study 6)",
+    "domain": "Temperature",
+    "scenario": "A Turkish bathhouse",
+    "constraint": "Describe humid heat without using 'hot', 'warm', or 'steam'.",
+    "forbiddenWords": [
+      "hot",
+      "warm",
+      "steam",
+      "bath"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_055",
+    "title": "The Ocean Depth (Study 7)",
+    "domain": "Spatial atmosphere",
+    "scenario": "Deep sea trench descent",
+    "constraint": "Describe the abyssal pressure without using 'deep', 'ocean', or 'sea'.",
+    "forbiddenWords": [
+      "deep",
+      "ocean",
+      "sea",
+      "water"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_056",
+    "title": "The Baker's Oven (Study 7)",
+    "domain": "Smell",
+    "scenario": "Fresh sourdough at dawn",
+    "constraint": "Describe baking bread without using 'bread', 'bake', or 'crust'.",
+    "forbiddenWords": [
+      "bread",
+      "bake",
+      "crust",
+      "flour"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_057",
+    "title": "The Spider's Thread (Study 7)",
+    "domain": "Touch",
+    "scenario": "Walking into a cobweb at night",
+    "constraint": "Describe the contact without using 'sticky', 'web', or 'spider'.",
+    "forbiddenWords": [
+      "sticky",
+      "web",
+      "spider",
+      "thread"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_058",
+    "title": "The Desert Mirage (Study 7)",
+    "domain": "Sight",
+    "scenario": "Heat haze over salt flats",
+    "constraint": "Describe optical distortion without using 'hot', 'sun', or 'heat'.",
+    "forbiddenWords": [
+      "hot",
+      "sun",
+      "heat",
+      "desert"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_059",
+    "title": "The Mountain Echo (Study 7)",
+    "domain": "Sound",
+    "scenario": "A shout reflected off a glacier",
+    "constraint": "Describe an acoustic reflection without using 'echo', 'sound', or 'hear'.",
+    "forbiddenWords": [
+      "echo",
+      "sound",
+      "hear",
+      "voice"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_060",
+    "title": "The Bitter Medicine (Study 7)",
+    "domain": "Taste",
+    "scenario": "An herbal tincture of wormwood",
+    "constraint": "Describe astringent taste without using 'bitter', 'taste', or 'sour'.",
+    "forbiddenWords": [
+      "bitter",
+      "taste",
+      "sour",
+      "drink"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_061",
+    "title": "The Velvet Cloak (Study 7)",
+    "domain": "Texture",
+    "scenario": "An ancient royal mantle",
+    "constraint": "Describe luxurious softness without using 'soft', 'smooth', or 'velvet'.",
+    "forbiddenWords": [
+      "soft",
+      "smooth",
+      "velvet",
+      "fabric"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_062",
+    "title": "The Galloping Steed (Study 7)",
+    "domain": "Movement",
+    "scenario": "A cavalry horse charging",
+    "constraint": "Describe rapid kinetic force without using 'fast', 'run', or 'horse'.",
+    "forbiddenWords": [
+      "fast",
+      "run",
+      "horse",
+      "speed"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_063",
+    "title": "The Steam Room (Study 7)",
+    "domain": "Temperature",
+    "scenario": "A Turkish bathhouse",
+    "constraint": "Describe humid heat without using 'hot', 'warm', or 'steam'.",
+    "forbiddenWords": [
+      "hot",
+      "warm",
+      "steam",
+      "bath"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_064",
+    "title": "The Ocean Depth (Study 8)",
+    "domain": "Spatial atmosphere",
+    "scenario": "Deep sea trench descent",
+    "constraint": "Describe the abyssal pressure without using 'deep', 'ocean', or 'sea'.",
+    "forbiddenWords": [
+      "deep",
+      "ocean",
+      "sea",
+      "water"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_065",
+    "title": "The Baker's Oven (Study 8)",
+    "domain": "Smell",
+    "scenario": "Fresh sourdough at dawn",
+    "constraint": "Describe baking bread without using 'bread', 'bake', or 'crust'.",
+    "forbiddenWords": [
+      "bread",
+      "bake",
+      "crust",
+      "flour"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_066",
+    "title": "The Spider's Thread (Study 8)",
+    "domain": "Touch",
+    "scenario": "Walking into a cobweb at night",
+    "constraint": "Describe the contact without using 'sticky', 'web', or 'spider'.",
+    "forbiddenWords": [
+      "sticky",
+      "web",
+      "spider",
+      "thread"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_067",
+    "title": "The Desert Mirage (Study 8)",
+    "domain": "Sight",
+    "scenario": "Heat haze over salt flats",
+    "constraint": "Describe optical distortion without using 'hot', 'sun', or 'heat'.",
+    "forbiddenWords": [
+      "hot",
+      "sun",
+      "heat",
+      "desert"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_068",
+    "title": "The Mountain Echo (Study 8)",
+    "domain": "Sound",
+    "scenario": "A shout reflected off a glacier",
+    "constraint": "Describe an acoustic reflection without using 'echo', 'sound', or 'hear'.",
+    "forbiddenWords": [
+      "echo",
+      "sound",
+      "hear",
+      "voice"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_069",
+    "title": "The Bitter Medicine (Study 8)",
+    "domain": "Taste",
+    "scenario": "An herbal tincture of wormwood",
+    "constraint": "Describe astringent taste without using 'bitter', 'taste', or 'sour'.",
+    "forbiddenWords": [
+      "bitter",
+      "taste",
+      "sour",
+      "drink"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_070",
+    "title": "The Velvet Cloak (Study 8)",
+    "domain": "Texture",
+    "scenario": "An ancient royal mantle",
+    "constraint": "Describe luxurious softness without using 'soft', 'smooth', or 'velvet'.",
+    "forbiddenWords": [
+      "soft",
+      "smooth",
+      "velvet",
+      "fabric"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_071",
+    "title": "The Galloping Steed (Study 8)",
+    "domain": "Movement",
+    "scenario": "A cavalry horse charging",
+    "constraint": "Describe rapid kinetic force without using 'fast', 'run', or 'horse'.",
+    "forbiddenWords": [
+      "fast",
+      "run",
+      "horse",
+      "speed"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_072",
+    "title": "The Steam Room (Study 8)",
+    "domain": "Temperature",
+    "scenario": "A Turkish bathhouse",
+    "constraint": "Describe humid heat without using 'hot', 'warm', or 'steam'.",
+    "forbiddenWords": [
+      "hot",
+      "warm",
+      "steam",
+      "bath"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_073",
+    "title": "The Ocean Depth (Study 9)",
+    "domain": "Spatial atmosphere",
+    "scenario": "Deep sea trench descent",
+    "constraint": "Describe the abyssal pressure without using 'deep', 'ocean', or 'sea'.",
+    "forbiddenWords": [
+      "deep",
+      "ocean",
+      "sea",
+      "water"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_074",
+    "title": "The Baker's Oven (Study 9)",
+    "domain": "Smell",
+    "scenario": "Fresh sourdough at dawn",
+    "constraint": "Describe baking bread without using 'bread', 'bake', or 'crust'.",
+    "forbiddenWords": [
+      "bread",
+      "bake",
+      "crust",
+      "flour"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_075",
+    "title": "The Spider's Thread (Study 9)",
+    "domain": "Touch",
+    "scenario": "Walking into a cobweb at night",
+    "constraint": "Describe the contact without using 'sticky', 'web', or 'spider'.",
+    "forbiddenWords": [
+      "sticky",
+      "web",
+      "spider",
+      "thread"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_076",
+    "title": "The Desert Mirage (Study 9)",
+    "domain": "Sight",
+    "scenario": "Heat haze over salt flats",
+    "constraint": "Describe optical distortion without using 'hot', 'sun', or 'heat'.",
+    "forbiddenWords": [
+      "hot",
+      "sun",
+      "heat",
+      "desert"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_077",
+    "title": "The Mountain Echo (Study 9)",
+    "domain": "Sound",
+    "scenario": "A shout reflected off a glacier",
+    "constraint": "Describe an acoustic reflection without using 'echo', 'sound', or 'hear'.",
+    "forbiddenWords": [
+      "echo",
+      "sound",
+      "hear",
+      "voice"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_078",
+    "title": "The Bitter Medicine (Study 9)",
+    "domain": "Taste",
+    "scenario": "An herbal tincture of wormwood",
+    "constraint": "Describe astringent taste without using 'bitter', 'taste', or 'sour'.",
+    "forbiddenWords": [
+      "bitter",
+      "taste",
+      "sour",
+      "drink"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_079",
+    "title": "The Velvet Cloak (Study 9)",
+    "domain": "Texture",
+    "scenario": "An ancient royal mantle",
+    "constraint": "Describe luxurious softness without using 'soft', 'smooth', or 'velvet'.",
+    "forbiddenWords": [
+      "soft",
+      "smooth",
+      "velvet",
+      "fabric"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_080",
+    "title": "The Galloping Steed (Study 9)",
+    "domain": "Movement",
+    "scenario": "A cavalry horse charging",
+    "constraint": "Describe rapid kinetic force without using 'fast', 'run', or 'horse'.",
+    "forbiddenWords": [
+      "fast",
+      "run",
+      "horse",
+      "speed"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_081",
+    "title": "The Steam Room (Study 9)",
+    "domain": "Temperature",
+    "scenario": "A Turkish bathhouse",
+    "constraint": "Describe humid heat without using 'hot', 'warm', or 'steam'.",
+    "forbiddenWords": [
+      "hot",
+      "warm",
+      "steam",
+      "bath"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_082",
+    "title": "The Ocean Depth (Study 10)",
+    "domain": "Spatial atmosphere",
+    "scenario": "Deep sea trench descent",
+    "constraint": "Describe the abyssal pressure without using 'deep', 'ocean', or 'sea'.",
+    "forbiddenWords": [
+      "deep",
+      "ocean",
+      "sea",
+      "water"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_083",
+    "title": "The Baker's Oven (Study 10)",
+    "domain": "Smell",
+    "scenario": "Fresh sourdough at dawn",
+    "constraint": "Describe baking bread without using 'bread', 'bake', or 'crust'.",
+    "forbiddenWords": [
+      "bread",
+      "bake",
+      "crust",
+      "flour"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_084",
+    "title": "The Spider's Thread (Study 10)",
+    "domain": "Touch",
+    "scenario": "Walking into a cobweb at night",
+    "constraint": "Describe the contact without using 'sticky', 'web', or 'spider'.",
+    "forbiddenWords": [
+      "sticky",
+      "web",
+      "spider",
+      "thread"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_085",
+    "title": "The Desert Mirage (Study 10)",
+    "domain": "Sight",
+    "scenario": "Heat haze over salt flats",
+    "constraint": "Describe optical distortion without using 'hot', 'sun', or 'heat'.",
+    "forbiddenWords": [
+      "hot",
+      "sun",
+      "heat",
+      "desert"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_086",
+    "title": "The Mountain Echo (Study 10)",
+    "domain": "Sound",
+    "scenario": "A shout reflected off a glacier",
+    "constraint": "Describe an acoustic reflection without using 'echo', 'sound', or 'hear'.",
+    "forbiddenWords": [
+      "echo",
+      "sound",
+      "hear",
+      "voice"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_087",
+    "title": "The Bitter Medicine (Study 10)",
+    "domain": "Taste",
+    "scenario": "An herbal tincture of wormwood",
+    "constraint": "Describe astringent taste without using 'bitter', 'taste', or 'sour'.",
+    "forbiddenWords": [
+      "bitter",
+      "taste",
+      "sour",
+      "drink"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_088",
+    "title": "The Velvet Cloak (Study 10)",
+    "domain": "Texture",
+    "scenario": "An ancient royal mantle",
+    "constraint": "Describe luxurious softness without using 'soft', 'smooth', or 'velvet'.",
+    "forbiddenWords": [
+      "soft",
+      "smooth",
+      "velvet",
+      "fabric"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_089",
+    "title": "The Galloping Steed (Study 10)",
+    "domain": "Movement",
+    "scenario": "A cavalry horse charging",
+    "constraint": "Describe rapid kinetic force without using 'fast', 'run', or 'horse'.",
+    "forbiddenWords": [
+      "fast",
+      "run",
+      "horse",
+      "speed"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_090",
+    "title": "The Steam Room (Study 10)",
+    "domain": "Temperature",
+    "scenario": "A Turkish bathhouse",
+    "constraint": "Describe humid heat without using 'hot', 'warm', or 'steam'.",
+    "forbiddenWords": [
+      "hot",
+      "warm",
+      "steam",
+      "bath"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_091",
+    "title": "The Ocean Depth (Study 11)",
+    "domain": "Spatial atmosphere",
+    "scenario": "Deep sea trench descent",
+    "constraint": "Describe the abyssal pressure without using 'deep', 'ocean', or 'sea'.",
+    "forbiddenWords": [
+      "deep",
+      "ocean",
+      "sea",
+      "water"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_092",
+    "title": "The Baker's Oven (Study 11)",
+    "domain": "Smell",
+    "scenario": "Fresh sourdough at dawn",
+    "constraint": "Describe baking bread without using 'bread', 'bake', or 'crust'.",
+    "forbiddenWords": [
+      "bread",
+      "bake",
+      "crust",
+      "flour"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_093",
+    "title": "The Spider's Thread (Study 11)",
+    "domain": "Touch",
+    "scenario": "Walking into a cobweb at night",
+    "constraint": "Describe the contact without using 'sticky', 'web', or 'spider'.",
+    "forbiddenWords": [
+      "sticky",
+      "web",
+      "spider",
+      "thread"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_094",
+    "title": "The Desert Mirage (Study 11)",
+    "domain": "Sight",
+    "scenario": "Heat haze over salt flats",
+    "constraint": "Describe optical distortion without using 'hot', 'sun', or 'heat'.",
+    "forbiddenWords": [
+      "hot",
+      "sun",
+      "heat",
+      "desert"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_095",
+    "title": "The Mountain Echo (Study 11)",
+    "domain": "Sound",
+    "scenario": "A shout reflected off a glacier",
+    "constraint": "Describe an acoustic reflection without using 'echo', 'sound', or 'hear'.",
+    "forbiddenWords": [
+      "echo",
+      "sound",
+      "hear",
+      "voice"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_096",
+    "title": "The Bitter Medicine (Study 11)",
+    "domain": "Taste",
+    "scenario": "An herbal tincture of wormwood",
+    "constraint": "Describe astringent taste without using 'bitter', 'taste', or 'sour'.",
+    "forbiddenWords": [
+      "bitter",
+      "taste",
+      "sour",
+      "drink"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_097",
+    "title": "The Velvet Cloak (Study 11)",
+    "domain": "Texture",
+    "scenario": "An ancient royal mantle",
+    "constraint": "Describe luxurious softness without using 'soft', 'smooth', or 'velvet'.",
+    "forbiddenWords": [
+      "soft",
+      "smooth",
+      "velvet",
+      "fabric"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_098",
+    "title": "The Galloping Steed (Study 11)",
+    "domain": "Movement",
+    "scenario": "A cavalry horse charging",
+    "constraint": "Describe rapid kinetic force without using 'fast', 'run', or 'horse'.",
+    "forbiddenWords": [
+      "fast",
+      "run",
+      "horse",
+      "speed"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_099",
+    "title": "The Steam Room (Study 11)",
+    "domain": "Temperature",
+    "scenario": "A Turkish bathhouse",
+    "constraint": "Describe humid heat without using 'hot', 'warm', or 'steam'.",
+    "forbiddenWords": [
+      "hot",
+      "warm",
+      "steam",
+      "bath"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_100",
+    "title": "The Ocean Depth (Study 12)",
+    "domain": "Spatial atmosphere",
+    "scenario": "Deep sea trench descent",
+    "constraint": "Describe the abyssal pressure without using 'deep', 'ocean', or 'sea'.",
+    "forbiddenWords": [
+      "deep",
+      "ocean",
+      "sea",
+      "water"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_101",
+    "title": "The Baker's Oven (Study 12)",
+    "domain": "Smell",
+    "scenario": "Fresh sourdough at dawn",
+    "constraint": "Describe baking bread without using 'bread', 'bake', or 'crust'.",
+    "forbiddenWords": [
+      "bread",
+      "bake",
+      "crust",
+      "flour"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_102",
+    "title": "The Spider's Thread (Study 12)",
+    "domain": "Touch",
+    "scenario": "Walking into a cobweb at night",
+    "constraint": "Describe the contact without using 'sticky', 'web', or 'spider'.",
+    "forbiddenWords": [
+      "sticky",
+      "web",
+      "spider",
+      "thread"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_103",
+    "title": "The Desert Mirage (Study 12)",
+    "domain": "Sight",
+    "scenario": "Heat haze over salt flats",
+    "constraint": "Describe optical distortion without using 'hot', 'sun', or 'heat'.",
+    "forbiddenWords": [
+      "hot",
+      "sun",
+      "heat",
+      "desert"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_104",
+    "title": "The Mountain Echo (Study 12)",
+    "domain": "Sound",
+    "scenario": "A shout reflected off a glacier",
+    "constraint": "Describe an acoustic reflection without using 'echo', 'sound', or 'hear'.",
+    "forbiddenWords": [
+      "echo",
+      "sound",
+      "hear",
+      "voice"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  },
+  {
+    "id": "se_105",
+    "title": "The Bitter Medicine (Study 12)",
+    "domain": "Taste",
+    "scenario": "An herbal tincture of wormwood",
+    "constraint": "Describe astringent taste without using 'bitter', 'taste', or 'sour'.",
+    "forbiddenWords": [
+      "bitter",
+      "taste",
+      "sour",
+      "drink"
+    ],
+    "suggestedSensoryWords": [
+      "Pellucid",
+      "Resonant",
+      "Tactile",
+      "Pungent",
+      "Viscous",
+      "Luminous"
+    ],
+    "evaluationFocus": "Strict compliance with forbidden word exclusions and high originality of sensory imagery."
+  }
+]

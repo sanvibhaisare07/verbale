@@ -1,0 +1,1682 @@
+[
+  {
+    "id": "wp_001",
+    "title": "The Clockmaker's Hands",
+    "category": "Human behaviour",
+    "targetStyle": "Literary",
+    "prompt": "Describe an aging watchmaker examining a pocket watch that has stopped after eighty years of daily winding. Focus on the microscopic physical gestures, the calibrated precision of his fingers, and the silent philosophy of time embodied in his tools.",
+    "suggestedWords": [
+      "Fastidious",
+      "Meticulous",
+      "Ponderous",
+      "Temporal",
+      "Ephemeral"
+    ],
+    "literaryConstraint": "Avoid naming emotions directly; convey his feelings purely through physical interaction with brass, glass, and oil.",
+    "reflectionQuestion": "How does dedicated physical craft shape a person's relationship to mortality?"
+  },
+  {
+    "id": "wp_002",
+    "title": "The Solitary Threshold",
+    "category": "Architecture",
+    "targetStyle": "Minimalist",
+    "prompt": "Portray an abandoned railway station in northern Europe during an early November dusk. The tracks are overgrown with thistles, the ticket windows boarded, yet the signal lantern still glints in the fading light.",
+    "suggestedWords": [
+      "Liminal",
+      "Austere",
+      "Desolate",
+      "Vestige",
+      "Sepulchral"
+    ],
+    "literaryConstraint": "Limit sentences to fifteen words or fewer; prioritize stone, iron, and vanishing perspectives.",
+    "reflectionQuestion": "What emotional resonance does a space designed for departure possess when no one arrives or leaves?"
+  },
+  {
+    "id": "wp_003",
+    "title": "Grief Without Tears",
+    "category": "Emotions",
+    "targetStyle": "Psychological",
+    "prompt": "Depict a diplomat receiving devastating family news in the midst of an international peace negotiation. They must continue speaking at the podium for another twenty minutes without breaking composure.",
+    "suggestedWords": [
+      "Equanimity",
+      "Sangfroid",
+      "Despondency",
+      "Trepidation",
+      "Dissemble"
+    ],
+    "literaryConstraint": "Alternate between the clinical, measured public speech and the chaotic sensory shock inside the speaker's body.",
+    "reflectionQuestion": "Where does professional composure end and personal disintegration begin?"
+  },
+  {
+    "id": "wp_004",
+    "title": "The Glacier's Calving",
+    "category": "Nature",
+    "targetStyle": "Cinematic",
+    "prompt": "Capture the moment an ancient tidewater glacier shears away and crashes into the Arctic fjord. Build from the preliminary gunshot-like cracks in the blue ice to the cataclysmic splash and the rolling tidal wave.",
+    "suggestedWords": [
+      "Monumental",
+      "Gelid",
+      "Resplendent",
+      "Cataclysm",
+      "Plangent"
+    ],
+    "literaryConstraint": "Use acoustic and kinetic verbs to create a sonic progression from whisper to deafening roar.",
+    "reflectionQuestion": "How does witnessing geological scale reshape the human sense of self-importance?"
+  },
+  {
+    "id": "wp_005",
+    "title": "A Ticket to a Vanished City",
+    "category": "Memories",
+    "targetStyle": "Introspective",
+    "prompt": "A character uncovers a crumpled transit pass from a city they fled twenty years earlier during political turmoil. The paper still bears a faint smudge of coffee and a stamped date.",
+    "suggestedWords": [
+      "Nostalgia",
+      "Wistful",
+      "Anamnesis",
+      "Evanescent",
+      "Relic"
+    ],
+    "literaryConstraint": "Focus on tactile memory: the texture of the aged paper, the ink's fading hue, and the phantom scents it releases.",
+    "reflectionQuestion": "Can a physical object hold memories more accurately than human consciousness?"
+  },
+  {
+    "id": "wp_006",
+    "title": "The Silent Dinner",
+    "category": "Relationships",
+    "targetStyle": "Descriptive",
+    "prompt": "Two lifelong friends dine together following a bitter betrayal that neither is willing to name aloud. Describe the meal from the pouring of the first wine to the paying of the bill through object choreography.",
+    "suggestedWords": [
+      "Taciturn",
+      "Rancor",
+      "Subtext",
+      "Chilly",
+      "Supercilious"
+    ],
+    "literaryConstraint": "No dialogue is permitted; convey the shift in relationship exclusively through the handling of cutlery, bread, and eye contact.",
+    "reflectionQuestion": "Why do the most painful betrayals often unfold in total domestic silence?"
+  },
+  {
+    "id": "wp_007",
+    "title": "Salt, Smoke, and Pine",
+    "category": "Sensory experiences",
+    "targetStyle": "Descriptive",
+    "prompt": "Describe a coastal smokehouse at dawn where fishermen are curing salmon over smoldering alder wood. Emphasize the collision of ocean brine, fat, fire, and cold cedar needles.",
+    "suggestedWords": [
+      "Petrichor",
+      "Aromatic",
+      "Pungent",
+      "Briny",
+      "Redolent"
+    ],
+    "literaryConstraint": "Evoke all five traditional senses within the first three paragraphs.",
+    "reflectionQuestion": "How does food preservation connect human labor to seasonal cycles?"
+  },
+  {
+    "id": "wp_008",
+    "title": "The Hour Before Curfew",
+    "category": "Atmosphere",
+    "targetStyle": "Cinematic",
+    "prompt": "The final sixty minutes before a wartime curfew falls across an occupied Mediterranean capital. Caf\u00e9s shutter their iron grates, bicycles rattle down cobbled alleys, and footsteps accelerate beneath blackout lamps.",
+    "suggestedWords": [
+      "Ominous",
+      "Tenebrous",
+      "Furtive",
+      "Clandestine",
+      "Trepidation"
+    ],
+    "literaryConstraint": "Build rhythm through decreasing sentence length as the curfew deadline approaches.",
+    "reflectionQuestion": "What sensory details reveal fear before violence actually occurs?"
+  },
+  {
+    "id": "wp_009",
+    "title": "The Counter-Strike",
+    "category": "Psychological tension",
+    "targetStyle": "Psychological",
+    "prompt": "A grandmaster realizes on move 34 that their opponent has set an insidious trap that will unfold in eight moves. Describe the internal panic and the icy calculation required to formulate an unseen counter-trap.",
+    "suggestedWords": [
+      "Perspicacious",
+      "Labyrinthine",
+      "Sagacious",
+      "Vigilant",
+      "Intransigent"
+    ],
+    "literaryConstraint": "Structure the thought process like a geometric proof under intense sensory pressure.",
+    "reflectionQuestion": "How does the human mind remain creative when under paralyzing competitive threat?"
+  },
+  {
+    "id": "wp_010",
+    "title": "The Bookbinder's Ledger",
+    "category": "Storytelling",
+    "targetStyle": "Literary",
+    "prompt": "An archivist finds a hidden compartment in the spine of a 16th-century treatise on herbal poisons. Inside is a cipher written in dried walnut ink containing confessions of a royal court physician.",
+    "suggestedWords": [
+      "Arcane",
+      "Esoteric",
+      "Recondite",
+      "Cryptic",
+      "Enigmatic"
+    ],
+    "literaryConstraint": "Adopt a prose cadence reminiscent of Renaissance chronicles while maintaining modern narrative pace.",
+    "reflectionQuestion": "Why does secret knowledge hold such enduring allure for human storytellers?"
+  },
+  {
+    "id": "wp_011",
+    "title": "The Anatomy of Twilight",
+    "category": "Literary description",
+    "targetStyle": "Literary",
+    "prompt": "A detailed descriptive study of the exact twenty-minute window when daylight surrenders to deep indigo night. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of literary description reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_012",
+    "title": "The Conductor's Baton",
+    "category": "Human behaviour",
+    "targetStyle": "Cinematic",
+    "prompt": "The breathless three seconds of utter silence between the conductor raising their baton and the orchestra's first attack. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of human behaviour reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_013",
+    "title": "The Cloistered Courtyard",
+    "category": "Architecture",
+    "targetStyle": "Minimalist",
+    "prompt": "A silent Spanish courtyard with a stone fountain, whitewashed walls, and lemon blossoms. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of architecture reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_014",
+    "title": "The Letter Never Sent",
+    "category": "Emotions",
+    "targetStyle": "Introspective",
+    "prompt": "A scholar burns the final draft of a letter they spent six months composing to an estranged mentor. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of emotions reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_015",
+    "title": "The Desert Bloom",
+    "category": "Nature",
+    "targetStyle": "Descriptive",
+    "prompt": "The overnight explosion of wildflowers across Death Valley following an unprecedented torrential downpour. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of nature reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_016",
+    "title": "The Scent of Old Paper",
+    "category": "Sensory experiences",
+    "targetStyle": "Literary",
+    "prompt": "An olfactory and tactile examination of a rare 17th-century folio printed on vellum. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of sensory experiences reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_017",
+    "title": "The Border Crossing at Midnight",
+    "category": "Atmosphere",
+    "targetStyle": "Cinematic",
+    "prompt": "A solitary footbridge between two hostile nations shrouded in freezing river vapor. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of atmosphere reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_018",
+    "title": "The Counterfeit Coin",
+    "category": "Storytelling",
+    "targetStyle": "Literary",
+    "prompt": "An ancient Roman moneyer discovers that his apprentice has struck three hundred coins with alloyed lead. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of storytelling reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_019",
+    "title": "The Shadow of Ambition",
+    "category": "Personal reflections",
+    "targetStyle": "Psychological",
+    "prompt": "A newly promoted cabinet minister sits in their ceremonial office recognizing the hollow taste of triumph. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of personal reflections reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_020",
+    "title": "The Abandoned Cinema",
+    "category": "Architecture",
+    "targetStyle": "Literary",
+    "prompt": "Dust motes floating in sunlight through a collapsed roof in a 1920s Art Deco movie palace. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of architecture reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_021",
+    "title": "The Unspoken Vow",
+    "category": "Relationships",
+    "targetStyle": "Minimalist",
+    "prompt": "Two mountain guides securing a safety line across an icefall without exchanging a single word. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of relationships reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_022",
+    "title": "The Anatomy of a Panic",
+    "category": "Psychological tension",
+    "targetStyle": "Psychological",
+    "prompt": "The physiological and cognitive acceleration of claustrophobia inside a stalled mining elevator. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of psychological tension reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_023",
+    "title": "The First Snowfall",
+    "category": "Nature",
+    "targetStyle": "Descriptive",
+    "prompt": "The hushed acoustic dampening of a busy metropolis as the first heavy snowflakes blanket the streets. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of nature reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_024",
+    "title": "The Solitary Cellist",
+    "category": "Human behaviour",
+    "targetStyle": "Literary",
+    "prompt": "A street musician performing Bach's Cello Suites in a pedestrian underpass during rush hour. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of human behaviour reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_025",
+    "title": "The Midnight Conservatory (Study 2)",
+    "category": "Architecture",
+    "targetStyle": "Descriptive",
+    "prompt": "Describe a Victorian glasshouse at midnight during a thunderstorm, focusing on cast iron, shattered glass, and exotic orchids. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of architecture reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_026",
+    "title": "The Defeated Champion (Study 2)",
+    "category": "Human behaviour",
+    "targetStyle": "Psychological",
+    "prompt": "Depict a veteran prizefighter sitting on a stool in an empty locker room after losing their final world championship. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of human behaviour reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_027",
+    "title": "The River of Smoke (Study 2)",
+    "category": "Nature",
+    "targetStyle": "Literary",
+    "prompt": "Capture a peat fire burning underground through an ancient Scottish moor beneath a shroud of autumn mist. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of nature reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_028",
+    "title": "The Heirloom Violin (Study 2)",
+    "category": "Memories",
+    "targetStyle": "Introspective",
+    "prompt": "A luthier opens a violin case untouched since 1939 to find a handwritten musical score tucked under the velvet. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of memories reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_029",
+    "title": "Estrangement at the Gallery (Study 2)",
+    "category": "Relationships",
+    "targetStyle": "Literary",
+    "prompt": "Two estranged siblings accidentally stand before the same painting at an art exhibition. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of relationships reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_030",
+    "title": "The Baker's Dawn (Study 2)",
+    "category": "Sensory experiences",
+    "targetStyle": "Descriptive",
+    "prompt": "The sensory world of a solitary baker kneading sourdough rye at 3:00 AM while the city sleeps. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of sensory experiences reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_031",
+    "title": "The Harbor Fog (Study 2)",
+    "category": "Atmosphere",
+    "targetStyle": "Minimalist",
+    "prompt": "A thick coastal fog erases the horizon, the lighthouse beam, and the hulls of container ships one by one. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of atmosphere reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_032",
+    "title": "The Interrogation of Silence (Study 2)",
+    "category": "Psychological tension",
+    "targetStyle": "Psychological",
+    "prompt": "A suspect sits across from a detective who has not spoken a single word for forty minutes. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of psychological tension reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_033",
+    "title": "On the Vanity of Monuments (Study 2)",
+    "category": "Personal reflections",
+    "targetStyle": "Literary",
+    "prompt": "A traveler sits on the broken pedestal of a statue of an emperor whose name has eroded into illegibility. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of personal reflections reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_034",
+    "title": "The Cartographer's Mistake (Study 2)",
+    "category": "Storytelling",
+    "targetStyle": "Cinematic",
+    "prompt": "An explorer realizes that the mountain range they were sent to survey was invented by a rival mapmaker fifty years prior. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of storytelling reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_035",
+    "title": "The Anatomy of Twilight (Study 2)",
+    "category": "Literary description",
+    "targetStyle": "Literary",
+    "prompt": "A detailed descriptive study of the exact twenty-minute window when daylight surrenders to deep indigo night. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of literary description reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_036",
+    "title": "The Conductor's Baton (Study 2)",
+    "category": "Human behaviour",
+    "targetStyle": "Cinematic",
+    "prompt": "The breathless three seconds of utter silence between the conductor raising their baton and the orchestra's first attack. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of human behaviour reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_037",
+    "title": "The Cloistered Courtyard (Study 2)",
+    "category": "Architecture",
+    "targetStyle": "Minimalist",
+    "prompt": "A silent Spanish courtyard with a stone fountain, whitewashed walls, and lemon blossoms. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of architecture reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_038",
+    "title": "The Letter Never Sent (Study 2)",
+    "category": "Emotions",
+    "targetStyle": "Introspective",
+    "prompt": "A scholar burns the final draft of a letter they spent six months composing to an estranged mentor. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of emotions reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_039",
+    "title": "The Desert Bloom (Study 2)",
+    "category": "Nature",
+    "targetStyle": "Descriptive",
+    "prompt": "The overnight explosion of wildflowers across Death Valley following an unprecedented torrential downpour. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of nature reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_040",
+    "title": "The Scent of Old Paper (Study 2)",
+    "category": "Sensory experiences",
+    "targetStyle": "Literary",
+    "prompt": "An olfactory and tactile examination of a rare 17th-century folio printed on vellum. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of sensory experiences reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_041",
+    "title": "The Border Crossing at Midnight (Study 2)",
+    "category": "Atmosphere",
+    "targetStyle": "Cinematic",
+    "prompt": "A solitary footbridge between two hostile nations shrouded in freezing river vapor. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of atmosphere reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_042",
+    "title": "The Counterfeit Coin (Study 2)",
+    "category": "Storytelling",
+    "targetStyle": "Literary",
+    "prompt": "An ancient Roman moneyer discovers that his apprentice has struck three hundred coins with alloyed lead. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of storytelling reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_043",
+    "title": "The Shadow of Ambition (Study 2)",
+    "category": "Personal reflections",
+    "targetStyle": "Psychological",
+    "prompt": "A newly promoted cabinet minister sits in their ceremonial office recognizing the hollow taste of triumph. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of personal reflections reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_044",
+    "title": "The Abandoned Cinema (Study 2)",
+    "category": "Architecture",
+    "targetStyle": "Literary",
+    "prompt": "Dust motes floating in sunlight through a collapsed roof in a 1920s Art Deco movie palace. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of architecture reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_045",
+    "title": "The Unspoken Vow (Study 2)",
+    "category": "Relationships",
+    "targetStyle": "Minimalist",
+    "prompt": "Two mountain guides securing a safety line across an icefall without exchanging a single word. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of relationships reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_046",
+    "title": "The Anatomy of a Panic (Study 2)",
+    "category": "Psychological tension",
+    "targetStyle": "Psychological",
+    "prompt": "The physiological and cognitive acceleration of claustrophobia inside a stalled mining elevator. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of psychological tension reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_047",
+    "title": "The First Snowfall (Study 2)",
+    "category": "Nature",
+    "targetStyle": "Descriptive",
+    "prompt": "The hushed acoustic dampening of a busy metropolis as the first heavy snowflakes blanket the streets. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of nature reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_048",
+    "title": "The Solitary Cellist (Study 2)",
+    "category": "Human behaviour",
+    "targetStyle": "Literary",
+    "prompt": "A street musician performing Bach's Cello Suites in a pedestrian underpass during rush hour. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of human behaviour reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_049",
+    "title": "The Midnight Conservatory (Study 3)",
+    "category": "Architecture",
+    "targetStyle": "Descriptive",
+    "prompt": "Describe a Victorian glasshouse at midnight during a thunderstorm, focusing on cast iron, shattered glass, and exotic orchids. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of architecture reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_050",
+    "title": "The Defeated Champion (Study 3)",
+    "category": "Human behaviour",
+    "targetStyle": "Psychological",
+    "prompt": "Depict a veteran prizefighter sitting on a stool in an empty locker room after losing their final world championship. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of human behaviour reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_051",
+    "title": "The River of Smoke (Study 3)",
+    "category": "Nature",
+    "targetStyle": "Literary",
+    "prompt": "Capture a peat fire burning underground through an ancient Scottish moor beneath a shroud of autumn mist. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of nature reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_052",
+    "title": "The Heirloom Violin (Study 3)",
+    "category": "Memories",
+    "targetStyle": "Introspective",
+    "prompt": "A luthier opens a violin case untouched since 1939 to find a handwritten musical score tucked under the velvet. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of memories reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_053",
+    "title": "Estrangement at the Gallery (Study 3)",
+    "category": "Relationships",
+    "targetStyle": "Literary",
+    "prompt": "Two estranged siblings accidentally stand before the same painting at an art exhibition. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of relationships reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_054",
+    "title": "The Baker's Dawn (Study 3)",
+    "category": "Sensory experiences",
+    "targetStyle": "Descriptive",
+    "prompt": "The sensory world of a solitary baker kneading sourdough rye at 3:00 AM while the city sleeps. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of sensory experiences reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_055",
+    "title": "The Harbor Fog (Study 3)",
+    "category": "Atmosphere",
+    "targetStyle": "Minimalist",
+    "prompt": "A thick coastal fog erases the horizon, the lighthouse beam, and the hulls of container ships one by one. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of atmosphere reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_056",
+    "title": "The Interrogation of Silence (Study 3)",
+    "category": "Psychological tension",
+    "targetStyle": "Psychological",
+    "prompt": "A suspect sits across from a detective who has not spoken a single word for forty minutes. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of psychological tension reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_057",
+    "title": "On the Vanity of Monuments (Study 3)",
+    "category": "Personal reflections",
+    "targetStyle": "Literary",
+    "prompt": "A traveler sits on the broken pedestal of a statue of an emperor whose name has eroded into illegibility. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of personal reflections reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_058",
+    "title": "The Cartographer's Mistake (Study 3)",
+    "category": "Storytelling",
+    "targetStyle": "Cinematic",
+    "prompt": "An explorer realizes that the mountain range they were sent to survey was invented by a rival mapmaker fifty years prior. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of storytelling reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_059",
+    "title": "The Anatomy of Twilight (Study 3)",
+    "category": "Literary description",
+    "targetStyle": "Literary",
+    "prompt": "A detailed descriptive study of the exact twenty-minute window when daylight surrenders to deep indigo night. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of literary description reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_060",
+    "title": "The Conductor's Baton (Study 3)",
+    "category": "Human behaviour",
+    "targetStyle": "Cinematic",
+    "prompt": "The breathless three seconds of utter silence between the conductor raising their baton and the orchestra's first attack. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of human behaviour reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_061",
+    "title": "The Cloistered Courtyard (Study 3)",
+    "category": "Architecture",
+    "targetStyle": "Minimalist",
+    "prompt": "A silent Spanish courtyard with a stone fountain, whitewashed walls, and lemon blossoms. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of architecture reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_062",
+    "title": "The Letter Never Sent (Study 3)",
+    "category": "Emotions",
+    "targetStyle": "Introspective",
+    "prompt": "A scholar burns the final draft of a letter they spent six months composing to an estranged mentor. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of emotions reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_063",
+    "title": "The Desert Bloom (Study 3)",
+    "category": "Nature",
+    "targetStyle": "Descriptive",
+    "prompt": "The overnight explosion of wildflowers across Death Valley following an unprecedented torrential downpour. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of nature reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_064",
+    "title": "The Scent of Old Paper (Study 3)",
+    "category": "Sensory experiences",
+    "targetStyle": "Literary",
+    "prompt": "An olfactory and tactile examination of a rare 17th-century folio printed on vellum. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of sensory experiences reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_065",
+    "title": "The Border Crossing at Midnight (Study 3)",
+    "category": "Atmosphere",
+    "targetStyle": "Cinematic",
+    "prompt": "A solitary footbridge between two hostile nations shrouded in freezing river vapor. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of atmosphere reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_066",
+    "title": "The Counterfeit Coin (Study 3)",
+    "category": "Storytelling",
+    "targetStyle": "Literary",
+    "prompt": "An ancient Roman moneyer discovers that his apprentice has struck three hundred coins with alloyed lead. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of storytelling reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_067",
+    "title": "The Shadow of Ambition (Study 3)",
+    "category": "Personal reflections",
+    "targetStyle": "Psychological",
+    "prompt": "A newly promoted cabinet minister sits in their ceremonial office recognizing the hollow taste of triumph. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of personal reflections reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_068",
+    "title": "The Abandoned Cinema (Study 3)",
+    "category": "Architecture",
+    "targetStyle": "Literary",
+    "prompt": "Dust motes floating in sunlight through a collapsed roof in a 1920s Art Deco movie palace. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of architecture reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_069",
+    "title": "The Unspoken Vow (Study 3)",
+    "category": "Relationships",
+    "targetStyle": "Minimalist",
+    "prompt": "Two mountain guides securing a safety line across an icefall without exchanging a single word. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of relationships reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_070",
+    "title": "The Anatomy of a Panic (Study 3)",
+    "category": "Psychological tension",
+    "targetStyle": "Psychological",
+    "prompt": "The physiological and cognitive acceleration of claustrophobia inside a stalled mining elevator. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of psychological tension reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_071",
+    "title": "The First Snowfall (Study 3)",
+    "category": "Nature",
+    "targetStyle": "Descriptive",
+    "prompt": "The hushed acoustic dampening of a busy metropolis as the first heavy snowflakes blanket the streets. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of nature reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_072",
+    "title": "The Solitary Cellist (Study 3)",
+    "category": "Human behaviour",
+    "targetStyle": "Literary",
+    "prompt": "A street musician performing Bach's Cello Suites in a pedestrian underpass during rush hour. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of human behaviour reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_073",
+    "title": "The Midnight Conservatory (Study 4)",
+    "category": "Architecture",
+    "targetStyle": "Descriptive",
+    "prompt": "Describe a Victorian glasshouse at midnight during a thunderstorm, focusing on cast iron, shattered glass, and exotic orchids. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of architecture reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_074",
+    "title": "The Defeated Champion (Study 4)",
+    "category": "Human behaviour",
+    "targetStyle": "Psychological",
+    "prompt": "Depict a veteran prizefighter sitting on a stool in an empty locker room after losing their final world championship. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of human behaviour reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_075",
+    "title": "The River of Smoke (Study 4)",
+    "category": "Nature",
+    "targetStyle": "Literary",
+    "prompt": "Capture a peat fire burning underground through an ancient Scottish moor beneath a shroud of autumn mist. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of nature reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_076",
+    "title": "The Heirloom Violin (Study 4)",
+    "category": "Memories",
+    "targetStyle": "Introspective",
+    "prompt": "A luthier opens a violin case untouched since 1939 to find a handwritten musical score tucked under the velvet. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of memories reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_077",
+    "title": "Estrangement at the Gallery (Study 4)",
+    "category": "Relationships",
+    "targetStyle": "Literary",
+    "prompt": "Two estranged siblings accidentally stand before the same painting at an art exhibition. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of relationships reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_078",
+    "title": "The Baker's Dawn (Study 4)",
+    "category": "Sensory experiences",
+    "targetStyle": "Descriptive",
+    "prompt": "The sensory world of a solitary baker kneading sourdough rye at 3:00 AM while the city sleeps. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of sensory experiences reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_079",
+    "title": "The Harbor Fog (Study 4)",
+    "category": "Atmosphere",
+    "targetStyle": "Minimalist",
+    "prompt": "A thick coastal fog erases the horizon, the lighthouse beam, and the hulls of container ships one by one. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of atmosphere reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_080",
+    "title": "The Interrogation of Silence (Study 4)",
+    "category": "Psychological tension",
+    "targetStyle": "Psychological",
+    "prompt": "A suspect sits across from a detective who has not spoken a single word for forty minutes. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of psychological tension reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_081",
+    "title": "On the Vanity of Monuments (Study 4)",
+    "category": "Personal reflections",
+    "targetStyle": "Literary",
+    "prompt": "A traveler sits on the broken pedestal of a statue of an emperor whose name has eroded into illegibility. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of personal reflections reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_082",
+    "title": "The Cartographer's Mistake (Study 4)",
+    "category": "Storytelling",
+    "targetStyle": "Cinematic",
+    "prompt": "An explorer realizes that the mountain range they were sent to survey was invented by a rival mapmaker fifty years prior. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of storytelling reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_083",
+    "title": "The Anatomy of Twilight (Study 4)",
+    "category": "Literary description",
+    "targetStyle": "Literary",
+    "prompt": "A detailed descriptive study of the exact twenty-minute window when daylight surrenders to deep indigo night. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of literary description reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_084",
+    "title": "The Conductor's Baton (Study 4)",
+    "category": "Human behaviour",
+    "targetStyle": "Cinematic",
+    "prompt": "The breathless three seconds of utter silence between the conductor raising their baton and the orchestra's first attack. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of human behaviour reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_085",
+    "title": "The Cloistered Courtyard (Study 4)",
+    "category": "Architecture",
+    "targetStyle": "Minimalist",
+    "prompt": "A silent Spanish courtyard with a stone fountain, whitewashed walls, and lemon blossoms. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of architecture reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_086",
+    "title": "The Letter Never Sent (Study 4)",
+    "category": "Emotions",
+    "targetStyle": "Introspective",
+    "prompt": "A scholar burns the final draft of a letter they spent six months composing to an estranged mentor. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of emotions reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_087",
+    "title": "The Desert Bloom (Study 4)",
+    "category": "Nature",
+    "targetStyle": "Descriptive",
+    "prompt": "The overnight explosion of wildflowers across Death Valley following an unprecedented torrential downpour. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of nature reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_088",
+    "title": "The Scent of Old Paper (Study 4)",
+    "category": "Sensory experiences",
+    "targetStyle": "Literary",
+    "prompt": "An olfactory and tactile examination of a rare 17th-century folio printed on vellum. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of sensory experiences reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_089",
+    "title": "The Border Crossing at Midnight (Study 4)",
+    "category": "Atmosphere",
+    "targetStyle": "Cinematic",
+    "prompt": "A solitary footbridge between two hostile nations shrouded in freezing river vapor. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of atmosphere reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_090",
+    "title": "The Counterfeit Coin (Study 4)",
+    "category": "Storytelling",
+    "targetStyle": "Literary",
+    "prompt": "An ancient Roman moneyer discovers that his apprentice has struck three hundred coins with alloyed lead. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of storytelling reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_091",
+    "title": "The Shadow of Ambition (Study 4)",
+    "category": "Personal reflections",
+    "targetStyle": "Psychological",
+    "prompt": "A newly promoted cabinet minister sits in their ceremonial office recognizing the hollow taste of triumph. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of personal reflections reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_092",
+    "title": "The Abandoned Cinema (Study 4)",
+    "category": "Architecture",
+    "targetStyle": "Literary",
+    "prompt": "Dust motes floating in sunlight through a collapsed roof in a 1920s Art Deco movie palace. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of architecture reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_093",
+    "title": "The Unspoken Vow (Study 4)",
+    "category": "Relationships",
+    "targetStyle": "Minimalist",
+    "prompt": "Two mountain guides securing a safety line across an icefall without exchanging a single word. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of relationships reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_094",
+    "title": "The Anatomy of a Panic (Study 4)",
+    "category": "Psychological tension",
+    "targetStyle": "Psychological",
+    "prompt": "The physiological and cognitive acceleration of claustrophobia inside a stalled mining elevator. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of psychological tension reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_095",
+    "title": "The First Snowfall (Study 4)",
+    "category": "Nature",
+    "targetStyle": "Descriptive",
+    "prompt": "The hushed acoustic dampening of a busy metropolis as the first heavy snowflakes blanket the streets. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of nature reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_096",
+    "title": "The Solitary Cellist (Study 4)",
+    "category": "Human behaviour",
+    "targetStyle": "Literary",
+    "prompt": "A street musician performing Bach's Cello Suites in a pedestrian underpass during rush hour. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of human behaviour reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_097",
+    "title": "The Midnight Conservatory (Study 5)",
+    "category": "Architecture",
+    "targetStyle": "Descriptive",
+    "prompt": "Describe a Victorian glasshouse at midnight during a thunderstorm, focusing on cast iron, shattered glass, and exotic orchids. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of architecture reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_098",
+    "title": "The Defeated Champion (Study 5)",
+    "category": "Human behaviour",
+    "targetStyle": "Psychological",
+    "prompt": "Depict a veteran prizefighter sitting on a stool in an empty locker room after losing their final world championship. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of human behaviour reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_099",
+    "title": "The River of Smoke (Study 5)",
+    "category": "Nature",
+    "targetStyle": "Literary",
+    "prompt": "Capture a peat fire burning underground through an ancient Scottish moor beneath a shroud of autumn mist. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of nature reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_100",
+    "title": "The Heirloom Violin (Study 5)",
+    "category": "Memories",
+    "targetStyle": "Introspective",
+    "prompt": "A luthier opens a violin case untouched since 1939 to find a handwritten musical score tucked under the velvet. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of memories reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_101",
+    "title": "Estrangement at the Gallery (Study 5)",
+    "category": "Relationships",
+    "targetStyle": "Literary",
+    "prompt": "Two estranged siblings accidentally stand before the same painting at an art exhibition. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of relationships reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_102",
+    "title": "The Baker's Dawn (Study 5)",
+    "category": "Sensory experiences",
+    "targetStyle": "Descriptive",
+    "prompt": "The sensory world of a solitary baker kneading sourdough rye at 3:00 AM while the city sleeps. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of sensory experiences reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_103",
+    "title": "The Harbor Fog (Study 5)",
+    "category": "Atmosphere",
+    "targetStyle": "Minimalist",
+    "prompt": "A thick coastal fog erases the horizon, the lighthouse beam, and the hulls of container ships one by one. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of atmosphere reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_104",
+    "title": "The Interrogation of Silence (Study 5)",
+    "category": "Psychological tension",
+    "targetStyle": "Psychological",
+    "prompt": "A suspect sits across from a detective who has not spoken a single word for forty minutes. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of psychological tension reveal deeper truths about human vulnerability and resilience?"
+  },
+  {
+    "id": "wp_105",
+    "title": "On the Vanity of Monuments (Study 5)",
+    "category": "Personal reflections",
+    "targetStyle": "Literary",
+    "prompt": "A traveler sits on the broken pedestal of a statue of an emperor whose name has eroded into illegibility. Explore the subtle emotional tensions and sensory textures with literary precision.",
+    "suggestedWords": [
+      "Resplendent",
+      "Ephemeral",
+      "Equanimity",
+      "Pellucid",
+      "Numinous"
+    ],
+    "literaryConstraint": "Avoid clich\u00e9s and generic descriptors; ground every assertion in concrete physical imagery.",
+    "reflectionQuestion": "How does the exploration of personal reflections reveal deeper truths about human vulnerability and resilience?"
+  }
+]
