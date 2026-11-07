@@ -1,0 +1,3362 @@
+[
+  {
+    "day": 1,
+    "phase": "Phase 1: Vocabulary Foundation & Expression Assessment",
+    "title": "Day 1: Comprehensive Baseline Assessment",
+    "theme": "Targeting core expression skills in Vocabulary Foundation & Expression Assessment.",
+    "estimatedMinutes": 35,
+    "isMilestone": true,
+    "milestoneType": "baseline",
+    "focusWordIds": [
+      "ineffable",
+      "austere",
+      "pellucid"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Ineffable, Austere, Pellucid.",
+        "tasks": [
+          "Review definition and nuance for 'ineffable'",
+          "Review definition and nuance for 'austere'",
+          "Review definition and nuance for 'pellucid'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where the architecture of the sentence was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Ineffable",
+          "Austere",
+          "Pellucid"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes the architecture of the sentence?",
+          "options": [
+            "Ineffable",
+            "Austere",
+            "Pellucid",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Ineffable' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 2,
+    "phase": "Phase 1: Vocabulary Foundation & Expression Assessment",
+    "title": "Day 2: Precision vs Ornamentation",
+    "theme": "Targeting core expression skills in Vocabulary Foundation & Expression Assessment.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "fastidious",
+      "pedantic",
+      "laconic"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Fastidious, Pedantic, Laconic.",
+        "tasks": [
+          "Review definition and nuance for 'fastidious'",
+          "Review definition and nuance for 'pedantic'",
+          "Review definition and nuance for 'laconic'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where precision vs ornamentation was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Fastidious",
+          "Pedantic",
+          "Laconic"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes precision vs ornamentation?",
+          "options": [
+            "Fastidious",
+            "Pedantic",
+            "Laconic",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Fastidious' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 3,
+    "phase": "Phase 1: Vocabulary Foundation & Expression Assessment",
+    "title": "Day 3: The Anatomy of Stillness",
+    "theme": "Targeting core expression skills in Vocabulary Foundation & Expression Assessment.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "placid",
+      "tranquil",
+      "serene"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Placid, Tranquil, Serene.",
+        "tasks": [
+          "Review definition and nuance for 'placid'",
+          "Review definition and nuance for 'tranquil'",
+          "Review definition and nuance for 'serene'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where the anatomy of stillness was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Placid",
+          "Tranquil",
+          "Serene"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes the anatomy of stillness?",
+          "options": [
+            "Placid",
+            "Tranquil",
+            "Serene",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Placid' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 4,
+    "phase": "Phase 1: Vocabulary Foundation & Expression Assessment",
+    "title": "Day 4: Subtle Nuances of Sorrow",
+    "theme": "Targeting core expression skills in Vocabulary Foundation & Expression Assessment.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "wistful",
+      "melancholic",
+      "forlorn"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Wistful, Melancholic, Forlorn.",
+        "tasks": [
+          "Review definition and nuance for 'wistful'",
+          "Review definition and nuance for 'melancholic'",
+          "Review definition and nuance for 'forlorn'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where subtle nuances of sorrow was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Wistful",
+          "Melancholic",
+          "Forlorn"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes subtle nuances of sorrow?",
+          "options": [
+            "Wistful",
+            "Melancholic",
+            "Forlorn",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Wistful' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 5,
+    "phase": "Phase 1: Vocabulary Foundation & Expression Assessment",
+    "title": "Day 5: The Vocabulary of Intellectual Acuity",
+    "theme": "Targeting core expression skills in Vocabulary Foundation & Expression Assessment.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "perspicacious",
+      "sagacious",
+      "erudite"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Perspicacious, Sagacious, Erudite.",
+        "tasks": [
+          "Review definition and nuance for 'perspicacious'",
+          "Review definition and nuance for 'sagacious'",
+          "Review definition and nuance for 'erudite'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where the vocabulary of intellectual acuity was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Perspicacious",
+          "Sagacious",
+          "Erudite"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes the vocabulary of intellectual acuity?",
+          "options": [
+            "Perspicacious",
+            "Sagacious",
+            "Erudite",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Perspicacious' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 6,
+    "phase": "Phase 1: Vocabulary Foundation & Expression Assessment",
+    "title": "Day 6: Sensory Transience & Time",
+    "theme": "Targeting core expression skills in Vocabulary Foundation & Expression Assessment.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "ephemeral",
+      "evanescent",
+      "fugacious"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Ephemeral, Evanescent, Fugacious.",
+        "tasks": [
+          "Review definition and nuance for 'ephemeral'",
+          "Review definition and nuance for 'evanescent'",
+          "Review definition and nuance for 'fugacious'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where sensory transience & time was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Ephemeral",
+          "Evanescent",
+          "Fugacious"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes sensory transience & time?",
+          "options": [
+            "Ephemeral",
+            "Evanescent",
+            "Fugacious",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Ephemeral' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 7,
+    "phase": "Phase 1: Vocabulary Foundation & Expression Assessment",
+    "title": "Day 7: The Language of Light and Shadow",
+    "theme": "Targeting core expression skills in Vocabulary Foundation & Expression Assessment.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "chiaroscuro",
+      "tenebrous",
+      "incandescent"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Chiaroscuro, Tenebrous, Incandescent.",
+        "tasks": [
+          "Review definition and nuance for 'chiaroscuro'",
+          "Review definition and nuance for 'tenebrous'",
+          "Review definition and nuance for 'incandescent'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where the language of light and shadow was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Chiaroscuro",
+          "Tenebrous",
+          "Incandescent"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes the language of light and shadow?",
+          "options": [
+            "Chiaroscuro",
+            "Tenebrous",
+            "Incandescent",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Chiaroscuro' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 8,
+    "phase": "Phase 1: Vocabulary Foundation & Expression Assessment",
+    "title": "Day 8: Tactile Description & Texture",
+    "theme": "Targeting core expression skills in Vocabulary Foundation & Expression Assessment.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "viscous",
+      "friable",
+      "malleable"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Viscous, Friable, Malleable.",
+        "tasks": [
+          "Review definition and nuance for 'viscous'",
+          "Review definition and nuance for 'friable'",
+          "Review definition and nuance for 'malleable'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where tactile description & texture was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Viscous",
+          "Friable",
+          "Malleable"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes tactile description & texture?",
+          "options": [
+            "Viscous",
+            "Friable",
+            "Malleable",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Viscous' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 9,
+    "phase": "Phase 1: Vocabulary Foundation & Expression Assessment",
+    "title": "Day 9: Acoustic Cadence & Sound",
+    "theme": "Targeting core expression skills in Vocabulary Foundation & Expression Assessment.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "mellifluous",
+      "sonorous",
+      "susurrus"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Mellifluous, Sonorous, Susurrus.",
+        "tasks": [
+          "Review definition and nuance for 'mellifluous'",
+          "Review definition and nuance for 'sonorous'",
+          "Review definition and nuance for 'susurrus'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where acoustic cadence & sound was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Mellifluous",
+          "Sonorous",
+          "Susurrus"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes acoustic cadence & sound?",
+          "options": [
+            "Mellifluous",
+            "Sonorous",
+            "Susurrus",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Mellifluous' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 10,
+    "phase": "Phase 1: Vocabulary Foundation & Expression Assessment",
+    "title": "Day 10: Day 10 Milestone Review",
+    "theme": "Targeting core expression skills in Vocabulary Foundation & Expression Assessment.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "equanimity",
+      "sangfroid",
+      "eloquent"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Equanimity, Sangfroid, Eloquent.",
+        "tasks": [
+          "Review definition and nuance for 'equanimity'",
+          "Review definition and nuance for 'sangfroid'",
+          "Review definition and nuance for 'eloquent'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where day 10 milestone review was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Equanimity",
+          "Sangfroid",
+          "Eloquent"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes day 10 milestone review?",
+          "options": [
+            "Equanimity",
+            "Sangfroid",
+            "Eloquent",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Equanimity' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 11,
+    "phase": "Phase 2: Sensory Vocabulary, Emotion Vocabulary & Pronunciation",
+    "title": "Day 11: The Architecture of the Sentence",
+    "theme": "Targeting core expression skills in Sensory Vocabulary, Emotion Vocabulary & Pronunciation.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "ineffable",
+      "austere",
+      "pellucid"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Ineffable, Austere, Pellucid.",
+        "tasks": [
+          "Review definition and nuance for 'ineffable'",
+          "Review definition and nuance for 'austere'",
+          "Review definition and nuance for 'pellucid'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where the architecture of the sentence was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Ineffable",
+          "Austere",
+          "Pellucid"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes the architecture of the sentence?",
+          "options": [
+            "Ineffable",
+            "Austere",
+            "Pellucid",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Ineffable' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 12,
+    "phase": "Phase 2: Sensory Vocabulary, Emotion Vocabulary & Pronunciation",
+    "title": "Day 12: Precision vs Ornamentation",
+    "theme": "Targeting core expression skills in Sensory Vocabulary, Emotion Vocabulary & Pronunciation.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "fastidious",
+      "pedantic",
+      "laconic"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Fastidious, Pedantic, Laconic.",
+        "tasks": [
+          "Review definition and nuance for 'fastidious'",
+          "Review definition and nuance for 'pedantic'",
+          "Review definition and nuance for 'laconic'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where precision vs ornamentation was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Fastidious",
+          "Pedantic",
+          "Laconic"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes precision vs ornamentation?",
+          "options": [
+            "Fastidious",
+            "Pedantic",
+            "Laconic",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Fastidious' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 13,
+    "phase": "Phase 2: Sensory Vocabulary, Emotion Vocabulary & Pronunciation",
+    "title": "Day 13: The Anatomy of Stillness",
+    "theme": "Targeting core expression skills in Sensory Vocabulary, Emotion Vocabulary & Pronunciation.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "placid",
+      "tranquil",
+      "serene"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Placid, Tranquil, Serene.",
+        "tasks": [
+          "Review definition and nuance for 'placid'",
+          "Review definition and nuance for 'tranquil'",
+          "Review definition and nuance for 'serene'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where the anatomy of stillness was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Placid",
+          "Tranquil",
+          "Serene"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes the anatomy of stillness?",
+          "options": [
+            "Placid",
+            "Tranquil",
+            "Serene",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Placid' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 14,
+    "phase": "Phase 2: Sensory Vocabulary, Emotion Vocabulary & Pronunciation",
+    "title": "Day 14: Subtle Nuances of Sorrow",
+    "theme": "Targeting core expression skills in Sensory Vocabulary, Emotion Vocabulary & Pronunciation.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "wistful",
+      "melancholic",
+      "forlorn"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Wistful, Melancholic, Forlorn.",
+        "tasks": [
+          "Review definition and nuance for 'wistful'",
+          "Review definition and nuance for 'melancholic'",
+          "Review definition and nuance for 'forlorn'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where subtle nuances of sorrow was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Wistful",
+          "Melancholic",
+          "Forlorn"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes subtle nuances of sorrow?",
+          "options": [
+            "Wistful",
+            "Melancholic",
+            "Forlorn",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Wistful' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 15,
+    "phase": "Phase 2: Sensory Vocabulary, Emotion Vocabulary & Pronunciation",
+    "title": "Day 15: The Vocabulary of Intellectual Acuity",
+    "theme": "Targeting core expression skills in Sensory Vocabulary, Emotion Vocabulary & Pronunciation.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "perspicacious",
+      "sagacious",
+      "erudite"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Perspicacious, Sagacious, Erudite.",
+        "tasks": [
+          "Review definition and nuance for 'perspicacious'",
+          "Review definition and nuance for 'sagacious'",
+          "Review definition and nuance for 'erudite'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where the vocabulary of intellectual acuity was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Perspicacious",
+          "Sagacious",
+          "Erudite"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes the vocabulary of intellectual acuity?",
+          "options": [
+            "Perspicacious",
+            "Sagacious",
+            "Erudite",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Perspicacious' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 16,
+    "phase": "Phase 2: Sensory Vocabulary, Emotion Vocabulary & Pronunciation",
+    "title": "Day 16: Sensory Transience & Time",
+    "theme": "Targeting core expression skills in Sensory Vocabulary, Emotion Vocabulary & Pronunciation.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "ephemeral",
+      "evanescent",
+      "fugacious"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Ephemeral, Evanescent, Fugacious.",
+        "tasks": [
+          "Review definition and nuance for 'ephemeral'",
+          "Review definition and nuance for 'evanescent'",
+          "Review definition and nuance for 'fugacious'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where sensory transience & time was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Ephemeral",
+          "Evanescent",
+          "Fugacious"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes sensory transience & time?",
+          "options": [
+            "Ephemeral",
+            "Evanescent",
+            "Fugacious",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Ephemeral' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 17,
+    "phase": "Phase 2: Sensory Vocabulary, Emotion Vocabulary & Pronunciation",
+    "title": "Day 17: The Language of Light and Shadow",
+    "theme": "Targeting core expression skills in Sensory Vocabulary, Emotion Vocabulary & Pronunciation.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "chiaroscuro",
+      "tenebrous",
+      "incandescent"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Chiaroscuro, Tenebrous, Incandescent.",
+        "tasks": [
+          "Review definition and nuance for 'chiaroscuro'",
+          "Review definition and nuance for 'tenebrous'",
+          "Review definition and nuance for 'incandescent'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where the language of light and shadow was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Chiaroscuro",
+          "Tenebrous",
+          "Incandescent"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes the language of light and shadow?",
+          "options": [
+            "Chiaroscuro",
+            "Tenebrous",
+            "Incandescent",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Chiaroscuro' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 18,
+    "phase": "Phase 2: Sensory Vocabulary, Emotion Vocabulary & Pronunciation",
+    "title": "Day 18: Tactile Description & Texture",
+    "theme": "Targeting core expression skills in Sensory Vocabulary, Emotion Vocabulary & Pronunciation.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "viscous",
+      "friable",
+      "malleable"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Viscous, Friable, Malleable.",
+        "tasks": [
+          "Review definition and nuance for 'viscous'",
+          "Review definition and nuance for 'friable'",
+          "Review definition and nuance for 'malleable'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where tactile description & texture was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Viscous",
+          "Friable",
+          "Malleable"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes tactile description & texture?",
+          "options": [
+            "Viscous",
+            "Friable",
+            "Malleable",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Viscous' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 19,
+    "phase": "Phase 2: Sensory Vocabulary, Emotion Vocabulary & Pronunciation",
+    "title": "Day 19: Acoustic Cadence & Sound",
+    "theme": "Targeting core expression skills in Sensory Vocabulary, Emotion Vocabulary & Pronunciation.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "mellifluous",
+      "sonorous",
+      "susurrus"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Mellifluous, Sonorous, Susurrus.",
+        "tasks": [
+          "Review definition and nuance for 'mellifluous'",
+          "Review definition and nuance for 'sonorous'",
+          "Review definition and nuance for 'susurrus'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where acoustic cadence & sound was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Mellifluous",
+          "Sonorous",
+          "Susurrus"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes acoustic cadence & sound?",
+          "options": [
+            "Mellifluous",
+            "Sonorous",
+            "Susurrus",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Mellifluous' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 20,
+    "phase": "Phase 2: Sensory Vocabulary, Emotion Vocabulary & Pronunciation",
+    "title": "Day 20: Day 10 Milestone Review",
+    "theme": "Targeting core expression skills in Sensory Vocabulary, Emotion Vocabulary & Pronunciation.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "equanimity",
+      "sangfroid",
+      "eloquent"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Equanimity, Sangfroid, Eloquent.",
+        "tasks": [
+          "Review definition and nuance for 'equanimity'",
+          "Review definition and nuance for 'sangfroid'",
+          "Review definition and nuance for 'eloquent'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where day 10 milestone review was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Equanimity",
+          "Sangfroid",
+          "Eloquent"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes day 10 milestone review?",
+          "options": [
+            "Equanimity",
+            "Sangfroid",
+            "Eloquent",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Equanimity' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 21,
+    "phase": "Phase 3: Descriptive Writing, Imagery, Rhythm & Impromptu Speech",
+    "title": "Day 21: The Architecture of the Sentence",
+    "theme": "Targeting core expression skills in Descriptive Writing, Imagery, Rhythm & Impromptu Speech.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "ineffable",
+      "austere",
+      "pellucid"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Ineffable, Austere, Pellucid.",
+        "tasks": [
+          "Review definition and nuance for 'ineffable'",
+          "Review definition and nuance for 'austere'",
+          "Review definition and nuance for 'pellucid'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where the architecture of the sentence was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Ineffable",
+          "Austere",
+          "Pellucid"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes the architecture of the sentence?",
+          "options": [
+            "Ineffable",
+            "Austere",
+            "Pellucid",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Ineffable' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 22,
+    "phase": "Phase 3: Descriptive Writing, Imagery, Rhythm & Impromptu Speech",
+    "title": "Day 22: Precision vs Ornamentation",
+    "theme": "Targeting core expression skills in Descriptive Writing, Imagery, Rhythm & Impromptu Speech.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "fastidious",
+      "pedantic",
+      "laconic"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Fastidious, Pedantic, Laconic.",
+        "tasks": [
+          "Review definition and nuance for 'fastidious'",
+          "Review definition and nuance for 'pedantic'",
+          "Review definition and nuance for 'laconic'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where precision vs ornamentation was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Fastidious",
+          "Pedantic",
+          "Laconic"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes precision vs ornamentation?",
+          "options": [
+            "Fastidious",
+            "Pedantic",
+            "Laconic",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Fastidious' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 23,
+    "phase": "Phase 3: Descriptive Writing, Imagery, Rhythm & Impromptu Speech",
+    "title": "Day 23: The Anatomy of Stillness",
+    "theme": "Targeting core expression skills in Descriptive Writing, Imagery, Rhythm & Impromptu Speech.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "placid",
+      "tranquil",
+      "serene"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Placid, Tranquil, Serene.",
+        "tasks": [
+          "Review definition and nuance for 'placid'",
+          "Review definition and nuance for 'tranquil'",
+          "Review definition and nuance for 'serene'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where the anatomy of stillness was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Placid",
+          "Tranquil",
+          "Serene"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes the anatomy of stillness?",
+          "options": [
+            "Placid",
+            "Tranquil",
+            "Serene",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Placid' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 24,
+    "phase": "Phase 3: Descriptive Writing, Imagery, Rhythm & Impromptu Speech",
+    "title": "Day 24: Subtle Nuances of Sorrow",
+    "theme": "Targeting core expression skills in Descriptive Writing, Imagery, Rhythm & Impromptu Speech.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "wistful",
+      "melancholic",
+      "forlorn"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Wistful, Melancholic, Forlorn.",
+        "tasks": [
+          "Review definition and nuance for 'wistful'",
+          "Review definition and nuance for 'melancholic'",
+          "Review definition and nuance for 'forlorn'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where subtle nuances of sorrow was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Wistful",
+          "Melancholic",
+          "Forlorn"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes subtle nuances of sorrow?",
+          "options": [
+            "Wistful",
+            "Melancholic",
+            "Forlorn",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Wistful' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 25,
+    "phase": "Phase 3: Descriptive Writing, Imagery, Rhythm & Impromptu Speech",
+    "title": "Day 25: The Vocabulary of Intellectual Acuity",
+    "theme": "Targeting core expression skills in Descriptive Writing, Imagery, Rhythm & Impromptu Speech.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "perspicacious",
+      "sagacious",
+      "erudite"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Perspicacious, Sagacious, Erudite.",
+        "tasks": [
+          "Review definition and nuance for 'perspicacious'",
+          "Review definition and nuance for 'sagacious'",
+          "Review definition and nuance for 'erudite'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where the vocabulary of intellectual acuity was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Perspicacious",
+          "Sagacious",
+          "Erudite"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes the vocabulary of intellectual acuity?",
+          "options": [
+            "Perspicacious",
+            "Sagacious",
+            "Erudite",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Perspicacious' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 26,
+    "phase": "Phase 3: Descriptive Writing, Imagery, Rhythm & Impromptu Speech",
+    "title": "Day 26: Sensory Transience & Time",
+    "theme": "Targeting core expression skills in Descriptive Writing, Imagery, Rhythm & Impromptu Speech.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "ephemeral",
+      "evanescent",
+      "fugacious"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Ephemeral, Evanescent, Fugacious.",
+        "tasks": [
+          "Review definition and nuance for 'ephemeral'",
+          "Review definition and nuance for 'evanescent'",
+          "Review definition and nuance for 'fugacious'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where sensory transience & time was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Ephemeral",
+          "Evanescent",
+          "Fugacious"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes sensory transience & time?",
+          "options": [
+            "Ephemeral",
+            "Evanescent",
+            "Fugacious",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Ephemeral' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 27,
+    "phase": "Phase 3: Descriptive Writing, Imagery, Rhythm & Impromptu Speech",
+    "title": "Day 27: The Language of Light and Shadow",
+    "theme": "Targeting core expression skills in Descriptive Writing, Imagery, Rhythm & Impromptu Speech.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "chiaroscuro",
+      "tenebrous",
+      "incandescent"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Chiaroscuro, Tenebrous, Incandescent.",
+        "tasks": [
+          "Review definition and nuance for 'chiaroscuro'",
+          "Review definition and nuance for 'tenebrous'",
+          "Review definition and nuance for 'incandescent'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where the language of light and shadow was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Chiaroscuro",
+          "Tenebrous",
+          "Incandescent"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes the language of light and shadow?",
+          "options": [
+            "Chiaroscuro",
+            "Tenebrous",
+            "Incandescent",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Chiaroscuro' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 28,
+    "phase": "Phase 3: Descriptive Writing, Imagery, Rhythm & Impromptu Speech",
+    "title": "Day 28: Tactile Description & Texture",
+    "theme": "Targeting core expression skills in Descriptive Writing, Imagery, Rhythm & Impromptu Speech.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "viscous",
+      "friable",
+      "malleable"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Viscous, Friable, Malleable.",
+        "tasks": [
+          "Review definition and nuance for 'viscous'",
+          "Review definition and nuance for 'friable'",
+          "Review definition and nuance for 'malleable'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where tactile description & texture was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Viscous",
+          "Friable",
+          "Malleable"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes tactile description & texture?",
+          "options": [
+            "Viscous",
+            "Friable",
+            "Malleable",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Viscous' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 29,
+    "phase": "Phase 3: Descriptive Writing, Imagery, Rhythm & Impromptu Speech",
+    "title": "Day 29: Acoustic Cadence & Sound",
+    "theme": "Targeting core expression skills in Descriptive Writing, Imagery, Rhythm & Impromptu Speech.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "mellifluous",
+      "sonorous",
+      "susurrus"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Mellifluous, Sonorous, Susurrus.",
+        "tasks": [
+          "Review definition and nuance for 'mellifluous'",
+          "Review definition and nuance for 'sonorous'",
+          "Review definition and nuance for 'susurrus'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where acoustic cadence & sound was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Mellifluous",
+          "Sonorous",
+          "Susurrus"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes acoustic cadence & sound?",
+          "options": [
+            "Mellifluous",
+            "Sonorous",
+            "Susurrus",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Mellifluous' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 30,
+    "phase": "Phase 3: Descriptive Writing, Imagery, Rhythm & Impromptu Speech",
+    "title": "Day 30: Midpoint Studio Evaluation",
+    "theme": "Targeting core expression skills in Descriptive Writing, Imagery, Rhythm & Impromptu Speech.",
+    "estimatedMinutes": 35,
+    "isMilestone": true,
+    "milestoneType": "midpoint",
+    "focusWordIds": [
+      "equanimity",
+      "sangfroid",
+      "eloquent"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Equanimity, Sangfroid, Eloquent.",
+        "tasks": [
+          "Review definition and nuance for 'equanimity'",
+          "Review definition and nuance for 'sangfroid'",
+          "Review definition and nuance for 'eloquent'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where day 10 milestone review was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Equanimity",
+          "Sangfroid",
+          "Eloquent"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes day 10 milestone review?",
+          "options": [
+            "Equanimity",
+            "Sangfroid",
+            "Eloquent",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Equanimity' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 31,
+    "phase": "Phase 4: Rhetoric, Articulation, Conversation & Persuasive Language",
+    "title": "Day 31: The Architecture of the Sentence",
+    "theme": "Targeting core expression skills in Rhetoric, Articulation, Conversation & Persuasive Language.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "ineffable",
+      "austere",
+      "pellucid"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Ineffable, Austere, Pellucid.",
+        "tasks": [
+          "Review definition and nuance for 'ineffable'",
+          "Review definition and nuance for 'austere'",
+          "Review definition and nuance for 'pellucid'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where the architecture of the sentence was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Ineffable",
+          "Austere",
+          "Pellucid"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes the architecture of the sentence?",
+          "options": [
+            "Ineffable",
+            "Austere",
+            "Pellucid",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Ineffable' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 32,
+    "phase": "Phase 4: Rhetoric, Articulation, Conversation & Persuasive Language",
+    "title": "Day 32: Precision vs Ornamentation",
+    "theme": "Targeting core expression skills in Rhetoric, Articulation, Conversation & Persuasive Language.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "fastidious",
+      "pedantic",
+      "laconic"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Fastidious, Pedantic, Laconic.",
+        "tasks": [
+          "Review definition and nuance for 'fastidious'",
+          "Review definition and nuance for 'pedantic'",
+          "Review definition and nuance for 'laconic'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where precision vs ornamentation was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Fastidious",
+          "Pedantic",
+          "Laconic"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes precision vs ornamentation?",
+          "options": [
+            "Fastidious",
+            "Pedantic",
+            "Laconic",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Fastidious' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 33,
+    "phase": "Phase 4: Rhetoric, Articulation, Conversation & Persuasive Language",
+    "title": "Day 33: The Anatomy of Stillness",
+    "theme": "Targeting core expression skills in Rhetoric, Articulation, Conversation & Persuasive Language.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "placid",
+      "tranquil",
+      "serene"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Placid, Tranquil, Serene.",
+        "tasks": [
+          "Review definition and nuance for 'placid'",
+          "Review definition and nuance for 'tranquil'",
+          "Review definition and nuance for 'serene'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where the anatomy of stillness was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Placid",
+          "Tranquil",
+          "Serene"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes the anatomy of stillness?",
+          "options": [
+            "Placid",
+            "Tranquil",
+            "Serene",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Placid' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 34,
+    "phase": "Phase 4: Rhetoric, Articulation, Conversation & Persuasive Language",
+    "title": "Day 34: Subtle Nuances of Sorrow",
+    "theme": "Targeting core expression skills in Rhetoric, Articulation, Conversation & Persuasive Language.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "wistful",
+      "melancholic",
+      "forlorn"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Wistful, Melancholic, Forlorn.",
+        "tasks": [
+          "Review definition and nuance for 'wistful'",
+          "Review definition and nuance for 'melancholic'",
+          "Review definition and nuance for 'forlorn'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where subtle nuances of sorrow was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Wistful",
+          "Melancholic",
+          "Forlorn"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes subtle nuances of sorrow?",
+          "options": [
+            "Wistful",
+            "Melancholic",
+            "Forlorn",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Wistful' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 35,
+    "phase": "Phase 4: Rhetoric, Articulation, Conversation & Persuasive Language",
+    "title": "Day 35: The Vocabulary of Intellectual Acuity",
+    "theme": "Targeting core expression skills in Rhetoric, Articulation, Conversation & Persuasive Language.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "perspicacious",
+      "sagacious",
+      "erudite"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Perspicacious, Sagacious, Erudite.",
+        "tasks": [
+          "Review definition and nuance for 'perspicacious'",
+          "Review definition and nuance for 'sagacious'",
+          "Review definition and nuance for 'erudite'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where the vocabulary of intellectual acuity was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Perspicacious",
+          "Sagacious",
+          "Erudite"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes the vocabulary of intellectual acuity?",
+          "options": [
+            "Perspicacious",
+            "Sagacious",
+            "Erudite",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Perspicacious' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 36,
+    "phase": "Phase 4: Rhetoric, Articulation, Conversation & Persuasive Language",
+    "title": "Day 36: Sensory Transience & Time",
+    "theme": "Targeting core expression skills in Rhetoric, Articulation, Conversation & Persuasive Language.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "ephemeral",
+      "evanescent",
+      "fugacious"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Ephemeral, Evanescent, Fugacious.",
+        "tasks": [
+          "Review definition and nuance for 'ephemeral'",
+          "Review definition and nuance for 'evanescent'",
+          "Review definition and nuance for 'fugacious'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where sensory transience & time was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Ephemeral",
+          "Evanescent",
+          "Fugacious"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes sensory transience & time?",
+          "options": [
+            "Ephemeral",
+            "Evanescent",
+            "Fugacious",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Ephemeral' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 37,
+    "phase": "Phase 4: Rhetoric, Articulation, Conversation & Persuasive Language",
+    "title": "Day 37: The Language of Light and Shadow",
+    "theme": "Targeting core expression skills in Rhetoric, Articulation, Conversation & Persuasive Language.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "chiaroscuro",
+      "tenebrous",
+      "incandescent"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Chiaroscuro, Tenebrous, Incandescent.",
+        "tasks": [
+          "Review definition and nuance for 'chiaroscuro'",
+          "Review definition and nuance for 'tenebrous'",
+          "Review definition and nuance for 'incandescent'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where the language of light and shadow was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Chiaroscuro",
+          "Tenebrous",
+          "Incandescent"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes the language of light and shadow?",
+          "options": [
+            "Chiaroscuro",
+            "Tenebrous",
+            "Incandescent",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Chiaroscuro' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 38,
+    "phase": "Phase 4: Rhetoric, Articulation, Conversation & Persuasive Language",
+    "title": "Day 38: Tactile Description & Texture",
+    "theme": "Targeting core expression skills in Rhetoric, Articulation, Conversation & Persuasive Language.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "viscous",
+      "friable",
+      "malleable"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Viscous, Friable, Malleable.",
+        "tasks": [
+          "Review definition and nuance for 'viscous'",
+          "Review definition and nuance for 'friable'",
+          "Review definition and nuance for 'malleable'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where tactile description & texture was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Viscous",
+          "Friable",
+          "Malleable"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes tactile description & texture?",
+          "options": [
+            "Viscous",
+            "Friable",
+            "Malleable",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Viscous' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 39,
+    "phase": "Phase 4: Rhetoric, Articulation, Conversation & Persuasive Language",
+    "title": "Day 39: Acoustic Cadence & Sound",
+    "theme": "Targeting core expression skills in Rhetoric, Articulation, Conversation & Persuasive Language.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "mellifluous",
+      "sonorous",
+      "susurrus"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Mellifluous, Sonorous, Susurrus.",
+        "tasks": [
+          "Review definition and nuance for 'mellifluous'",
+          "Review definition and nuance for 'sonorous'",
+          "Review definition and nuance for 'susurrus'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where acoustic cadence & sound was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Mellifluous",
+          "Sonorous",
+          "Susurrus"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes acoustic cadence & sound?",
+          "options": [
+            "Mellifluous",
+            "Sonorous",
+            "Susurrus",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Mellifluous' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 40,
+    "phase": "Phase 4: Rhetoric, Articulation, Conversation & Persuasive Language",
+    "title": "Day 40: Day 10 Milestone Review",
+    "theme": "Targeting core expression skills in Rhetoric, Articulation, Conversation & Persuasive Language.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "equanimity",
+      "sangfroid",
+      "eloquent"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Equanimity, Sangfroid, Eloquent.",
+        "tasks": [
+          "Review definition and nuance for 'equanimity'",
+          "Review definition and nuance for 'sangfroid'",
+          "Review definition and nuance for 'eloquent'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where day 10 milestone review was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Equanimity",
+          "Sangfroid",
+          "Eloquent"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes day 10 milestone review?",
+          "options": [
+            "Equanimity",
+            "Sangfroid",
+            "Eloquent",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Equanimity' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 41,
+    "phase": "Phase 5: Literary Expression, Stylistic Control & Spontaneous Retrieval",
+    "title": "Day 41: The Architecture of the Sentence",
+    "theme": "Targeting core expression skills in Literary Expression, Stylistic Control & Spontaneous Retrieval.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "ineffable",
+      "austere",
+      "pellucid"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Ineffable, Austere, Pellucid.",
+        "tasks": [
+          "Review definition and nuance for 'ineffable'",
+          "Review definition and nuance for 'austere'",
+          "Review definition and nuance for 'pellucid'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where the architecture of the sentence was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Ineffable",
+          "Austere",
+          "Pellucid"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes the architecture of the sentence?",
+          "options": [
+            "Ineffable",
+            "Austere",
+            "Pellucid",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Ineffable' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 42,
+    "phase": "Phase 5: Literary Expression, Stylistic Control & Spontaneous Retrieval",
+    "title": "Day 42: Precision vs Ornamentation",
+    "theme": "Targeting core expression skills in Literary Expression, Stylistic Control & Spontaneous Retrieval.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "fastidious",
+      "pedantic",
+      "laconic"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Fastidious, Pedantic, Laconic.",
+        "tasks": [
+          "Review definition and nuance for 'fastidious'",
+          "Review definition and nuance for 'pedantic'",
+          "Review definition and nuance for 'laconic'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where precision vs ornamentation was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Fastidious",
+          "Pedantic",
+          "Laconic"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes precision vs ornamentation?",
+          "options": [
+            "Fastidious",
+            "Pedantic",
+            "Laconic",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Fastidious' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 43,
+    "phase": "Phase 5: Literary Expression, Stylistic Control & Spontaneous Retrieval",
+    "title": "Day 43: The Anatomy of Stillness",
+    "theme": "Targeting core expression skills in Literary Expression, Stylistic Control & Spontaneous Retrieval.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "placid",
+      "tranquil",
+      "serene"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Placid, Tranquil, Serene.",
+        "tasks": [
+          "Review definition and nuance for 'placid'",
+          "Review definition and nuance for 'tranquil'",
+          "Review definition and nuance for 'serene'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where the anatomy of stillness was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Placid",
+          "Tranquil",
+          "Serene"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes the anatomy of stillness?",
+          "options": [
+            "Placid",
+            "Tranquil",
+            "Serene",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Placid' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 44,
+    "phase": "Phase 5: Literary Expression, Stylistic Control & Spontaneous Retrieval",
+    "title": "Day 44: Subtle Nuances of Sorrow",
+    "theme": "Targeting core expression skills in Literary Expression, Stylistic Control & Spontaneous Retrieval.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "wistful",
+      "melancholic",
+      "forlorn"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Wistful, Melancholic, Forlorn.",
+        "tasks": [
+          "Review definition and nuance for 'wistful'",
+          "Review definition and nuance for 'melancholic'",
+          "Review definition and nuance for 'forlorn'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where subtle nuances of sorrow was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Wistful",
+          "Melancholic",
+          "Forlorn"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes subtle nuances of sorrow?",
+          "options": [
+            "Wistful",
+            "Melancholic",
+            "Forlorn",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Wistful' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 45,
+    "phase": "Phase 5: Literary Expression, Stylistic Control & Spontaneous Retrieval",
+    "title": "Day 45: The Vocabulary of Intellectual Acuity",
+    "theme": "Targeting core expression skills in Literary Expression, Stylistic Control & Spontaneous Retrieval.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "perspicacious",
+      "sagacious",
+      "erudite"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Perspicacious, Sagacious, Erudite.",
+        "tasks": [
+          "Review definition and nuance for 'perspicacious'",
+          "Review definition and nuance for 'sagacious'",
+          "Review definition and nuance for 'erudite'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where the vocabulary of intellectual acuity was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Perspicacious",
+          "Sagacious",
+          "Erudite"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes the vocabulary of intellectual acuity?",
+          "options": [
+            "Perspicacious",
+            "Sagacious",
+            "Erudite",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Perspicacious' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 46,
+    "phase": "Phase 5: Literary Expression, Stylistic Control & Spontaneous Retrieval",
+    "title": "Day 46: Sensory Transience & Time",
+    "theme": "Targeting core expression skills in Literary Expression, Stylistic Control & Spontaneous Retrieval.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "ephemeral",
+      "evanescent",
+      "fugacious"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Ephemeral, Evanescent, Fugacious.",
+        "tasks": [
+          "Review definition and nuance for 'ephemeral'",
+          "Review definition and nuance for 'evanescent'",
+          "Review definition and nuance for 'fugacious'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where sensory transience & time was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Ephemeral",
+          "Evanescent",
+          "Fugacious"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes sensory transience & time?",
+          "options": [
+            "Ephemeral",
+            "Evanescent",
+            "Fugacious",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Ephemeral' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 47,
+    "phase": "Phase 5: Literary Expression, Stylistic Control & Spontaneous Retrieval",
+    "title": "Day 47: The Language of Light and Shadow",
+    "theme": "Targeting core expression skills in Literary Expression, Stylistic Control & Spontaneous Retrieval.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "chiaroscuro",
+      "tenebrous",
+      "incandescent"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Chiaroscuro, Tenebrous, Incandescent.",
+        "tasks": [
+          "Review definition and nuance for 'chiaroscuro'",
+          "Review definition and nuance for 'tenebrous'",
+          "Review definition and nuance for 'incandescent'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where the language of light and shadow was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Chiaroscuro",
+          "Tenebrous",
+          "Incandescent"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes the language of light and shadow?",
+          "options": [
+            "Chiaroscuro",
+            "Tenebrous",
+            "Incandescent",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Chiaroscuro' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 48,
+    "phase": "Phase 5: Literary Expression, Stylistic Control & Spontaneous Retrieval",
+    "title": "Day 48: Tactile Description & Texture",
+    "theme": "Targeting core expression skills in Literary Expression, Stylistic Control & Spontaneous Retrieval.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "viscous",
+      "friable",
+      "malleable"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Viscous, Friable, Malleable.",
+        "tasks": [
+          "Review definition and nuance for 'viscous'",
+          "Review definition and nuance for 'friable'",
+          "Review definition and nuance for 'malleable'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where tactile description & texture was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Viscous",
+          "Friable",
+          "Malleable"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes tactile description & texture?",
+          "options": [
+            "Viscous",
+            "Friable",
+            "Malleable",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Viscous' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 49,
+    "phase": "Phase 5: Literary Expression, Stylistic Control & Spontaneous Retrieval",
+    "title": "Day 49: Acoustic Cadence & Sound",
+    "theme": "Targeting core expression skills in Literary Expression, Stylistic Control & Spontaneous Retrieval.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "mellifluous",
+      "sonorous",
+      "susurrus"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Mellifluous, Sonorous, Susurrus.",
+        "tasks": [
+          "Review definition and nuance for 'mellifluous'",
+          "Review definition and nuance for 'sonorous'",
+          "Review definition and nuance for 'susurrus'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where acoustic cadence & sound was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Mellifluous",
+          "Sonorous",
+          "Susurrus"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes acoustic cadence & sound?",
+          "options": [
+            "Mellifluous",
+            "Sonorous",
+            "Susurrus",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Mellifluous' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 50,
+    "phase": "Phase 5: Literary Expression, Stylistic Control & Spontaneous Retrieval",
+    "title": "Day 50: Day 10 Milestone Review",
+    "theme": "Targeting core expression skills in Literary Expression, Stylistic Control & Spontaneous Retrieval.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "equanimity",
+      "sangfroid",
+      "eloquent"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Equanimity, Sangfroid, Eloquent.",
+        "tasks": [
+          "Review definition and nuance for 'equanimity'",
+          "Review definition and nuance for 'sangfroid'",
+          "Review definition and nuance for 'eloquent'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where day 10 milestone review was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Equanimity",
+          "Sangfroid",
+          "Eloquent"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes day 10 milestone review?",
+          "options": [
+            "Equanimity",
+            "Sangfroid",
+            "Eloquent",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Equanimity' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 51,
+    "phase": "Phase 6: Integration, Mastery & Final Comprehensive Assessments",
+    "title": "Day 51: The Architecture of the Sentence",
+    "theme": "Targeting core expression skills in Integration, Mastery & Final Comprehensive Assessments.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "ineffable",
+      "austere",
+      "pellucid"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Ineffable, Austere, Pellucid.",
+        "tasks": [
+          "Review definition and nuance for 'ineffable'",
+          "Review definition and nuance for 'austere'",
+          "Review definition and nuance for 'pellucid'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where the architecture of the sentence was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Ineffable",
+          "Austere",
+          "Pellucid"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes the architecture of the sentence?",
+          "options": [
+            "Ineffable",
+            "Austere",
+            "Pellucid",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Ineffable' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 52,
+    "phase": "Phase 6: Integration, Mastery & Final Comprehensive Assessments",
+    "title": "Day 52: Precision vs Ornamentation",
+    "theme": "Targeting core expression skills in Integration, Mastery & Final Comprehensive Assessments.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "fastidious",
+      "pedantic",
+      "laconic"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Fastidious, Pedantic, Laconic.",
+        "tasks": [
+          "Review definition and nuance for 'fastidious'",
+          "Review definition and nuance for 'pedantic'",
+          "Review definition and nuance for 'laconic'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where precision vs ornamentation was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Fastidious",
+          "Pedantic",
+          "Laconic"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes precision vs ornamentation?",
+          "options": [
+            "Fastidious",
+            "Pedantic",
+            "Laconic",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Fastidious' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 53,
+    "phase": "Phase 6: Integration, Mastery & Final Comprehensive Assessments",
+    "title": "Day 53: The Anatomy of Stillness",
+    "theme": "Targeting core expression skills in Integration, Mastery & Final Comprehensive Assessments.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "placid",
+      "tranquil",
+      "serene"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Placid, Tranquil, Serene.",
+        "tasks": [
+          "Review definition and nuance for 'placid'",
+          "Review definition and nuance for 'tranquil'",
+          "Review definition and nuance for 'serene'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where the anatomy of stillness was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Placid",
+          "Tranquil",
+          "Serene"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes the anatomy of stillness?",
+          "options": [
+            "Placid",
+            "Tranquil",
+            "Serene",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Placid' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 54,
+    "phase": "Phase 6: Integration, Mastery & Final Comprehensive Assessments",
+    "title": "Day 54: Subtle Nuances of Sorrow",
+    "theme": "Targeting core expression skills in Integration, Mastery & Final Comprehensive Assessments.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "wistful",
+      "melancholic",
+      "forlorn"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Wistful, Melancholic, Forlorn.",
+        "tasks": [
+          "Review definition and nuance for 'wistful'",
+          "Review definition and nuance for 'melancholic'",
+          "Review definition and nuance for 'forlorn'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where subtle nuances of sorrow was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Wistful",
+          "Melancholic",
+          "Forlorn"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes subtle nuances of sorrow?",
+          "options": [
+            "Wistful",
+            "Melancholic",
+            "Forlorn",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Wistful' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 55,
+    "phase": "Phase 6: Integration, Mastery & Final Comprehensive Assessments",
+    "title": "Day 55: The Vocabulary of Intellectual Acuity",
+    "theme": "Targeting core expression skills in Integration, Mastery & Final Comprehensive Assessments.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "perspicacious",
+      "sagacious",
+      "erudite"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Perspicacious, Sagacious, Erudite.",
+        "tasks": [
+          "Review definition and nuance for 'perspicacious'",
+          "Review definition and nuance for 'sagacious'",
+          "Review definition and nuance for 'erudite'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where the vocabulary of intellectual acuity was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Perspicacious",
+          "Sagacious",
+          "Erudite"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes the vocabulary of intellectual acuity?",
+          "options": [
+            "Perspicacious",
+            "Sagacious",
+            "Erudite",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Perspicacious' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 56,
+    "phase": "Phase 6: Integration, Mastery & Final Comprehensive Assessments",
+    "title": "Day 56: Sensory Transience & Time",
+    "theme": "Targeting core expression skills in Integration, Mastery & Final Comprehensive Assessments.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "ephemeral",
+      "evanescent",
+      "fugacious"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Ephemeral, Evanescent, Fugacious.",
+        "tasks": [
+          "Review definition and nuance for 'ephemeral'",
+          "Review definition and nuance for 'evanescent'",
+          "Review definition and nuance for 'fugacious'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where sensory transience & time was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Ephemeral",
+          "Evanescent",
+          "Fugacious"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes sensory transience & time?",
+          "options": [
+            "Ephemeral",
+            "Evanescent",
+            "Fugacious",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Ephemeral' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 57,
+    "phase": "Phase 6: Integration, Mastery & Final Comprehensive Assessments",
+    "title": "Day 57: The Language of Light and Shadow",
+    "theme": "Targeting core expression skills in Integration, Mastery & Final Comprehensive Assessments.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "chiaroscuro",
+      "tenebrous",
+      "incandescent"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Chiaroscuro, Tenebrous, Incandescent.",
+        "tasks": [
+          "Review definition and nuance for 'chiaroscuro'",
+          "Review definition and nuance for 'tenebrous'",
+          "Review definition and nuance for 'incandescent'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where the language of light and shadow was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Chiaroscuro",
+          "Tenebrous",
+          "Incandescent"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes the language of light and shadow?",
+          "options": [
+            "Chiaroscuro",
+            "Tenebrous",
+            "Incandescent",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Chiaroscuro' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 58,
+    "phase": "Phase 6: Integration, Mastery & Final Comprehensive Assessments",
+    "title": "Day 58: Tactile Description & Texture",
+    "theme": "Targeting core expression skills in Integration, Mastery & Final Comprehensive Assessments.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "viscous",
+      "friable",
+      "malleable"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Viscous, Friable, Malleable.",
+        "tasks": [
+          "Review definition and nuance for 'viscous'",
+          "Review definition and nuance for 'friable'",
+          "Review definition and nuance for 'malleable'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where tactile description & texture was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Viscous",
+          "Friable",
+          "Malleable"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes tactile description & texture?",
+          "options": [
+            "Viscous",
+            "Friable",
+            "Malleable",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Viscous' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 59,
+    "phase": "Phase 6: Integration, Mastery & Final Comprehensive Assessments",
+    "title": "Day 59: Acoustic Cadence & Sound",
+    "theme": "Targeting core expression skills in Integration, Mastery & Final Comprehensive Assessments.",
+    "estimatedMinutes": 35,
+    "isMilestone": false,
+    "milestoneType": null,
+    "focusWordIds": [
+      "mellifluous",
+      "sonorous",
+      "susurrus"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Mellifluous, Sonorous, Susurrus.",
+        "tasks": [
+          "Review definition and nuance for 'mellifluous'",
+          "Review definition and nuance for 'sonorous'",
+          "Review definition and nuance for 'susurrus'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where acoustic cadence & sound was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Mellifluous",
+          "Sonorous",
+          "Susurrus"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes acoustic cadence & sound?",
+          "options": [
+            "Mellifluous",
+            "Sonorous",
+            "Susurrus",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Mellifluous' is the precise term established for this concept."
+        }
+      }
+    }
+  },
+  {
+    "day": 60,
+    "phase": "Phase 6: Integration, Mastery & Final Comprehensive Assessments",
+    "title": "Day 60: Final Graduation Assessment",
+    "theme": "Targeting core expression skills in Integration, Mastery & Final Comprehensive Assessments.",
+    "estimatedMinutes": 35,
+    "isMilestone": true,
+    "milestoneType": "graduation",
+    "focusWordIds": [
+      "equanimity",
+      "sangfroid",
+      "eloquent"
+    ],
+    "components": {
+      "vocabulary": {
+        "instruction": "Study and activate today's focus words: Equanimity, Sangfroid, Eloquent.",
+        "tasks": [
+          "Review definition and nuance for 'equanimity'",
+          "Review definition and nuance for 'sangfroid'",
+          "Review definition and nuance for 'eloquent'"
+        ]
+      },
+      "writing": {
+        "instruction": "Draft a short 150-word literary passage incorporating today's focus vocabulary.",
+        "targetWordCount": 150,
+        "suggestedStyle": "Literary"
+      },
+      "speaking": {
+        "instruction": "Complete a 60-second spontaneous speaking challenge without vocal fillers.",
+        "durationSeconds": 60,
+        "focusPrompt": "Explain a moment where day 10 milestone review was pivotal in your understanding."
+      },
+      "pronunciation": {
+        "instruction": "Practice phoneme clarity and syllable stress on today's targeted words.",
+        "words": [
+          "Equanimity",
+          "Sangfroid",
+          "Eloquent"
+        ]
+      },
+      "review": {
+        "instruction": "Spaced repetition retrieval quiz on previously activated words.",
+        "quiz": {
+          "question": "Which word best denotes day 10 milestone review?",
+          "options": [
+            "Equanimity",
+            "Sangfroid",
+            "Eloquent",
+            "Mundane"
+          ],
+          "answerIndex": 0,
+          "explanation": "'Equanimity' is the precise term established for this concept."
+        }
+      }
+    }
+  }
+]
