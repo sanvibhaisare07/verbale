@@ -1,40 +1,39 @@
 {
   "name": "verbale",
-  "version": "1.0.0",
-  "description": "Project repository for Verbale.",
-  "main": "index.js",
+  "version": "2.0.0",
+  "private": true,
   "type": "module",
   "scripts": {
-    "dev": "concurrently -n \"SERVER,CLIENT\" -c \"cyan,magenta\" \"npm run server\" \"npm run client\"",
-    "client": "vite",
-    "server": "node server/server.js",
-    "build": "vite build",
-    "validate": "node scripts/validate_content.js",
-    "test": "node scripts/validate_content.js"
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "validate": "node scripts/validate.mjs",
+    "test": "tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint app lib tests",
+    "e2e": "playwright test"
   },
-  "bugs": {
-    "url": "https://github.com/sandwitchhx/verbale/issues"
-  },
-  "homepage": "https://github.com/sandwitchhx/verbale#readme",
   "dependencies": {
-    "@tailwindcss/vite": "^4.3.5",
-    "canvas-confetti": "^1.9.4",
-    "concurrently": "^10.0.6",
-    "cors": "^2.8.6",
-    "dotenv": "^18.0.9",
-    "express": "^5.3.0",
-    "lucide-react": "^1.70.0",
+    "next": "^16.5.3",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "@supabase/supabase-js": "^2.121.0",
+    "@fontsource-variable/dm-sans": "latest",
+    "@fontsource-variable/playfair-display": "latest",
+    "ts-fsrs": "^6.0.1",
+    "zod": "latest",
+    "idb-keyval": "latest"
   },
   "devDependencies": {
-    "@types/canvas-confetti": "^1.9.0",
-    "@types/react": "^19.3.0",
-    "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.2.1",
-    "autoprefixer": "^10.6.2",
-    "postcss": "^8.5.32",
-    "tailwindcss": "^4.3.5",
-    "vite": "^8.3.6"
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@types/node": "^24",
+    "typescript": "^5.9",
+    "@playwright/test": "latest",
+    "tsx": "latest",
+    "eslint": "^9",
+    "eslint-config-next": "^16.5.3",
+    "prettier": "latest",
+    "wordnet-db": "3.1.14"
   }
 }

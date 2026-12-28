@@ -1,0 +1,9 @@
+# Sources and attribution
+
+- [English Wiktionary](https://en.wiktionary.org/) contributors, via [Kaikki English](https://kaikki.org/dictionary/English/) and Wiktextract. The [compressed extract](https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz) supplies glosses, forms, pronunciations and examples. Use the relevant headword page history for contributors. The adapted lexical dataset is shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes include sense selection, grouping and shortening.
+- Princeton University, WordNet 3.1, A Lexical Database for English, distributed via wordnet-db. See [the bundled licence](public/wordnet-license.txt). Used for supplementary synonyms, glosses and example fragments.
+- [Open Dict Data](https://github.com/open-dict-data/ipa-dict), English IPA lists from data/en_US.txt and data/en_UK.txt. See [the MIT licence](public/ipa-license.txt). Dictionary accent labels appear only where available. Browser voices and editorial respellings may vary.
+- [Tatoeba English sentences](https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences_detailed.tsv.bz2), credited in each applicable record by contributor and sentence number. To locate an original use https://tatoeba.org/en/sentences/show/ followed by its ID. These examples retain [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/).
+- The studio tasks, expression list, pair list, contrast selections and first-day notes are Verbalé editorial material. Their selection and level estimates are not official dictionary classifications. No speculative etymologies are published.
+
+The download URLs are rolling exports. The checked-in JSON is the authoritative snapshot for this release. Verify licence notices and all selected examples before public redistribution.
