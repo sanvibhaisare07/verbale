@@ -8,3 +8,11 @@
 - Type check, lint, production build and ten logic tests passed. The first browser run exposed an ambiguous test selector for backup errors, subsequently scoped to the actual warning. See TESTING.md.
 - No Supabase migration, Vercel release, live model call or managed backup setup has been performed. Credentials and an authorised staging project are required. Quotas default to zero.
 - All five browser checks passed on the production build, including offline reload, backup rejection and a simulated recording.
+
+## 2026-12-29
+
+- Added contextual questions to all 180 contrast sets and 300 expressions. Authored 600 collocation contexts, 300 approximate pronunciation guides with stress and supplementary reading lines. Every vocabulary entry and idiom has at least two example strings. Checks enforce counts, not semantic quality.
+- Added an assignment manifest, revised 51 idioms and preserved compatibility with archived question IDs. Split deliberate study from attempts. Added open-ended language practice, a personal lexicon suggestion path, comparative reporting and a build-specific service worker.
+- Added isolated PostgreSQL role, migration and quota tests plus mock evaluation tests. Exercised all screens on a narrow phone and simulated a full 60-day programme. Live providers remain unverified.
+- The release audit still flags 497 missing vocabulary syllable fields, 151 missing synonym lists, 509 missing collocation lists, 979 vocabulary and 590 idiom usage warnings, and 600 collocations with only one example. Register and difficulty metadata are provisional. A full semantic review remains necessary. No production rollout has occurred.
+- Final checks passed for structural validation, strict TypeScript, ESLint, 15 logic and integration tests, 8 Playwright tests and the Next.js production build. The local preview returned HTTP 200 for the app and worker, served 3,340 entries and reported AI disabled. The separate editorial release check still fails as detailed above.

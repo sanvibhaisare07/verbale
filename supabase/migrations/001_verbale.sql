@@ -10,11 +10,11 @@ revoke all on public.notebooks from anon,authenticated;
 grant select on public.notebooks to authenticated;
 drop policy if exists read_own on public.notebooks;
 create policy read_own on public.notebooks for select to authenticated using ((select auth.uid())=owner);
-create or replace function public.save_notebook(expected bigint,body jsonb) returns bigint
+create or replace function public.save_notebook(subject uuid,expected bigint,body jsonb) returns bigint
 language plpgsql security definer set search_path='' as $$
 declare rev bigint;
 begin
- if auth.uid() is null or expected is null or body is null or (body->>'version') is distinct from '2' or jsonb_typeof(body->'sessions') is distinct from 'object' then raise exception 'Invalid notebook'; end if;
+ if auth.uid() is null or auth.uid() is distinct from subject or expected is null or body is null or (body->>'version') is distinct from '2' or jsonb_typeof(body->'sessions') is distinct from 'object' then raise exception 'Invalid notebook'; end if;
  if expected=0 then
  insert into public.notebooks(owner,version,payload) values(auth.uid(),1,body) on conflict do nothing returning version into rev;
  else
@@ -23,8 +23,8 @@ begin
  if rev is null then raise exception 'Conflict'; end if;
  return rev;
 end $$;
-revoke all on function public.save_notebook(bigint,jsonb) from public,anon;
-grant execute on function public.save_notebook(bigint,jsonb) to authenticated;
+revoke all on function public.save_notebook(uuid,bigint,jsonb) from public,anon;
+grant execute on function public.save_notebook(uuid,bigint,jsonb) to authenticated;
 create table if not exists public.ai_usage (
  owner uuid references auth.users(id) on delete cascade, day date, calls integer not null,primary key(owner,day)
 );

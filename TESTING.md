@@ -16,4 +16,6 @@ The last command is a separate editorial release gate. Development builds can be
 
 Before releasing, use two disposable accounts on a staging Supabase project. Test same-version concurrent writes from two devices, logout and restoration, mobile recovery, expired credentials, cross-user SQL and Storage denials, private audio upload/download/delete, invalid content types and the daily AI quota. Repeat with network interruption, browser restart and redeployment. Restore backups into an isolated test account and compare saved quiz queues and every draft. Never reset live data in tests.
 
+The PostgreSQL test runs the migration twice in embedded PGlite with fixture auth roles and storage tables. It checks user isolation, conflict handling and daily quotas. The evaluation route test stubs Supabase and the model with in-process HTTP responses. No live API calls are required.
+
 The automated browser checks do not establish real microphone compatibility, speech quality, provider availability or production security.
