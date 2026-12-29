@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import { checkAssignments } from "./assignments.mjs";
 import { enrich } from "./enrich.mjs";
+import { review } from "./review.mjs";
 const read = (f) => fs.readFileSync(f, "utf8").trim(),
   lines = (n) => read("content/" + n + ".txt").split(/\r?\n/);
 const lex = read(".cache/lex.jsonl").split("\n").map(JSON.parse);
@@ -459,6 +460,7 @@ idioms
   .concat(mixed)
   .forEach((x, i) => push("idiom", x, i, 10));
 enrich(rows);
+review(rows);
 checkAssignments(rows);
 fs.writeFileSync("public/course.json", JSON.stringify(rows));
 console.log(
