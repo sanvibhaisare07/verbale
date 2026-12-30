@@ -12,6 +12,17 @@ for (const width of [1893, 1024, 390])
       await page.evaluate(() => document.body.scrollWidth <= innerWidth),
     ).toBeTruthy();
     if (width <= 1024) await page.getByLabel("Menu", { exact: true }).click();
+    const idioms = page.locator("nav button").filter({ hasText: "Idioms" });
+    await expect(idioms).toHaveCount(1);
+    await expect(idioms).toHaveText(/05\s*Idioms/);
+    await expect(
+      page.locator("nav button:has-text('Idioms') + button"),
+    ).toHaveText(/06\s*Today’s Quiz/);
+    await idioms.click();
+    await expect(
+      page.getByRole("heading", { name: "poisoned chalice" }),
+    ).toBeVisible();
+    if (width <= 1024) await page.getByLabel("Menu", { exact: true }).click();
     await page.locator("nav").getByText("Vocabulary", { exact: false }).click();
     await expect(
       page.getByRole("heading", { name: "perspicacious" }),
@@ -67,13 +78,11 @@ test("offline draft, submission, backup and retry survive reload", async ({
   await page.getByLabel("Backup file").setInputFiles(file!);
   await expect(page.getByText(/1 submissions/)).toBeVisible();
   await page.getByRole("button", { name: "Merge", exact: true }).click();
-  await page
-    .getByLabel("Backup file")
-    .setInputFiles({
-      name: "bad.json",
-      mimeType: "application/json",
-      buffer: Buffer.from("{}"),
-    });
+  await page.getByLabel("Backup file").setInputFiles({
+    name: "bad.json",
+    mimeType: "application/json",
+    buffer: Buffer.from("{}"),
+  });
   await expect(page.getByText(/incomplete or incompatible/)).toBeVisible();
 });
 test("personal records and microphone", async ({ page }) => {

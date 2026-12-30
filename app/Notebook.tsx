@@ -37,17 +37,10 @@ type Context = {
 };
 const App = createContext<Context>(null!);
 export const useApp = () => useContext(App);
-const primary: Page[] = [
-  "overview",
-  "vocab",
-  "writing",
-  "speaking",
-  "pron",
-  "quiz",
-];
+const primary: Page[] = ["overview", ...core];
 const sections: [string, Page[]][] = [
   ["Your practice", primary],
-  ["Learn", ["idiom", "pair", "precision", "phrase", "personal"]],
+  ["Learn", ["pair", "precision", "phrase", "personal"]],
   ["Retain", ["review", "weak", "assessment", "analytics"]],
   ["Express", ["literary", "refine", "impromptu", "elocution", "debate"]],
   ["Account", ["settings", "backup"]],
