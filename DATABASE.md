@@ -1,5 +1,7 @@
 # Database
 
+The learning content lives in [course.json](public/course.json). Its 1,000 vocabulary records have `kind: "vocab"`. The [CSV extract](public/vocabulary.csv) contains 13 columns for browsing and filtering. See [attribution](CONTENT_SOURCES.md) for dictionary and example sources. Personal notes, study history and recordings are kept separate from these public files.
+
 Apply [001_verbale.sql](supabase/migrations/001_verbale.sql) to an isolated Supabase project first. It adds two tables, two procedures and policies for a private recordings bucket. No production changes have been applied.
 
 `notebooks.owner` references the auth user. Only its owner may select it. A restricted function writes for the authenticated caller only. Creation expects revision zero. Updates compare the current revision and increment it in a single statement. Conflicting writes fail. The client validates notebook version 2 and nested records with Zod. PostgreSQL checks ownership and basic envelope shape. Days and statistics are derived from persistent records.

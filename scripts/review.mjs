@@ -26,8 +26,7 @@ function pronunciation(row) {
     if (row[region]?.includes("-")) delete row[region];
   if (readings[row.term]) {
     const [region, ipa, guide] = readings[row.term];
-    delete row.uk;
-    delete row.us;
+    delete row[region === "uk" ? "us" : "uk"];
     row.ipa = row[region] = ipa;
     if (guide) {
       row.guide = "Approximate reading · " + guide;
@@ -48,6 +47,38 @@ const clean = (values, term) => [
 ];
 
 export function review(rows) {
+  const idioms = rows.filter((r) => r.kind === "idiom");
+  const tips = new Map(lines("idiom-guidance").map((s) => s.split("|")));
+  const replacements = new Map(
+    lines("idiom-examples").map((line) => {
+      const [term, ...examples] = line.split("|");
+      return [term, examples];
+    }),
+  );
+  assert.equal(tips.size, 590);
+  for (const r of idioms) {
+    if (r.day === 1) continue;
+    assert(tips.has(r.term), r.term);
+    r.misuse = tips.get(r.term);
+    if (replacements.has(r.term)) {
+      r.examples = replacements.get(r.term);
+      r.source = r.source.replace(/ · Tatoeba [^·]+?(?= · |$)/, "");
+    }
+    if (r.forms) r.forms = clean(r.forms, r.term);
+    if (r.syn) r.syn = clean(r.syn, r.term);
+    if (!r.source.includes("Verbalé usage notes"))
+      r.source += " · Verbalé usage notes";
+  }
+  const pairs = rows.filter((r) => r.kind === "pair");
+  const second = lines("pair-rehearsal-a").concat(lines("pair-rehearsal-b"));
+  assert.equal(second.length, 300);
+  pairs.forEach((r, i) => {
+    const [adj, ...contexts] = second[i % 300].split("|");
+    assert.equal(adj, r.term.split(" ")[0]);
+    const context = contexts[Math.floor(i / 300)];
+    assert.equal(context.split("~").length, 2, r.term);
+    r.examples = [r.examples[0], context.replace("~", r.term)];
+  });
   const words = rows
     .filter((r) => r.kind === "vocab")
     .sort((a, b) => a.term.localeCompare(b.term, "en"));
@@ -70,6 +101,8 @@ export function review(rows) {
   for (const r of rows) {
     if (r.kind !== "vocab" && r.kind !== "pron") continue;
     const t = r.term;
+    if (r.register)
+      r.register = r.register[0].toUpperCase() + r.register.slice(1);
     pronunciation(r);
     if (senses.has(t)) {
       const [pos, meaning, ...examples] = senses.get(t);
@@ -84,7 +117,7 @@ export function review(rows) {
       r.pos = pos;
       r.meaning = meaning;
       delete r.detail;
-      delete r.syn;
+      if (!notes.has(t)) delete r.syn;
     }
     if (r.forms) r.forms = clean(r.forms, t);
     if (r.ant) r.ant = clean(r.ant, t);

@@ -130,8 +130,30 @@ console.log(
   "Editorial gaps (two examples per entry, one for pronunciation)",
   gaps,
 );
-if (process.argv.includes("--release"))
+if (process.argv.includes("--release")) {
   assert(
     !Object.values(gaps).some((g) => Object.values(g).some(Boolean)),
     "Editorial checks outstanding",
   );
+  for (const x of course) {
+    if (x.kind === "pair") {
+      assert.equal(new Set(x.examples.map(norm)).size, 2, x.term);
+      assert(
+        x.examples.every((e) => e.includes(x.term) && !e.includes("~")),
+        x.term,
+      );
+    }
+    if (["vocab", "pron"].includes(x.kind)) {
+      for (const ipa of [x.ipa, x.uk, x.us].filter(Boolean))
+        assert(!ipa.includes("-"), x.term);
+      if (!x.guide) assert.equal(norm(x.syllables), norm(x.term), x.term);
+    }
+    if (x.kind === "vocab") {
+      assert(
+        x.collocations.some((p) => p.split(" ").includes(x.term)),
+        x.term,
+      );
+      assert(!x.syn.includes(x.term), x.term);
+    }
+  }
+}

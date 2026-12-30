@@ -1,6 +1,6 @@
 # VERBALÉ · The Art of Expression
 
-A 60-day practice in advanced English, with an offline notebook and optional cloud synchronisation. This is a development release. The course passes structural checks and still needs editorial review.
+A 60-day practice in advanced English, with an offline notebook and optional cloud synchronisation. Browse the [1,000 words alphabetically](public/vocabulary.csv) or inspect the [full 3,340-entry course](public/course.json). See [sources and licences](CONTENT_SOURCES.md). The levels are editorial estimates.
 
 ## Running locally
 

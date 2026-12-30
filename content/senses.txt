@@ -62,3 +62,129 @@ sustain|verb|To support, withstand or keep something going over time.
 tentative|adj|Provisional or expressed with hesitation.
 turgid|adj|Swollen or, of writing, excessively elaborate and pompous.
 umbrageous|adj|Providing shade or inclined to take offence.
+syllogism|noun|A deductive argument in which a conclusion follows from two premises.
+postulate|noun|An assumption accepted as a starting point for reasoning.
+fugitive|noun|Someone fleeing capture or pursuit.
+synecdoche|noun|A figure of speech in which a part stands for the whole or the whole for a part.
+epistemology|noun|The branch of philosophy that examines knowledge, its sources and its limits.
+hermeneutics|noun|The study of the principles and methods of interpretation, especially of texts.
+neglect|noun|A failure to give someone or something the care or attention required.
+clandestine|adj|Intentionally kept secret, often because others would disapprove.|They held a clandestine meeting above the shop.|A clandestine press printed the banned newspaper.
+peripheral|adj|At the edge of something or secondary to the main issue.|The cost of lunch is peripheral to our discussion.|She caught a movement in her peripheral vision.
+extol|verb|To praise someone or something enthusiastically.|Critics extol the precision of her portraits.|Local guides often extol the virtues of travelling by train.
+allegorical|adj|Using characters, events or objects to represent a deeper meaning.|The poet gave the journey an allegorical meaning.|We discussed an allegorical reading of the trial.
+astonishment|noun|A feeling of great surprise.|The room fell silent in astonishment.|To my astonishment, the key still worked.
+neologism|noun|A newly coined word or expression, or a new sense of an existing word.|Her playful neologism caught on at school.|The editor asked whether the neologism needed a gloss.
+assail|verb|To attack physically or with words.|Critics began to assail the proposal.|Doubts assail me whenever I revisit the figures.
+eradicate|verb|To remove or destroy something completely.|It will take years to eradicate the invasive weed.|The charity aims to eradicate hunger in the district.
+recalcitrant|adj|Stubbornly resisting authority or efforts to bring about change.|The teacher won over a recalcitrant pupil.|A recalcitrant committee delayed the vote again.
+constructivism|noun|An artistic movement that emerged in Russia and emphasised construction, geometric forms and modern materials.|The exhibition traces the origins of constructivism.|Her poster borrows the angular forms of Russian constructivism.
+galvanise|verb|To prompt action through a strong stimulus.|The closure could galvanise local opposition.|She hoped the speech would galvanise voters.
+antagonise|verb|To provoke hostility or resentment in someone.|The new charges might antagonise commuters.|Why antagonise a potential ally?
+jeopardise|verb|To put someone or something at risk.|One leak could jeopardise the inquiry.|I would never jeopardise her chances of admission.
+apparent|adj|Seeming to be true, or clear enough to be noticed.
+belligerence|noun|An aggressive attitude or readiness to fight.
+bereavement|noun|The loss of someone close through death.
+brevity|noun|Shortness of expression or duration.
+caustic|adj|Sharply critical in speech, or able to burn or corrode materials.
+complicity|noun|Involvement with others in wrongdoing.
+contrition|noun|Sincere regret for having done wrong.
+diffidence|noun|A lack of confidence that makes someone hesitant to act or speak.
+discretion|noun|Freedom to decide how to act, or care in protecting sensitive information.
+diversity|noun|The presence of a range of different kinds or backgrounds.
+dominance|noun|A position of power or control relative to others.
+embryonic|adj|In a very early stage of development.
+enmity|noun|Strong and often lasting hostility.
+equanimity|noun|Calmness and composure, especially under stress.
+fluorescent|adj|Emitting light while absorbing radiation such as ultraviolet light.
+flexibility|noun|The ability to bend or adapt to changes.
+genuine|adj|Real, authentic or sincere.
+gratuitous|adj|Uncalled for or lacking a good reason, especially of something unpleasant.
+hamartia|noun|An error or failing that contributes to a tragic character’s downfall.
+harmonics|noun|Components of a sound whose frequencies are whole-number multiples of the fundamental frequency.
+holistic|adj|Taking a whole system and the relationships among its parts into account.
+humanitarian|adj|Concerned with protecting people and relieving suffering.
+illuminate|verb|To cast light on something or help someone understand it.
+impetuous|adj|Acting suddenly on impulse without considering the consequences.
+implication|noun|A possible consequence or a meaning suggested indirectly.
+improvident|adj|Failing to plan or save for future needs.
+inadequacy|noun|A lack of what is needed, or a feeling of falling short.
+inclination|noun|A tendency or preference, or a physical slope.
+incommensurable|adj|Impossible to measure or compare using a common standard.
+indifferent|adj|Showing little interest or concern, or having no preference.
+indoctrinate|verb|To teach someone to accept a set of beliefs without questioning them.
+infer|verb|To reach a conclusion by reasoning from evidence or clues.
+injustice|noun|Unfair treatment or a violation of someone’s rights.
+inoffensive|adj|Unlikely to upset or offend anyone.
+insight|noun|A clear understanding of a situation or a revealing observation about it.
+insoluble|adj|Impossible to solve, or unable to dissolve in a particular liquid.
+inspiration|noun|An idea or influence that stimulates creativity or action, or the act of breathing in.
+insular|adj|Narrow in outlook through isolation, or relating to an island.
+intimate|adj|Very close, private or based on detailed familiarity.
+isolation|noun|Separation from other people, places or influences.
+legitimate|adj|Reasonable and justified, or recognised by law.
+leitmotif|noun|A recurring theme associated with a character, idea or situation in music or a narrative.
+lubricious|adj|Suggestive of sexual desire, or physically slippery.
+magisterial|adj|Showing commanding authority or impressive mastery of a subject.
+marginal|adj|Small in degree, at an edge, or excluded from a central position.
+maturity|noun|Full development or the judgement that comes with experience.
+mellifluous|adj|Pleasantly smooth and sweet to hear.
+modest|adj|Limited in amount or unassuming about achievements.
+momentum|noun|The impetus of a developing activity, or physically the product of mass and velocity.
+mundane|adj|Ordinary and routine, or relating to earthly concerns.
+nebulous|adj|Vague in outline or meaning, or resembling a cloud.
+nepotistic|adj|Showing unfair favour to relatives, especially when awarding jobs.
+neutrality|noun|The position of taking no side in a conflict or dispute.
+obfuscate|verb|To make something difficult to understand, often deliberately.
+objective|adj|Based on evidence without the influence of personal preferences.|An objective assessment needs consistent criteria.|We asked an independent reader for an objective opinion.
+obligation|noun|A duty or commitment that someone is bound to fulfil.
+obscure|adj|Little known, difficult to understand or hard to see.
+ominous|adj|Suggesting that something bad is likely to happen.
+opaque|adj|Difficult to understand or preventing light from passing through.
+oratory|noun|The art or practice of speaking effectively in public.|The campaign revealed her gift for oratory.|His oratory held a restless audience for an hour.
+parochial|adj|Narrowly concerned with local matters, or relating to a parish.
+parsimonious|adj|Using very little, sometimes excessively so, or explaining much with few assumptions.
+paternalistic|adj|Restricting other people’s choices on the assumption that one knows what is best for them.
+perception|noun|A way of understanding something or the ability to detect it through the senses.
+perspective|noun|A particular way of considering something, or a view from a given position.
+phenomenon|noun|An observable fact, event or occurrence.
+philippic|noun|A bitter speech or piece of writing attacking someone or something.
+placidity|noun|A calm and undisturbed quality.
+pluralism|noun|The coexistence or acceptance of different groups, beliefs or approaches.
+profound|adj|Very deep in effect, understanding, emotion or extent.
+prolepsis|noun|A narrative move that presents a future event ahead of its chronological place.
+prosaic|adj|Ordinary and unimaginative, or relating to prose.
+proselytise|verb|To try to persuade others to adopt a belief, cause or religion.
+quixotic|adj|Guided by noble ideals with little regard for practical obstacles.
+radical|adj|Affecting the foundations of something or advocating far-reaching change.
+redolent|adj|Strongly suggestive of something, often through a distinctive smell.
+remorseless|adj|Showing no regret or continuing without relief.
+ruminate|verb|To think about something repeatedly or, of certain animals, to chew cud.
+saccharine|adj|Excessively sweet or sentimental.
+sanguine|adj|Confident or optimistic about a situation.
+scabrous|adj|Rough in texture or indecent in subject matter.
+scintillant|adj|Sparkling with small flashes of light.
+sententious|adj|Inclined to deliver short, pompous statements of moral wisdom.
+serpentine|adj|Winding or twisting like a snake.
+solicitude|noun|Attentive care or concern for another person.
+stoic|noun|Someone who endures difficulty without complaint, or a follower of Stoic philosophy.|A stoic on the ward, he rarely mentioned the pain.|The young Stoic studied the writings of Epictetus.
+subservient|adj|Excessively willing to obey or treated as less important than something else.
+supererogatory|adj|Going beyond what duty or obligation requires.
+symbiotic|adj|Living in close association or working in a mutually beneficial relationship.
+synergistic|adj|Producing a combined effect greater than the sum of separate effects.
+tangential|adj|Only indirectly related to a subject, or touching a curve at a tangent.
+tangible|adj|Concrete enough to recognise or measure, or perceptible by touch.
+tempestuous|adj|Stormy or marked by intense and changing emotions.
+tendentious|adj|Promoting a particular viewpoint in a biased or partisan way.
+tenuous|adj|Weakly supported, very slender or insubstantial.
+transparent|adj|Open to inspection, easily understood or allowing light to pass through clearly.
+treacherous|adj|Dangerous in a way that may be difficult to notice, or disloyal.
+truculent|adj|Aggressively defiant and ready to argue or fight.
+undermine|verb|To weaken something gradually or damage its foundations.
+vacillate|verb|To keep changing between opinions or possible courses of action.
+validity|noun|The extent to which a claim, inference or measure is well founded.
+viable|adj|Capable of working successfully or surviving.
+vicissitude|noun|A change in circumstances or fortune, often unwelcome.
+vindicate|verb|To show that a decision was justified or that someone was wrongly accused.
+virulence|noun|The severity of harm a pathogen causes, or the intensity of hostility.
+whimsical|adj|Playfully imaginative or guided by sudden changes of fancy.

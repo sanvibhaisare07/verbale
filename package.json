@@ -5,7 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "next dev --webpack",
-    "prebuild": "node scripts/prepare-offline.mjs",
+    "prebuild": "npm run release:check && node scripts/prepare-offline.mjs",
+    "words": "node scripts/word-list.mjs",
+    "release:check": "node scripts/validate.mjs --release && node scripts/word-list.mjs --check",
     "build": "next build --webpack",
     "start": "next start",
     "validate": "node scripts/validate.mjs",

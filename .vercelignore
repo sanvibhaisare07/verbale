@@ -1,0 +1,10 @@
+.cache
+.env*
+.next
+.vercel
+node_modules
+test-results
+playwright-report
+*.log
+*.tsbuildinfo
+data/*.sqlite*
