@@ -2,6 +2,10 @@
 
 A 60-day practice in advanced English, with an offline notebook and optional cloud synchronisation. Browse the [1,000 words alphabetically](public/vocabulary.csv) or inspect the [full 3,340-entry course](public/course.json). See [sources and licences](CONTENT_SOURCES.md). The levels are editorial estimates.
 
+## Website feature report
+
+Explore all 22 screens in the [full feature report](FEATURES.md) or read the [illustrated PDF](output/pdf/Verbale-Feature-Report.pdf). The report includes the daily workflow, quiz and memory rules, writing and speech tools, progress metrics, cloud requirements and backup guidance.
+
 ## Running locally
 
 Use Node 24 and npm. Install with `npm ci`, then use `npm run dev` and visit [localhost](http://localhost:3000). For offline caching use `npm run build` followed by `npm start`. The first visit must be online. Course data is included, so no dictionary downloads or account are needed to study.
