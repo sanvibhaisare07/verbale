@@ -1,3 +1,4 @@
+import { mergeQuotes } from "./quotes";
 import { get, set, update } from "idb-keyval";
 import { createClient } from "@supabase/supabase-js";
 import { Data, fresh, validate, Item, uid } from "./model";
@@ -87,6 +88,7 @@ export function merge(current: Data, other: Data) {
   for (const k of ["entries", "flags", "activity", "audio"] as const)
     Object.assign(result[k], { ...other[k], ...current[k] });
   result.exports = [...new Set([...result.exports, ...other.exports])];
+  result.quotes=mergeQuotes(current.quotes,other.quotes);
   result.started = Math.min(current.started, other.started);
   return result;
 }

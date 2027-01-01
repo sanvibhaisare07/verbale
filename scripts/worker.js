@@ -16,6 +16,7 @@ self.addEventListener("install", (event) =>
       ];
       await cache.addAll([
         "/course.json",
+        "/quotations.json",
         "/sources.html",
         "/wordnet-license.txt",
         "/ipa-license.txt",
@@ -56,6 +57,7 @@ self.addEventListener("fetch", (event) => {
     !url.pathname.startsWith("/_next/static/") &&
     ![
       "/course.json",
+      "/quotations.json",
       "/sources.html",
       "/wordnet-license.txt",
       "/ipa-license.txt",

@@ -1,3 +1,4 @@
+import { quoteSchema, emptyQuotes } from "./quotes";
 import { z } from "zod";
 import { fsrs, createEmptyCard, Rating } from "ts-fsrs";
 export const labels = {
@@ -23,6 +24,7 @@ export const labels = {
   analytics: "Progress & report",
   settings: "Settings",
   backup: "Backup / restore",
+  quotebook:"The Quotebook",
 };
 export type Page = keyof typeof labels;
 export const study = [
@@ -254,6 +256,7 @@ export const schema = z.object({
     }),
   ),
   exports: z.array(time),
+  quotes:quoteSchema.default(emptyQuotes),
 });
 export type Data = z.infer<typeof schema>;
 export function fresh(): Data {
@@ -276,6 +279,7 @@ export function fresh(): Data {
     activity: {},
     audio: {},
     exports: [],
+    quotes:emptyQuotes(),
   };
 }
 export const toItem = (e: Personal): Item => ({

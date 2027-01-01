@@ -1,6 +1,6 @@
 # VERBALÉ | Website feature report
 
-**The Art of Expression** · 60-day edition · Website revision [d31eff5](https://github.com/sanvibhaisare07/verbale/commit/d31eff5)
+**The Art of Expression** · 60-day edition · Quotebook edition · based on [d31eff5](https://github.com/sanvibhaisare07/verbale/commit/d31eff5)
 
 [Open the illustrated PDF](output/pdf/Verbale-Feature-Report.pdf)
 
@@ -31,7 +31,7 @@ VERBALÉ is a personal English practice notebook. Each day combines close study 
 
 ## 02. Screen directory
 
-All 22 destinations are listed below. The seven numbered links are always in the primary menu. **More practice & settings** opens the remaining groups. On smaller screens, open **Menu** first.
+The 23 destinations include seven numbered links and The Quotebook in the primary menu. **More practice & settings** opens the remaining groups. On smaller screens, open **Menu** first.
 
 | Menu | Screen | What opens |
 | --- | --- | --- |
@@ -42,6 +42,7 @@ All 22 destinations are listed below. The seven numbered links are always in the
 | 04 | Pronunciation | Five readings with stress and transcription. |
 | 05 | Idioms | Ten expressions, examples and guidance. |
 | 06 | Today’s Quiz | Core or Extended retrieval practice. |
+| Library | The Quotebook | Daily reading, search, personal quotations and collections. |
 | Learn | Collocations | Adjective and noun combinations. |
 | Learn | Lexical precision | Four competing words for one situation. |
 | Learn | Articulate expressions | Language for particular conversational purposes. |
@@ -74,7 +75,7 @@ The first screen answers three questions. Which day am I on? What is left to do?
 
 ## 04. Calendar and completion rules
 
-Use **Your 60-day journey** to open any assigned day. Wine marks completion, a dot indicates activity and an underline marks a day with reviews due. The **Practice day** selector works inside individual screens. **Current day** returns to the first unfinished day.
+Use **Your 60-day journey** to open any assigned day. Wine marks completion, a dot indicates activity and an underline marks a day with reviews due. The **Practice day** selector works inside programme screens. **Current day** returns to the first unfinished day.
 
 | Required activity | What awards the check mark |
 | --- | --- |
@@ -623,7 +624,8 @@ Both sides are saved as recovery copies before conflict resolution. In a separat
 
 | Export | Contents | Restore use |
 | --- | --- | --- |
-| Full backup | Version 2 learning records, quiz attempts, drafts, work, feedback, settings, personal entries and audio references. | Accepted by the restore tool. |
+| Full backup | Version 2 learning records, quiz attempts, drafts, work, feedback, settings, personal entries, Quotebook data and audio references. | Accepted by the restore tool. |
+| Quotebook | Personal entries, bookmarks, collections, notes, preferences and history. | Merge or replace the Quotebook alone. |
 | Writing & speech | Saved submissions and drafts in a history JSON file. | Reference copy. |
 | Lexicon | Personal entries in JSON. | Reference copy. |
 | Export report | Derived progress and analysis in JSON. | Reference copy. |
@@ -655,7 +657,7 @@ The website separates public learning material from private notebook records. A 
 
 ### Resetting the programme
 
-Settings offers **Export first**. Typing RESET then clears course progress, flags, submissions, drafts and quiz history. It preserves settings, personal entries and their memory records, plus recording references. The app saves a recovery copy and returns to Day 1.
+Settings offers **Export first**. Typing RESET then clears course progress, flags, submissions, drafts and quiz history. It preserves settings, the Quotebook, personal entries and their memory records, plus recording references. The app saves a recovery copy and returns to Day 1.
 
 ### Deleting a connected account
 
@@ -686,7 +688,7 @@ When the original cards become due, use Daily review. Revisit a missed expressio
 
 ## 33. Implementation and verification
 
-This inventory describes the active Next.js application at revision **d31eff5**. The repository also contains an older Vite implementation and earlier data generators. The running application and released course determine the features documented here.
+This inventory describes the Next.js application with The Quotebook. The repository also contains an older Vite implementation and earlier data generators. The running application and released course determine the features documented here.
 
 ### Where to verify a feature
 
@@ -696,6 +698,7 @@ This inventory describes the active Next.js application at revision **d31eff5**.
 | Study, quiz, reviews and personal entries | [Practice](app/Practice.tsx) and [learning rules](lib/model.ts) |
 | Drafts, recording, debate and feedback display | [Studio](app/Studio.tsx) |
 | Settings, exports and analytics | [Management screens](app/Manage.tsx) and [analysis](lib/analysis.ts) |
+| Quotations and history | [Quotebook](app/Quotebook.tsx), [rotation](lib/quotes.ts) and [version history](supabase/migrations/002_quotebook.sql) |
 | Local saves, sync and recovery | [Notebook state](app/useNotebook.ts) and [storage](lib/storage.ts) |
 | Cloud roles and recording access | [Database migration](supabase/migrations/001_verbale.sql) |
 | Optional server features | [Feedback](app/api/feedback/route.ts) and [account deletion](app/api/account/route.ts) |
@@ -709,3 +712,26 @@ The course validator checks counts, stable day assignments, selected pronunciati
 The illustrations in the PDF show a clean guest notebook. Production cloud access, live provider answers, actual microphone performance on each device and a full accessibility audit fall outside these checks. Generated scores and course levels are learning aids.
 
 > **For maintainers.** Recheck this report when changing completion rules, question formats, exports or service requirements. A change to one of these can affect several screens.
+
+## 34. The Quotebook
+
+A literary epigraph appears on Overview. The Quotebook opens from the sidebar even after Day 60. Reading, saving, editing and browsing leave programme completion, quizzes, memory and streaks unchanged.
+
+### Finding something to read
+
+- **Today** shows the same quotation all day. Daily genres apply from the next local midnight. With nothing checked, all 20 genres are eligible. Each has 50 selections. Rotation favours unseen entries, then those shown longest ago.
+- **Explore** searches the 1,000 excerpts, their sources, authors, genres and your notes. Combine filters with bookmark status. Open a source to check the edition. Some selections include a short reading note.
+- **Serendipity** opens a separate random selection. Close it to return to the same results and daily card.
+- **Archive** records dates when the daily card opened. Changing programme days has no effect.
+
+### Making a collection
+
+Use **Save** for a bookmark or expand the reflection panel to write a note and add the quotation to one or more named collections. Find bookmarks in **Saved**. Rename or remove shelves in **My Collections**. Deleting a shelf leaves its quotations, bookmarks and reflections intact.
+
+In **Personal Quotes**, enter a passage, speaker, source and genre. Personal quotations are labelled separately and can be edited. **Copy** includes the attribution.
+
+### Saving and restoring
+
+**Export Quotebook** produces readable JSON for import through Backup / restore. Full notebook exports include it too. A legacy backup without a Quotebook preserves the current one. Merges use the latest timestamp per edited field or membership and keep this device’s choice for a shared date.
+
+Connected accounts can check server history after the database migration. Up to 60 changed versions are retained per account in the main database. Restoring one replaces only the Quotebook. Guests should export regularly. Live recovery has yet to be verified.

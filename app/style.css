@@ -810,3 +810,123 @@ footer {
     padding: 22px 16px;
   }
 }
+
+.quotebook,
+.quoteLead,
+.quotebook > section:not(.panel) {
+  border: 0;
+  background: transparent;
+}
+.quoteLead {
+  margin: 38px 0;
+}
+.quotebook > .row,
+.quotebook > .spread,
+.quotebook > section > .spread {
+  margin: 18px 0;
+}
+.epigraph {
+  margin: 14px 0 22px;
+  padding: clamp(20px, 3vw, 40px);
+  border: 1px solid var(--line);
+  background: var(--panel);
+  min-width: 0;
+}
+.epigraph.daily {
+  background: #121f36;
+  border-left: 3px solid var(--wine);
+}
+.epigraph .spread small:last-child {
+  color: var(--pink);
+}
+.epigraph figure {
+  margin: 24px 0;
+  max-width: 78ch;
+}
+.epigraph blockquote {
+  margin: 0 0 20px;
+  font: 470 clamp(21px, 2vw, 28px)/1.48 var(--serif);
+  white-space: pre-line;
+  text-wrap: pretty;
+}
+.epigraph.daily blockquote {
+  font-size: clamp(23px, 2.35vw, 34px);
+}
+.epigraph figcaption {
+  color: var(--muted);
+  line-height: 1.7;
+}
+.epigraph b {
+  color: var(--ink);
+  font-weight: 550;
+}
+.epigraph details {
+  background: transparent;
+  margin: 14px 0 0;
+  padding: 14px 0 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+.epigraph summary {
+  color: var(--muted);
+  font-weight: 500;
+}
+.epigraph .link {
+  margin-left: auto;
+}
+.epigraph details .row {
+  margin-top: 12px;
+}
+.quoteFilters {
+  display: grid;
+  grid-template-columns: 2fr repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 22px 0 8px;
+}
+.quotebook .stack .row input:not([type="checkbox"]),
+.epigraph form input {
+  flex: 1 1 180px;
+}
+.quotebook .stack .row {
+  flex-wrap: wrap;
+}
+.quotebook select {
+  text-overflow: ellipsis;
+  width: 100%;
+}
+.bookTabs {
+  gap: 7px;
+}
+@media (max-width: 1150px) {
+  .quoteFilters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .quoteFilters input {
+    grid-column: 1/-1;
+  }
+}
+@media (max-width: 620px) {
+  .bookTabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .bookTabs button {
+    padding: 10px 4px;
+  }
+  .quotebook .spread,
+  .epigraph .spread {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .epigraph .link {
+    margin: 8px 0 0;
+    width: 100%;
+    text-align: left;
+  }
+  .epigraph figure {
+    margin: 18px 0;
+  }
+  .quoteFilters select {
+    padding: 10px 6px;
+  }
+}

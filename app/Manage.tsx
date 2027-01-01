@@ -27,6 +27,7 @@ import {
   feedbackTrends,
   languageSample,
 } from "../lib/analysis";
+import { quoteSchema, mergeQuotes } from "../lib/quotes";
 import { Recordings } from "./Studio";
 
 function exportAll(d: Data, change: ReturnType<typeof useApp>["change"]) {
@@ -37,11 +38,26 @@ function exportAll(d: Data, change: ReturnType<typeof useApp>["change"]) {
 }
 export function Backup() {
   const { d, items, book, change, notify } = useApp();
+  const [onlyQuotes, narrow] = useState(false);
   const [incoming, preview] = useState<Data>(),
     [error, fail] = useState("");
   const parse = (value: unknown) => {
     try {
-      preview(validate(value, items));
+      const standalone =
+        !!value &&
+        typeof value === "object" &&
+        "quotations" in value &&
+        "quotes" in value &&
+        !("version" in value);
+      narrow(standalone);
+      if (standalone)
+        preview({ ...d, quotes: quoteSchema.parse(value.quotes) });
+      else {
+        const restored = validate(value, items);
+        if (value && typeof value === "object" && !("quotes" in value))
+          restored.quotes = d.quotes;
+        preview(restored);
+      }
       fail("");
     } catch {
       preview(undefined);
@@ -54,13 +70,37 @@ export function Backup() {
     if (!incoming) return;
     if (
       replace &&
-      prompt("Replace all learning data? Type REPLACE to confirm.") !==
-        "REPLACE"
+      prompt(
+        onlyQuotes
+          ? "Replace only the Quotebook? Type REPLACE to confirm."
+          : "Replace all learning data? Type REPLACE to confirm.",
+      ) !== "REPLACE"
     )
       return;
-    const next = validate(replace ? incoming : merge(d, incoming), items);
+    const next = validate(
+      onlyQuotes
+        ? {
+            ...d,
+            quotes: replace
+              ? incoming.quotes
+              : mergeQuotes(d.quotes, incoming.quotes),
+          }
+        : replace
+          ? incoming
+          : merge(d, incoming),
+      items,
+    );
     await set("recovery:" + book.user, d);
-    change(() => next);
+    let applied = false;
+    change((o) => {
+      if (o !== d) return o;
+      applied = true;
+      return next;
+    });
+    if (!applied)
+      return fail(
+        "The notebook changed during restore. Check the preview and try again.",
+      );
     preview(undefined);
     notify("Backup applied. The previous copy is available on this device.");
   }
@@ -70,7 +110,8 @@ export function Backup() {
         <h2>Keep an independent copy</h2>
         <p>
           Version 2 includes learning records, attempts, drafts, feedback and
-          settings. Download audio separately below. Keep exports private.
+          settings, including your Quotebook. Download audio separately below.
+          Keep exports private.
         </p>
         <div className="row">
           <button className="primary" onClick={() => exportAll(d, change)}>
@@ -96,6 +137,7 @@ export function Backup() {
       </section>
       <section className="panel stack">
         <h2>Restore a backup</h2>
+        <p>Choose a full notebook or a Quotebook export.</p>
         <input
           aria-label="Backup file"
           type="file"
@@ -140,17 +182,36 @@ export function Backup() {
         {incoming && (
           <div>
             <h3>Preview · {new Date(incoming.started).toLocaleDateString()}</h3>
+            {onlyQuotes ? (
+              <p>
+                Quotebook only · {Object.keys(incoming.quotes.personal).length}{" "}
+                personal quotes ·{" "}
+                {
+                  Object.values(incoming.quotes.saved).filter((m) => m.on)
+                    .length
+                }{" "}
+                bookmarks. Learning records stay unchanged.
+              </p>
+            ) : (
+              <p>
+                {Object.keys(incoming.memory).length} items ·{" "}
+                {Object.keys(incoming.work).length} submissions ·{" "}
+                {Object.keys(incoming.drafts).length} drafts ·{" "}
+                {Object.keys(incoming.sessions).length} sessions ·{" "}
+                {Object.keys(incoming.entries).length} personal entries ·{" "}
+                {
+                  Object.values(incoming.quotes.saved).filter((m) => m.on)
+                    .length
+                }{" "}
+                saved quotes · {Object.keys(incoming.quotes.personal).length}{" "}
+                personal quotes
+              </p>
+            )}
             <p>
-              {Object.keys(incoming.memory).length} items ·{" "}
-              {Object.keys(incoming.work).length} submissions ·{" "}
-              {Object.keys(incoming.drafts).length} drafts ·{" "}
-              {Object.keys(incoming.sessions).length} sessions ·{" "}
-              {Object.keys(incoming.entries).length} personal entries
-            </p>
-            <p>
-              Merging keeps current preferences, notes and personal entries on
-              conflict. Other drafts are saved below. Replacing overwrites all
-              records.
+              {!onlyQuotes &&
+                "Merging keeps current study preferences and personal lexicon entries on conflict. Replacing overwrites the notebook. "}{" "}
+              Quotebook edits use the newest timestamps. This device keeps its
+              daily selection on matching dates.
             </p>
             <div className="row">
               <button onClick={() => restore(false)}>Merge</button>
@@ -366,7 +427,7 @@ export function Settings() {
         <h2>Reset programme</h2>
         <p>
           Clears course progress, submissions, drafts and quizzes. Personal
-          entries, recordings and settings remain.
+          entries, recordings, the Quotebook and settings remain.
         </p>
         <div className="row">
           <button onClick={() => exportAll(d, change)}>Export first</button>
@@ -379,6 +440,7 @@ export function Settings() {
                 await set("recovery:" + book.user, d);
                 change(() => ({
                   ...fresh(),
+                  quotes: d.quotes,
                   audio: d.audio,
                   prefs: d.prefs,
                   entries: d.entries,

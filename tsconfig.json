@@ -25,6 +25,7 @@
     "app/**/*.tsx",
     "lib/**/*.ts",
     "tests/**/*.ts",
+    "scripts/quotebook-archive.ts",
     ".next/types/**/*.ts",
     "playwright.config.ts",
     ".next/dev/types/**/*.ts"

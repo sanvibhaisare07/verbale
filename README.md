@@ -4,7 +4,9 @@ A 60-day practice in advanced English, with an offline notebook and optional clo
 
 ## Website feature report
 
-Explore all 22 screens in the [full feature report](FEATURES.md) or read the [illustrated PDF](output/pdf/Verbale-Feature-Report.pdf). The report includes the daily workflow, quiz and memory rules, writing and speech tools, progress metrics, cloud requirements and backup guidance.
+[The Quotebook](QUOTEBOOK.md) adds 1,000 sourced quotations in 20 genres, daily reading, private collections and versioned recovery.
+
+Explore all 23 screens in the [full feature report](FEATURES.md) or read the [illustrated PDF](output/pdf/Verbale-Feature-Report.pdf). The report includes The Quotebook, the daily workflow, quiz and memory rules, writing and speech tools, progress metrics, cloud requirements and backup guidance.
 
 ## Running locally
 

@@ -12,6 +12,7 @@ import {
 } from "../lib/storage";
 import { uid, Item, Data } from "../lib/model";
 export function useNotebook(items: Item[]) {
+  const [checked, setChecked] = useState("");
   const [loaded, setLoaded] = useState(""),
     [user, setUser] = useState(""),
     [email, setEmail] = useState(""),
@@ -84,6 +85,7 @@ export function useNotebook(items: Item[]) {
       const base = ref.current;
       const server = await remote(user, base.revision, items);
       if (epoch.current !== generation || !ref.current) return;
+      setChecked(user);
       if (server) {
         if (ref.current.dirty) {
           setConflict(server);
@@ -113,6 +115,7 @@ export function useNotebook(items: Item[]) {
     const generation = ++epoch.current;
     ref.current = undefined;
     blocked.current = false;
+    setChecked("");
     setData(undefined);
     setError("");
     setConflict(null);
@@ -121,6 +124,7 @@ export function useNotebook(items: Item[]) {
       .then((s) => {
         if (epoch.current !== generation) return;
         ref.current = s;
+        if (s.revision && !navigator.onLine) setChecked(user);
         setLoaded(user);
         setData(s.data);
         statusText(navigator.onLine ? "Saved locally" : "Offline");
@@ -185,6 +189,7 @@ export function useNotebook(items: Item[]) {
     status,
     error,
     sync,
+    canRecordDay: user === local || (!conflict && checked === user),
     conflict,
     resolve,
     recovery: (remote = false) =>

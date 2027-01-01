@@ -18,6 +18,7 @@ import {
   toItem,
   benchmarks,
 } from "../lib/model";
+import { QuotebookView } from "./Quotebook";
 import { useNotebook } from "./useNotebook";
 import { Study, Quiz, Personal, Review, Assessments } from "./Practice";
 import { Studio, Debate } from "./Studio";
@@ -39,7 +40,7 @@ const App = createContext<Context>(null!);
 export const useApp = () => useContext(App);
 const primary: Page[] = ["overview", ...core];
 const sections: [string, Page[]][] = [
-  ["Your practice", primary],
+  ["Your practice", [...primary, "quotebook"]],
   ["Learn", ["pair", "precision", "phrase", "personal"]],
   ["Retain", ["review", "weak", "assessment", "analytics"]],
   ["Express", ["literary", "refine", "impromptu", "elocution", "debate"]],
@@ -156,6 +157,8 @@ export default function Home() {
   const content =
     page === "overview" ? (
       <Dashboard />
+    ) : page === "quotebook" ? (
+      <QuotebookView />
     ) : study.some((k) => k === page) ? (
       <Study />
     ) : page === "quiz" ? (
@@ -221,7 +224,7 @@ export default function Home() {
                   aria-current={k === page ? "page" : undefined}
                   onClick={() => go(k)}
                 >
-                  <em>{!i ? pad(j) : "·"}</em>
+                  <em>{k === "quotebook" ? "“" : !i ? pad(j) : "·"}</em>
                   {labels[k]}
                   {k === "review" && (
                     <small>
@@ -305,32 +308,33 @@ export default function Home() {
               </div>
             </div>
           )}
-          {(page !== "overview" || day !== p.current) && (
-            <div className="spread daynav">
-              <button
-                className="link"
-                onClick={() => go("overview", p.current)}
-              >
-                ← Current day
-              </button>
-              <select
-                aria-label="Practice day"
-                value={day}
-                onChange={(e) => go(page, +e.target.value)}
-              >
-                {days.map((n) => (
-                  <option value={n} key={n}>
-                    Day {pad(n)}
-                    {p.complete.includes(n)
-                      ? " ✓"
-                      : n > p.current
-                        ? " · Preview"
-                        : ""}
-                  </option>
-                ))}
-              </select>
-            </div>
-          )}
+          {page !== "quotebook" &&
+            (page !== "overview" || day !== p.current) && (
+              <div className="spread daynav">
+                <button
+                  className="link"
+                  onClick={() => go("overview", p.current)}
+                >
+                  ← Current day
+                </button>
+                <select
+                  aria-label="Practice day"
+                  value={day}
+                  onChange={(e) => go(page, +e.target.value)}
+                >
+                  {days.map((n) => (
+                    <option value={n} key={n}>
+                      Day {pad(n)}
+                      {p.complete.includes(n)
+                        ? " ✓"
+                        : n > p.current
+                          ? " · Preview"
+                          : ""}
+                    </option>
+                  ))}
+                </select>
+              </div>
+            )}
           {page !== "overview" && <h1>{labels[page]}</h1>}
           <div key={book.user + page + day}>{content}</div>
         </main>
@@ -519,6 +523,7 @@ function Dashboard() {
           </div>
         </section>
       </div>
+      <QuotebookView compact />
       <div className="spread section">
         <h2>Extended practice</h2>
         <button className="link" onClick={() => go("settings")}>

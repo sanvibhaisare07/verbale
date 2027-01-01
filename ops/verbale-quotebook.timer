@@ -1,0 +1,10 @@
+[Unit]
+Description=Run the VERBALÉ Quotebook archive daily
+
+[Timer]
+OnCalendar=*-*-* 02:17:00 UTC
+Persistent=true
+Unit=verbale-quotebook.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,20 @@
+[Unit]
+Description=Archive and verify VERBALÉ Quotebooks
+RequiresMountsFor=/mnt/verbale-vault
+StartLimitIntervalSec=3h
+StartLimitBurst=4
+
+[Service]
+Type=oneshot
+User=verbale
+WorkingDirectory=/opt/verbale
+EnvironmentFile=/etc/verbale/quotebook.env
+Environment=QUOTE_ARCHIVE_DIR=/mnt/verbale-vault
+ExecStart=/usr/bin/node --import tsx scripts/quotebook-archive.ts save
+Restart=on-failure
+RestartSec=15min
+UMask=0077
+PrivateTmp=yes
+ProtectSystem=strict
+ReadWritePaths=/mnt/verbale-vault
+NoNewPrivileges=yes
